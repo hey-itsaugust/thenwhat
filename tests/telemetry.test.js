@@ -2,7 +2,7 @@ import test from 'node:test';
 import assert from 'node:assert/strict';
 import fs from 'node:fs';
 import {DatabaseSync} from 'node:sqlite';
-import {createTelemetry} from '../dist/telemetry-client.js';
+import {createTelemetry,createTrafficAnalytics} from '../dist/telemetry-client.js';
 import {handleTelemetry} from '../worker/telemetry-handler.js';
 
 function memoryStorage() {
@@ -209,4 +209,37 @@ test('owner report accepts separately named bearer header, still fails without s
  const env={ANALYTICS_ADMIN_TOKEN:token,ANALYTICS_STORE:{report:async()=>[]}};
  const good=await handleTelemetry(new Request('https://test.example/api/telemetry/report',{headers:{'X-Thenwhat-Report-Authorization':'Bearer '+token}}),env);assert.equal(good.status,200);
  const bad=await handleTelemetry(new Request('https://test.example/api/telemetry/report',{headers:{'X-Thenwhat-Report-Authorization':'Bearer wrong'}}),env);assert.equal(bad.status,401);
+});
+
+test('visitor analytics is separate, fail-closed, opt-in only and redacts the page URL',()=>{
+  const storage=memoryStorage(),nav={},scripts=[],win={};
+  const loc={origin:'https://thenwhat-five.vercel.app',protocol:'https:',hostname:'thenwhat-five.vercel.app'};
+  const doc={createElement:()=>({remove(){}}),head:{appendChild:s=>scripts.push(s)}};
+  const traffic=createTrafficAnalytics({storage,navigator:nav,window:win,document:doc,location:loc});
+  storage.setItem('thenwhat.analytics.v1',JSON.stringify({consent:'enabled',cohort:'2026-12-30',registered:true,flags:{}}));
+  traffic.start();assert.equal(scripts.length,0);assert.equal(traffic.getConsent(),'unset');
+  assert.equal(traffic.setConsent(true),true);assert.equal(scripts.length,1);
+  assert.equal(scripts[0].src,'/_vercel/insights/script.js');assert.equal(win.vaq[0][0],'beforeSend');
+  const guard=win.vaq[0][1];
+  assert.equal(guard({type:'pageview',url:loc.origin+'/?private=1#x'}).url,loc.origin+'/');
+  assert.equal(guard({type:'pageview',url:loc.origin+'/feedback-inbox.html'}),null);
+  assert.equal(guard({type:'event',url:loc.origin+'/'}),null);
+  assert.equal(guard({type:'pageview',url:'https://example.com/'}),null);
+  traffic.start();assert.equal(scripts.length,1);
+  storage.setItem('thenwhat.traffic-analytics.v1','disabled');
+  assert.equal(guard({type:'pageview',url:loc.origin+'/'}),null);
+  traffic.setConsent(true);nav.globalPrivacyControl=true;
+  assert.equal(guard({type:'pageview',url:loc.origin+'/'}),null);
+  nav.globalPrivacyControl=false;traffic.setConsent(false);
+  assert.equal(guard({type:'pageview',url:loc.origin+'/'}),null);
+});
+test('visitor analytics blocks unavailable storage and non-production hosts',()=>{
+  const loc={origin:'https://thenwhat-five.vercel.app',protocol:'https:',hostname:'thenwhat-five.vercel.app'};
+  const doc={createElement:()=>{throw Error('Unexpected script load')},head:{}};
+  const storage={getItem:()=>null,setItem:()=>{throw Error('blocked')}};
+  const traffic=createTrafficAnalytics({storage,window:{},document:doc,location:loc});
+  assert.equal(traffic.setConsent(true),false);assert.equal(traffic.start(),false);
+  const preview=createTrafficAnalytics({storage:memoryStorage(),window:{},document:doc,
+    location:{origin:'https://preview.vercel.app',protocol:'https:',hostname:'preview.vercel.app'}});
+  assert.equal(preview.setConsent(true),false);assert.equal(preview.start(),false);
 });
