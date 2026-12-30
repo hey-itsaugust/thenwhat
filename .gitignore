@@ -1,0 +1,15 @@
+/dist/server/
+/dist/.openai/
+/vercel-output/
+/node_modules/
+/.vercel/
+.env
+.env.*
+!.env.example
+*.sqlite
+*.sqlite3
+*.sqlite-wal
+*.sqlite-shm
+*.pem
+*.key
+/public-source/

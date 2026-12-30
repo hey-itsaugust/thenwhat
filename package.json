@@ -1,0 +1,14 @@
+{
+  "name": "thenwhat-prototype",
+  "version": "0.1.0",
+  "private": true,
+  "type": "module",
+  "scripts": {
+    "test": "node --test tests/*.test.js",
+    "build": "node scripts/build-worker.mjs",
+    "dev": "node scripts/dev.mjs",
+    "build:vercel": "node scripts/build-vercel.mjs",
+    "export:public": "node scripts/export-public.mjs"
+  },
+  "license": "AGPL-3.0-only"
+}

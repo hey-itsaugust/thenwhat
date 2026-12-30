@@ -1,0 +1,14 @@
+{
+  "framework": null,
+  "buildCommand": "npm run build:vercel",
+  "outputDirectory": "vercel-output",
+  "rewrites": [
+    {"source": "/guides/:kind/:filename", "destination": "/api/guide?kind=:kind&filename=:filename"}
+  ],
+  "headers": [
+    {"source": "/(.*)", "headers": [
+      {"key":"Referrer-Policy","value":"no-referrer"},
+      {"key":"X-Content-Type-Options","value":"nosniff"}
+    ]}
+  ]
+}
