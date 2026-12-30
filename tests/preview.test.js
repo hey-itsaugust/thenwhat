@@ -1,0 +1,14 @@
+import test from 'node:test';import assert from 'node:assert/strict';import {access} from 'node:fs/promises';
+import {resources} from '../dist/resources.js';
+import {localPublisherVisuals} from '../dist/preview-policy.js';import {resourcePreviewHtml} from '../dist/preview.js';import {categories} from '../dist/goals.js';import {catalogForGoal} from '../dist/deep-engine.js';
+test('all previews display exact source metadata; publisher thumbnails are served locally',async()=>{
+ const ids=new Set();for(const c of categories.filter(c=>c.available))for(const g of c.goals)for(const r of catalogForGoal({category:c.id,goal:g.id}))ids.add(r.id);
+ for(const id of ids){const r=resources[id];const html=resourcePreviewHtml(id);assert.ok(html.includes('preview-copy'));assert.ok(html.includes('preview-type'));if(localPublisherVisuals&&r.previewLocal){assert.match(html,/src="previews\//);assert.ok(!html.includes('src="https://'));await access(new URL('../dist/'+r.previewLocal,import.meta.url))}}
+ const html=resourcePreviewHtml('fr_gd_canva');if(localPublisherVisuals)assert.match(html,/previews\/fr_gd_canva.jpg/);else assert.doesNotMatch(html,/src="previews\//);assert.match(html,/Customize free template/);
+});
+test('website previews use real local public page captures or clearly labelled publisher visuals',async()=>{
+ if(!localPublisherVisuals){const h=resourcePreviewHtml('try-0','',true);assert.match(h,/resource overview/);assert.match(h,/Open actual website/);assert.match(h,/data-play-video/);assert.doesNotMatch(h,/src="previews\//);return;}
+ const {sitePreviews}=await import('../dist/site-previews.js');assert.equal(Object.keys(sitePreviews).length,50);for(let i=0;i<42;i++)assert.ok(resources["try-"+i].sitePreview,"Missing starter website visual "+i);
+ for(const [id,s] of Object.entries(sitePreviews)){const r=resources[id];assert.ok(r.sitePreview);assert.match(s.pageUrl,/^https:\/\//);assert.ok(['Public page snapshot','Publisher product visual','Official interface screenshot'].includes(s.type));await access(new URL('../dist/'+s.file,import.meta.url));const html=resourcePreviewHtml(id,'',true);assert.ok(html.includes(s.file));assert.ok(html.includes(s.type==='Public page snapshot'?(r.sitePreview.related?'Publisher site example':'Website snapshot'):s.type==='Official interface screenshot'?'Official interface screenshot':r.sitePreview.related?'Publisher product example':'Publisher product visual'));assert.doesNotMatch(html,/<iframe/)}
+ const b=resourcePreviewHtml('try-9','',true);assert.match(b,/Official interface screenshot/);assert.match(b,/previews\/site-try-9.webp/);assert.doesNotMatch(b,/No verified visual yet/);const h=resourcePreviewHtml('try-0','',true);assert.match(h,/Website snapshot/);assert.match(h,/Video tutorial/);assert.match(h,/data-preview-panel="tutorial" hidden/);assert.match(h,/data-play-video/);
+});
