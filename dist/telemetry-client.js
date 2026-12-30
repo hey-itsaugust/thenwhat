@@ -190,3 +190,67 @@ export function createTelemetry(options = {}) {
 
 // Factory avoids reading persistent state on module import. The app may call
 // createTelemetry() once after page load or lazily render consent controls.
+
+
+// Separate, explicit opt-in for Vercel page-view analytics. Previous product
+// analytics consent does not authorize this provider or its traffic events.
+const TRAFFIC_KEY = 'thenwhat.traffic-analytics.v1';
+export function createTrafficAnalytics(options = {}) {
+  const win = options.window ?? (typeof window === 'undefined' ? null : window);
+  const doc = options.document ?? (typeof document === 'undefined' ? null : document);
+  const nav = options.navigator ?? win?.navigator;
+  const loc = options.location ?? win?.location;
+  // The production beta only. Local development, other hosts, and previews
+  // never load the script. Revisit this setting when a new domain is assigned.
+  const available = options.available ?? (loc?.protocol === 'https:' &&
+    loc?.hostname === 'thenwhat-five.vercel.app');
+  let storage = options.storage;
+  if (!storage) { try { storage = win?.localStorage; } catch { storage = null; } }
+  let sessionOff = false, started = false;
+  function getConsent() {
+    if (!available || sessionOff || nav?.globalPrivacyControl === true) return 'disabled';
+    try {
+      const v = storage?.getItem(TRAFFIC_KEY);
+      return v === 'enabled' || v === 'disabled' ? v : 'unset';
+    } catch { return 'unset'; }
+  }
+  function beforeSend(event) {
+    if (getConsent() !== 'enabled' || event?.type !== 'pageview') return null;
+    try {
+      const u = new URL(event.url, loc.origin);
+      if (u.origin !== loc.origin || !['/', '/index.html'].includes(u.pathname)) return null;
+      u.search = ''; u.hash = '';
+      return {...event, url: u.href};
+    } catch { return null; }
+  }
+  function start() {
+    if (started || getConsent() !== 'enabled' || !win || !doc) return false;
+    // The documented HTML API queues beforeSend before the vendor script loads.
+    win.va = win.va || function () { (win.vaq = win.vaq || []).push(arguments); };
+    win.va('beforeSend', beforeSend);
+    const script = doc.createElement('script');
+    script.defer = true;
+    script.src = '/_vercel/insights/script.js';
+    script.onerror = () => { started = false; script.remove(); };
+    started = true;
+    doc.head.appendChild(script);
+    return true;
+  }
+  function setConsent(enabled) {
+    if (enabled !== true || !available || nav?.globalPrivacyControl === true) {
+      sessionOff = true;
+      try { storage?.setItem(TRAFFIC_KEY, 'disabled'); }
+      catch { try { storage?.removeItem(TRAFFIC_KEY); } catch {} }
+      return false;
+    }
+    try {
+      if (!storage) return false;
+      storage.setItem(TRAFFIC_KEY, 'enabled');
+      if (storage.getItem(TRAFFIC_KEY) !== 'enabled') return false;
+    } catch { return false; }
+    sessionOff = false;
+    start();
+    return getConsent() === 'enabled';
+  }
+  return Object.freeze({available, getConsent, setConsent, start, beforeSend});
+}

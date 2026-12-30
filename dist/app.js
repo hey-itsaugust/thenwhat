@@ -9,14 +9,14 @@ import {isAvailableMarket,goalGroup,marketDescriptions} from './market-status.js
 import {resourcePreviewHtml,installPreviews,videoPreviewHtml,videoIdFor} from './preview.js';
 import {guidePathForPlan,resourceGuidePath} from './guide-links.js';
 import {resourceKind} from './dashboard-engine.js';
-import {createTelemetry} from './telemetry-client.js';
+import {createTelemetry,createTrafficAnalytics} from './telemetry-client.js';
 import {resources} from './resources.js';
 import {sanitizePrefs,searchIntent,suggestRoute,rankResources,nextTask,nextRelated,alternateRoute,safeHistory} from './dashboard-engine.js';
 import {dashboardHtml,taskView,stuckView,telemetrySettings} from './dashboard-ui.js';
 
 const viewport=document.getElementById('viewport'),world=document.getElementById('world'),detail=document.getElementById('detail'),detailContent=document.getElementById('detail-content'),modal=document.getElementById('modal'),toast=document.getElementById('toast');
 const SAVED='nextmove.saved.v3',SESSION='nextmove.map.session.v3',OLD_SESSION='nextmove.map.session.v2',PREFS='thenwhat.prefs.v1',HISTORY='thenwhat.history.v1',BOOKMARKS='thenwhat.bookmarks.v1';
-const analytics=createTelemetry();
+const analytics=createTelemetry(),traffic=createTrafficAnalytics();
 const dashboard=document.getElementById('dashboard'),main=document.getElementById('main'),dashboardBtn=document.getElementById('dashboard-btn');
 const read=(storage,key,fallback)=>{try{return JSON.parse(storage.getItem(key))??fallback}catch{return fallback}};
 const write=(storage,key,value)=>{try{storage.setItem(key,JSON.stringify(value));return true}catch{return false}};
@@ -226,7 +226,7 @@ function showSaved(){
  showModal('Saved roadmaps',current+(previous?'<h3>Previous roadmaps</h3>'+previous:'')||'<p>No saved roadmaps yet. Follow a branch to the action roadmap and save it there.</p>');
 }
 function showAbout(privacyOpen=false){
- const privacy='<p>Goals, preferences, roadmaps and progress stay in this browser. PDF requests use public catalog choices, not your typed goal or history. External links and video playback have their own privacy terms; YouTube loads only when you press play. '+(localPublisherVisuals?'Private preview images are publisher references.':'Public previews are original resource overviews; uncleared publisher images are not redistributed.')+'</p><p>Written feedback is optional and stored separately for the project owner. Please do not include personal details. Feedback and aggregate counters have a 90-day retention window; the private beta prunes old records on activity.</p>'+telemetrySettings(analytics.getConsent(),analytics.isCollecting());
+ const privacy='<p>Goals, preferences, roadmaps and progress stay in this browser. PDF requests use public catalog choices, not your typed goal or history. External links and video playback have their own privacy terms; YouTube loads only when you press play. '+(localPublisherVisuals?'Private preview images are publisher references.':'Public previews are original resource overviews; uncleared publisher images are not redistributed.')+'</p><p>Written feedback is optional and stored separately for the project owner. Please do not include personal details. Feedback and aggregate counters have a 90-day retention window; the private beta prunes old records on activity.</p>'+telemetrySettings(analytics.getConsent(),analytics.isCollecting(),traffic.getConsent(),traffic.available);
  const license='<p>Original application source: GNU AGPL-3.0-only. Third-party content and brands retain their respective rights. '+(localPublisherVisuals?'The private beta is for review only.':'<a href="/source-code.tar.gz" download>Download corresponding source.</a>')+'</p>';
  showModal('About thenwhat.','<div class="about-short"><p>You have a goal. thenwhat. helps you figure out what to do next.</p><p>Explore '+launchGoalCount+' guided journeys, find curated resources, and take one practical step at a time. Free to use, no paid rankings.</p><p class="about-credit">Made by August with the assistance of AI.</p><details id="about-privacy" class="about-section"'+(privacyOpen===true?' open':'')+'><summary>Privacy &amp; settings</summary>'+privacy+'</details><details class="about-section"><summary>License</summary>'+license+'</details></div>');
 }
@@ -270,7 +270,7 @@ function currentDash(){
 }
 function renderDashboard(){
  const y=dashboard.scrollTop;
- dashboard.innerHTML=dashboardHtml({current:currentDash(),saved,legacy,history,bookmarks,prefs,query,started:taskStarted,stuck,partial:!!state.category&&!planFor(state),consent:analytics.getConsent(),collecting:analytics.isCollecting()});
+ dashboard.innerHTML=dashboardHtml({current:currentDash(),saved,legacy,history,bookmarks,prefs,query,started:taskStarted,stuck,partial:!!state.category&&!planFor(state),consent:analytics.getConsent(),collecting:analytics.isCollecting(),trafficConsent:traffic.getConsent(),trafficAvailable:traffic.available});
  dashboard.scrollTop=y;
 }
 function showDashboard(){
@@ -335,10 +335,17 @@ async function consentClick(b){
  if(modal.open&&modal.querySelector('#about-privacy')){modal.close();showAbout(true)}
  message(enable?(analytics.isCollecting()?'Optional aggregate feedback enabled.':'Feedback preference saved; collector unavailable or blocked.'):'Optional analytics off.');
 }
-dashboard.addEventListener('click',e=>{const resource=e.target.closest('button[data-resource]');if(resource){if(activateDash())openDrawer(resource.dataset.resource);return}const consent=e.target.closest('button[data-consent]');if(consent){void consentClick(consent);return}const b=e.target.closest('button[data-dash]');if(b)handleDash(b)});
-modal.addEventListener('click',e=>{const consent=e.target.closest('button[data-consent]');if(consent)void consentClick(consent)});
+function trafficClick(b){
+ const enable=b.dataset.trafficConsent==='enable',ok=traffic.setConsent(enable);
+ if(!dashboard.hidden)renderDashboard();
+ if(modal.open&&modal.querySelector('#about-privacy')){modal.close();showAbout(true)}
+ message(ok?'Visitor analytics preference saved.':enable?'Visitor analytics unavailable or blocked.':'Visitor analytics off.');
+}
+dashboard.addEventListener('click',e=>{const tb=e.target.closest('button[data-traffic-consent]');if(tb){trafficClick(tb);return}const resource=e.target.closest('button[data-resource]');if(resource){if(activateDash())openDrawer(resource.dataset.resource);return}const consent=e.target.closest('button[data-consent]');if(consent){void consentClick(consent);return}const b=e.target.closest('button[data-dash]');if(b)handleDash(b)});
+modal.addEventListener('click',e=>{const tb=e.target.closest('button[data-traffic-consent]');if(tb){trafficClick(tb);return}const consent=e.target.closest('button[data-consent]');if(consent)void consentClick(consent)});
 document.addEventListener('visibilitychange',()=>{if(document.visibilityState==='visible')void analytics.checkReturn()});
 void analytics.checkReturn();
+traffic.start();
 world.addEventListener('click',e=>{const compare=e.target.closest('button[data-compare]');if(compare){openCompare(compare.dataset.compare);return}let b=e.target.closest('button[data-node]');if(!b)return;const n=layout.nodes.find(n=>n.id===b.dataset.node);if(n){const keyboard=e.detail===0;select(n);if(keyboard){const target=world.querySelector('button[data-node="'+CSS.escape(n.id)+'"]');target?.focus({preventScroll:true})}}});
 world.addEventListener('pointerover',e=>{const b=e.target.closest('button[data-node]');if(b)world.querySelector('path[data-edge="'+CSS.escape(b.dataset.node)+'"]')?.classList.add('highlight')});
 world.addEventListener('pointerout',e=>{const b=e.target.closest('button[data-node]');if(b&&!b.contains(e.relatedTarget))world.querySelector('path[data-edge="'+CSS.escape(b.dataset.node)+'"]')?.classList.remove('highlight')});
