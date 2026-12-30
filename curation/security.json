@@ -1,0 +1,2862 @@
+{
+  "resources": {
+    "sec6_g_hacked": {
+      "name": "Google Account Help",
+      "title": "Secure a hacked or compromised Google Account",
+      "url": "https://support.google.com/accounts/answer/6294825?hl=en",
+      "type": "Official help guide",
+      "cost": "Free to read; no payment needed.",
+      "caveat": "Google account owners only. Use a familiar trusted device if possible; do not share verification codes.",
+      "checked": "2026-12-30",
+      "verification": "Official page reachable",
+      "domain": "support.google.com"
+    },
+    "sec6_g_check": {
+      "name": "Google Account Help",
+      "title": "Make your account more secure",
+      "url": "https://support.google.com/accounts/answer/46526?hl=en",
+      "type": "Official help guide",
+      "cost": "Free to read; no payment needed.",
+      "caveat": "Sign-in required only to change your own Google settings. Review suggestions individually.",
+      "checked": "2026-12-30",
+      "verification": "Official page reachable",
+      "domain": "support.google.com"
+    },
+    "sec6_g_checkpass": {
+      "name": "Google Account Help",
+      "title": "Change compromised passwords",
+      "url": "https://support.google.com/accounts/answer/9457609?hl=en",
+      "type": "Official help guide",
+      "cost": "Free to read; no payment needed.",
+      "caveat": "Password Checkup covers passwords saved in Google Password Manager, not every account.",
+      "checked": "2026-12-30",
+      "verification": "Official page reachable",
+      "domain": "support.google.com"
+    },
+    "sec6_g_passkeys": {
+      "name": "Google Account Help",
+      "title": "Sign in with a passkey instead of a password",
+      "url": "https://support.google.com/accounts/answer/13548313?hl=en",
+      "type": "Official help guide",
+      "cost": "Free to read; no payment needed.",
+      "caveat": "Create passkeys only on devices you control. Device and site support vary.",
+      "checked": "2026-12-30",
+      "verification": "Official page reachable",
+      "domain": "support.google.com"
+    },
+    "sec6_g_backupcode": {
+      "name": "Google Account Help",
+      "title": "Sign in with backup codes",
+      "url": "https://support.google.com/accounts/answer/1187538?hl=en",
+      "type": "Official help guide",
+      "cost": "Free to read; no payment needed.",
+      "caveat": "Keep codes private, offline and immediately revoke exposed codes; do not paste into a website.",
+      "checked": "2026-12-30",
+      "verification": "Official page reachable",
+      "domain": "support.google.com"
+    },
+    "sec6_g_mfa": {
+      "name": "Google Account Help",
+      "title": "Turn on 2-Step Verification",
+      "url": "https://support.google.com/accounts/answer/185839?hl=en",
+      "type": "Official help guide",
+      "cost": "Free to read; no payment needed.",
+      "caveat": "Set up a backup factor before changing sign-in methods; organization-managed accounts may differ.",
+      "checked": "2026-12-30",
+      "verification": "Official page reachable",
+      "domain": "support.google.com"
+    },
+    "sec6_g_manager": {
+      "name": "Google Account Help",
+      "title": "Get started with Google Password Manager",
+      "url": "https://support.google.com/accounts/answer/6208650?hl=en",
+      "type": "Official help guide",
+      "cost": "Free to read; no payment needed.",
+      "caveat": "Use your own protected account and trusted devices; cross-device sync requires account access.",
+      "checked": "2026-12-30",
+      "verification": "Official page reachable",
+      "domain": "support.google.com"
+    },
+    "sec6_apple_hacked": {
+      "name": "Apple Support",
+      "title": "If you think your Apple Account has been compromised",
+      "url": "https://support.apple.com/en-ie/102560",
+      "type": "Official help guide",
+      "cost": "Free to read; no payment needed.",
+      "caveat": "Official recovery can take time; do not pay third parties claiming they can accelerate it.",
+      "checked": "2026-12-30",
+      "verification": "Official page reachable",
+      "domain": "support.apple.com"
+    },
+    "sec6_apple_forgot": {
+      "name": "Apple Support",
+      "title": "If you forgot your password and can't sign in to your Apple Account",
+      "url": "https://support.apple.com/en-us/102656",
+      "type": "Official help guide",
+      "cost": "Free to read; no payment needed.",
+      "caveat": "Recovery options depend on trusted devices, configured recovery methods and account status.",
+      "checked": "2026-12-30",
+      "verification": "Official page reachable",
+      "domain": "support.apple.com"
+    },
+    "sec6_apple_passkeys": {
+      "name": "Apple Support",
+      "title": "About the security of passkeys",
+      "url": "https://support.apple.com/en-gb/102195",
+      "type": "Official help guide",
+      "cost": "Free to read; no payment needed.",
+      "caveat": "Some sites and older devices do not support passkeys; retain secure recovery options.",
+      "checked": "2026-12-30",
+      "verification": "Official page reachable",
+      "domain": "support.apple.com"
+    },
+    "sec6_apple_passwords": {
+      "name": "Apple Support",
+      "title": "Use the Passwords app to create, manage, and share passwords and passkeys",
+      "url": "https://support.apple.com/en-us/120758",
+      "type": "Official help guide",
+      "cost": "Free to read; no payment needed.",
+      "caveat": "Available features depend on system version. Only share credentials when genuinely authorized.",
+      "checked": "2026-12-30",
+      "verification": "Official page reachable",
+      "domain": "support.apple.com"
+    },
+    "sec6_ms_hacked": {
+      "name": "Microsoft Support",
+      "title": "How to recover a hacked or compromised Microsoft account",
+      "url": "https://support.microsoft.com/en-us/accounts-billing/manage/how-to-recover-a-hacked-or-compromised-microsoft-account",
+      "type": "Official help guide",
+      "cost": "Free to read; no payment needed.",
+      "caveat": "Personal Microsoft accounts only; work/school accounts require your administrator.",
+      "checked": "2026-12-30",
+      "verification": "Official page reachable",
+      "domain": "support.microsoft.com"
+    },
+    "sec6_ms_recovery": {
+      "name": "Microsoft Support",
+      "title": "Help with the Microsoft account recovery form",
+      "url": "https://support.microsoft.com/en-us/accounts-billing/manage/help-with-the-microsoft-account-recovery-form",
+      "type": "Official help guide",
+      "cost": "Free to read; no payment needed.",
+      "caveat": "Do not enter personal details anywhere but Microsoft's genuine form. Recovery is not guaranteed.",
+      "checked": "2026-12-30",
+      "verification": "Official page reachable",
+      "domain": "support.microsoft.com"
+    },
+    "sec6_ms_mfa": {
+      "name": "Microsoft Support",
+      "title": "How to use two-step verification with your Microsoft account",
+      "url": "https://support.microsoft.com/en-us/accounts-billing/security/how-to-use-two-step-verification-with-your-microsoft-account",
+      "type": "Official help guide",
+      "cost": "Free to read; no payment needed.",
+      "caveat": "Set up supported alternate verification; employer accounts follow their own policy.",
+      "checked": "2026-12-30",
+      "verification": "Official page reachable",
+      "domain": "support.microsoft.com"
+    },
+    "sec6_wa_recover": {
+      "name": "WhatsApp Help Center",
+      "title": "How to recover a compromised account",
+      "url": "https://faq.whatsapp.com/1131652977717250/",
+      "type": "Official help guide",
+      "cost": "Free to read; no payment needed.",
+      "caveat": "Only recover your own account; never share an SMS code or PIN.",
+      "checked": "2026-12-30",
+      "verification": "Official page reachable",
+      "domain": "faq.whatsapp.com"
+    },
+    "sec6_wa_secure": {
+      "name": "WhatsApp Help Center",
+      "title": "Account security tips",
+      "url": "https://faq.whatsapp.com/1095301557782068/",
+      "type": "Official help guide",
+      "cost": "Free to read; no payment needed.",
+      "caveat": "Settings vary by platform. Never share a registration code with another person.",
+      "checked": "2026-12-30",
+      "verification": "Official page reachable",
+      "domain": "faq.whatsapp.com"
+    },
+    "sec6_ig_recover": {
+      "name": "Instagram Help Center",
+      "title": "How to recover and secure a hacked Instagram profile",
+      "url": "https://srt.facebook.com/help/instagram/149494825257596/",
+      "type": "Official help guide",
+      "cost": "Free to read; no payment needed.",
+      "caveat": "Only use the official recovery process; access to support options varies.",
+      "checked": "2026-12-30",
+      "verification": "Official source located",
+      "domain": "srt.facebook.com"
+    },
+    "sec6_x_hacked": {
+      "name": "X Help Center",
+      "title": "Help with my compromised account",
+      "url": "https://help.x.com/en/safety-and-security/x-account-compromised",
+      "type": "Official help guide",
+      "cost": "Free to read; no payment needed.",
+      "caveat": "Official account-owner workflow only. Recovery can take time.",
+      "checked": "2026-12-30",
+      "verification": "Official page reachable",
+      "domain": "help.x.com"
+    },
+    "sec6_ftc_social": {
+      "name": "FTC Consumer Advice",
+      "title": "How to recover your hacked email or social media account",
+      "url": "https://consumer.ftc.gov/articles/how-recover-your-hacked-email-or-social-media-account",
+      "type": "Official guide",
+      "cost": "Free to read; no payment needed.",
+      "caveat": "US publication; general containment principles useful elsewhere. Report through local authorities.",
+      "checked": "2026-12-30",
+      "verification": "Official page reachable",
+      "domain": "consumer.ftc.gov"
+    },
+    "sec6_ftc_pw": {
+      "name": "FTC Consumer Advice",
+      "title": "Creating strong passwords and other ways to protect your accounts",
+      "url": "https://consumer.ftc.gov/articles/creating-strong-passwords-and-other-ways-protect-your-accounts",
+      "type": "Official guide",
+      "cost": "Free to read; no payment needed.",
+      "caveat": "General information; no product ranking or guarantee.",
+      "checked": "2026-12-30",
+      "verification": "Official page reachable",
+      "domain": "consumer.ftc.gov"
+    },
+    "sec6_ftc_2fa": {
+      "name": "FTC Consumer Advice",
+      "title": "Use two-factor authentication to protect your accounts",
+      "url": "https://consumer.ftc.gov/articles/use-two-factor-authentication-protect-your-accounts",
+      "type": "Official guide",
+      "cost": "Free to read; no payment needed.",
+      "caveat": "Authentication choices depend on the service. Never give a code to another person.",
+      "checked": "2026-12-30",
+      "verification": "Official page reachable",
+      "domain": "consumer.ftc.gov"
+    },
+    "sec6_ncsc_pm": {
+      "name": "UK National Cyber Security Centre",
+      "title": "Managing your passwords",
+      "url": "https://www.ncsc.gov.uk/collection/top-tips-for-staying-secure-online/password-managers",
+      "type": "Official guide",
+      "cost": "Free to read; no payment needed.",
+      "caveat": "General recommended practices; assess the platform and recovery process you need.",
+      "checked": "2026-12-30",
+      "verification": "Official page reachable",
+      "domain": "www.ncsc.gov.uk"
+    },
+    "sec6_fido_passkeys": {
+      "name": "FIDO Alliance",
+      "title": "FIDO Passkeys: Passwordless Authentication",
+      "url": "https://fidoalliance.org/passkeys/",
+      "type": "Industry standards education",
+      "cost": "Free to read; no payment needed.",
+      "caveat": "Passkeys differ by app and device; not every service supports them. Free educational material.",
+      "checked": "2026-12-30",
+      "verification": "Official page reachable",
+      "domain": "fidoalliance.org"
+    },
+    "sec6_bw_getstarted": {
+      "name": "Bitwarden",
+      "title": "Introductory guide to Bitwarden password manager",
+      "url": "https://bitwarden.com/blog/an-introductory-guide-on-how-to-use-bitwarden-password-manager/",
+      "type": "Official product guide",
+      "cost": "Free individual plan available; optional paid features.",
+      "caveat": "Free individual tier available; account required. Extra features may be paid.",
+      "checked": "2026-12-30",
+      "verification": "Official page reachable",
+      "domain": "bitwarden.com"
+    },
+    "sec6_bw_plans": {
+      "name": "Bitwarden",
+      "title": "Password manager plans",
+      "url": "https://bitwarden.com/help/password-manager-plans/",
+      "type": "Official product comparison",
+      "cost": "Free individual plan available; optional paid features.",
+      "caveat": "Basic individual tier is free; paid plans and prices may change. No need to upgrade for this learning path.",
+      "checked": "2026-12-30",
+      "verification": "Official page reachable",
+      "domain": "bitwarden.com"
+    },
+    "sec6_keepass": {
+      "name": "KeePassXC",
+      "title": "Getting Started Guide",
+      "url": "https://keepassxc.org/docs/KeePassXC_GettingStarted",
+      "type": "Official open-source documentation",
+      "cost": "Free, open-source local app and guide.",
+      "caveat": "Free local desktop vault; you are responsible for secure backup and recovery. Do not store vault key with vault.",
+      "checked": "2026-12-30",
+      "verification": "Official page reachable",
+      "domain": "keepassxc.org"
+    },
+    "sec6_ftc_phish": {
+      "name": "FTC Consumer Advice",
+      "title": "How to recognize and avoid phishing scams",
+      "url": "https://consumer.ftc.gov/articles/how-recognize-avoid-phishing-scams",
+      "type": "Official guide",
+      "cost": "Free to read; no payment needed.",
+      "caveat": "Do not interact with suspicious links, attachments or QR codes.",
+      "checked": "2026-12-30",
+      "verification": "Official page reachable",
+      "domain": "consumer.ftc.gov"
+    },
+    "sec6_ftc_scams": {
+      "name": "FTC Consumer Advice",
+      "title": "How to avoid a scam",
+      "url": "https://consumer.ftc.gov/articles/how-avoid-scam",
+      "type": "Official guide",
+      "cost": "Free to read; no payment needed.",
+      "caveat": "US publication with common warning signs; use official local reporting links where relevant.",
+      "checked": "2026-12-30",
+      "verification": "Official page reachable",
+      "domain": "consumer.ftc.gov"
+    },
+    "sec6_ftc_scammed": {
+      "name": "FTC Consumer Advice",
+      "title": "What to do if you were scammed",
+      "url": "https://consumer.ftc.gov/articles/what-do-if-you-were-scammed",
+      "type": "Official guide",
+      "cost": "Free to read; no payment needed.",
+      "caveat": "Contact your bank or payment provider promptly if money was sent. US reporting details only.",
+      "checked": "2026-12-30",
+      "verification": "Official page reachable",
+      "domain": "consumer.ftc.gov"
+    },
+    "sec6_ftc_idtheft": {
+      "name": "FTC Consumer Advice",
+      "title": "What to know about identity theft",
+      "url": "https://consumer.ftc.gov/articles/what-know-about-identity-theft",
+      "type": "Official guide",
+      "cost": "Free to read; no payment needed.",
+      "caveat": "US-specific recovery/reporting information; follow your own country's official process.",
+      "checked": "2026-12-30",
+      "verification": "Official page reachable",
+      "domain": "consumer.ftc.gov"
+    },
+    "sec6_india_book": {
+      "name": "CERT-In",
+      "title": "Internet Safety Awareness Booklet",
+      "url": "https://cert-in.org.in/PDF/ISA_Booklet.pdf",
+      "type": "Official PDF handbook",
+      "cost": "Free to read; no payment needed.",
+      "caveat": "India-specific general awareness; official reporting routes and advice can evolve.",
+      "checked": "2026-12-30",
+      "verification": "Official page reachable",
+      "domain": "cert-in.org.in"
+    },
+    "sec6_india_suspect": {
+      "name": "Indian National Cyber Crime Reporting Portal",
+      "title": "Report a suspect",
+      "url": "https://cybercrime.gov.in/Webform/cyber_suspect.aspx",
+      "type": "Official reporting page",
+      "cost": "Free to read; no payment needed.",
+      "caveat": "India only. Do not submit test data or speculative allegations; submit only a genuine report you choose to make.",
+      "checked": "2026-12-30",
+      "verification": "Official page reachable",
+      "domain": "cybercrime.gov.in"
+    },
+    "sec6_india_senior": {
+      "name": "CERT-In",
+      "title": "Cyber security booklet for senior citizens",
+      "url": "https://cert-in.org.in/PDF/Sr_Citizen_Cyber_Security_booklet.pdf",
+      "type": "Official PDF handbook",
+      "cost": "Free to read; no payment needed.",
+      "caveat": "India-specific educational resource. Share with permission; avoid sending personal information in group chats.",
+      "checked": "2026-12-30",
+      "verification": "Official page reachable",
+      "domain": "cert-in.org.in"
+    },
+    "sec6_ftc_calls": {
+      "name": "FTC Consumer Advice",
+      "title": "How to handle unexpected calls that claim your money is at risk",
+      "url": "https://consumer.ftc.gov/consumer-alerts/2026/01/how-handle-unexpected-calls-claim-your-money-risk",
+      "type": "Official alert",
+      "cost": "Free to read; no payment needed.",
+      "caveat": "Unexpected threats should be independently verified; use official contact channels.",
+      "checked": "2026-12-30",
+      "verification": "Official page reachable",
+      "domain": "consumer.ftc.gov"
+    },
+    "sec6_android_updates": {
+      "name": "Android Help",
+      "title": "Check and update your Android version",
+      "url": "https://support.google.com/android/answer/7680439?hl=en",
+      "type": "Official help guide",
+      "cost": "Free to read; no payment needed.",
+      "caveat": "Update availability depends on phone model, carrier and manufacturer. Back up first.",
+      "checked": "2026-12-30",
+      "verification": "Official page reachable",
+      "domain": "support.google.com"
+    },
+    "sec6_android_play": {
+      "name": "Android Help",
+      "title": "Use Google Play Protect to help keep your apps safe",
+      "url": "https://support.google.com/android/answer/2812853?hl=en",
+      "type": "Official help guide",
+      "cost": "Free to read; no payment needed.",
+      "caveat": "Play Protect cannot catch every unsafe app. Use trusted sources and updates.",
+      "checked": "2026-12-30",
+      "verification": "Official page reachable",
+      "domain": "support.google.com"
+    },
+    "sec6_android_permissions": {
+      "name": "Android Help",
+      "title": "Change app permissions on your Android phone",
+      "url": "https://support.google.com/android/answer/9431959?hl=en",
+      "type": "Official help guide",
+      "cost": "Free to read; no payment needed.",
+      "caveat": "Permission names vary by Android version. Change only access you no longer need.",
+      "checked": "2026-12-30",
+      "verification": "Official page reachable",
+      "domain": "support.google.com"
+    },
+    "sec6_android_dashboard": {
+      "name": "Android Help",
+      "title": "Manage permissions from the privacy dashboard",
+      "url": "https://support.google.com/android/answer/13530434?hl=en",
+      "type": "Official help guide",
+      "cost": "Free to read; no payment needed.",
+      "caveat": "Recent Android versions may show different permission history. Only review your own device.",
+      "checked": "2026-12-30",
+      "verification": "Official page reachable",
+      "domain": "support.google.com"
+    },
+    "sec6_android_backup": {
+      "name": "Android Help",
+      "title": "Back up or restore data on your Android device",
+      "url": "https://support.google.com/android/answer/2819582?hl=en",
+      "type": "Official help guide",
+      "cost": "Free to read; no payment needed.",
+      "caveat": "Not every app backs up all its data. Account storage limits apply.",
+      "checked": "2026-12-30",
+      "verification": "Official page reachable",
+      "domain": "support.google.com"
+    },
+    "sec6_apple_theft": {
+      "name": "Apple Support",
+      "title": "About Stolen Device Protection for iPhone",
+      "url": "https://support.apple.com/en-us/120340",
+      "type": "Official help guide",
+      "cost": "Free to read; no payment needed.",
+      "caveat": "Compatible versions required; understand security delays and recovery methods before enabling.",
+      "checked": "2026-12-30",
+      "verification": "Official page reachable",
+      "domain": "support.apple.com"
+    },
+    "sec6_apple_permissions": {
+      "name": "Apple Support",
+      "title": "Control access to information in apps on iPhone",
+      "url": "https://support.apple.com/en-ca/guide/iphone/iph251e92810/27/ios/27",
+      "type": "Official help guide",
+      "cost": "Free to read; no payment needed.",
+      "caveat": "Review app needs before revoking access; features vary by OS version.",
+      "checked": "2026-12-30",
+      "verification": "Official page reachable",
+      "domain": "support.apple.com"
+    },
+    "sec6_apple_backup": {
+      "name": "Apple Support",
+      "title": "How to back up your iPhone or iPad with your Mac",
+      "url": "https://support.apple.com/en-us/108796",
+      "type": "Official help guide",
+      "cost": "Free to read; no payment needed.",
+      "caveat": "Requires a Mac and cable or configured sync. Encrypted backups require secure password storage.",
+      "checked": "2026-12-30",
+      "verification": "Official page reachable",
+      "domain": "support.apple.com"
+    },
+    "sec6_ncsc_devices": {
+      "name": "UK National Cyber Security Centre",
+      "title": "Protect your devices",
+      "url": "https://www.ncsc.gov.uk/collection/top-tips-for-staying-secure-online/protect-your-devices",
+      "type": "Official guide",
+      "cost": "Free to read; no payment needed.",
+      "caveat": "Choose supported software and follow your manufacturer's instructions before making changes.",
+      "checked": "2026-12-30",
+      "verification": "Official page reachable",
+      "domain": "www.ncsc.gov.uk"
+    },
+    "sec6_windows_update": {
+      "name": "Microsoft Support",
+      "title": "Install Windows updates",
+      "url": "https://support.microsoft.com/en-us/windows/deployment/updates-lifecycle/install-windows-updates",
+      "type": "Official help guide",
+      "cost": "Free to read; no payment needed.",
+      "caveat": "For supported Windows versions. Verify compatibility, backups and work-device policies first.",
+      "checked": "2026-12-30",
+      "verification": "Official page reachable",
+      "domain": "support.microsoft.com"
+    },
+    "sec6_windows_security": {
+      "name": "Microsoft Support",
+      "title": "Device security in the Windows Security app",
+      "url": "https://support.microsoft.com/en-gb/windows/security/windows-security/device-security-in-the-windows-security-app",
+      "type": "Official help guide",
+      "cost": "Free to read; no payment needed.",
+      "caveat": "Availability is hardware and edition-dependent. Do not change firmware settings casually.",
+      "checked": "2026-12-30",
+      "verification": "Official page reachable",
+      "domain": "support.microsoft.com"
+    },
+    "sec6_windows_encryption": {
+      "name": "Microsoft Support",
+      "title": "Device encryption in Windows",
+      "url": "https://support.microsoft.com/en-us/windows/security/encryption/device-encryption-in-windows",
+      "type": "Official help guide",
+      "cost": "Free to read; no payment needed.",
+      "caveat": "Recovery keys must be securely backed up before changes. Features depend on device hardware.",
+      "checked": "2026-12-30",
+      "verification": "Official page reachable",
+      "domain": "support.microsoft.com"
+    },
+    "sec6_mac_filevault": {
+      "name": "Apple Support",
+      "title": "Protect data on your Mac with FileVault",
+      "url": "https://support.apple.com/en-bh/guide/mac-help/mh11785/mac",
+      "type": "Official help guide",
+      "cost": "Free to read; no payment needed.",
+      "caveat": "Keep a safe independent recovery method. Device encryption cannot replace backups.",
+      "checked": "2026-12-30",
+      "verification": "Official page reachable",
+      "domain": "support.apple.com"
+    },
+    "sec6_mac_tm": {
+      "name": "Apple Support",
+      "title": "Keep your Time Machine backup disk for Mac secure",
+      "url": "https://support.apple.com/en-nz/guide/mac-help/mh21241/27/mac/27",
+      "type": "Official help guide",
+      "cost": "Free to read; no payment needed.",
+      "caveat": "Requires a supported drive and adequate storage; protect the backup password.",
+      "checked": "2026-12-30",
+      "verification": "Official page reachable",
+      "domain": "support.apple.com"
+    },
+    "sec6_windows_backup": {
+      "name": "Microsoft Support",
+      "title": "Choose a backup solution in Windows",
+      "url": "https://support.microsoft.com/en-us/windows/experience/backup-recovery/choose-a-backup-solution-in-windows",
+      "type": "Official help guide",
+      "cost": "Free to read; no payment needed.",
+      "caveat": "Options may require local drive capacity or paid cloud storage beyond free allowances.",
+      "checked": "2026-12-30",
+      "verification": "Official page reachable",
+      "domain": "support.microsoft.com"
+    },
+    "sec6_office_meta": {
+      "name": "Microsoft Support",
+      "title": "Remove hidden data and personal information by inspecting documents",
+      "url": "https://support.microsoft.com/en-us/office/collab-files/remove-hidden-data-and-personal-information-by-inspecting-documents-presentations-or-workbooks",
+      "type": "Official help guide",
+      "cost": "Free to read; no payment needed.",
+      "caveat": "Document Inspector availability varies; work on a copy. It is not a guarantee of removing all hidden information.",
+      "checked": "2026-12-30",
+      "verification": "Official page reachable",
+      "domain": "support.microsoft.com"
+    },
+    "sec6_drive_share": {
+      "name": "Google Drive Help",
+      "title": "Share and manage access to files and folders",
+      "url": "https://support.google.com/drive/answer/7166529?hl=en",
+      "type": "Official help guide",
+      "cost": "Free to read; no payment needed.",
+      "caveat": "Permissions do not keep recipients from taking screenshots or retaining copies. Review sharing in your own workspace.",
+      "checked": "2026-12-30",
+      "verification": "Official page reachable",
+      "domain": "support.google.com"
+    },
+    "sec6_drive_tips": {
+      "name": "Google Workspace Learning Center",
+      "title": "Tips to share your files",
+      "url": "https://support.google.com/a/users/answer/13004062?hl=en",
+      "type": "Official learning guide",
+      "cost": "Free to read; no payment needed.",
+      "caveat": "Some controls are account- or administrator-dependent. Use the narrowest access.",
+      "checked": "2026-12-30",
+      "verification": "Official page reachable",
+      "domain": "support.google.com"
+    },
+    "sec6_photo_meta": {
+      "name": "Apple Personal Safety",
+      "title": "Manage location metadata in Photos",
+      "url": "https://support.apple.com/guide/personal-safety/manage-location-metadata-in-photos-ips0d7a5df82/web",
+      "type": "Official help guide",
+      "cost": "Free to read; no payment needed.",
+      "caveat": "Removing location does not remove identifying visual details or all metadata.",
+      "checked": "2026-12-30",
+      "verification": "Official page reachable",
+      "domain": "support.apple.com"
+    },
+    "sec6_photo_info": {
+      "name": "Apple Support",
+      "title": "See photo and video information on iPhone",
+      "url": "https://support.apple.com/guide/iphone/see-photo-and-video-information-iph0edb9c18f/ios",
+      "type": "Official help guide",
+      "cost": "Free to read; no payment needed.",
+      "caveat": "Device/OS availability varies; visual inspection is still essential.",
+      "checked": "2026-12-30",
+      "verification": "Official page reachable",
+      "domain": "support.apple.com"
+    },
+    "sec6_eff_meta": {
+      "name": "Electronic Frontier Foundation",
+      "title": "Why communication metadata matters",
+      "url": "https://ssd.eff.org/module/why-metadata-matters",
+      "type": "Nonprofit privacy education",
+      "cost": "Free to read; no payment needed.",
+      "caveat": "Examples explain metadata risks; no tool can guarantee complete anonymity.",
+      "checked": "2026-12-30",
+      "verification": "Official page reachable",
+      "domain": "ssd.eff.org"
+    },
+    "sec6_google_remove": {
+      "name": "Google Search Help",
+      "title": "Find and remove personal info in Google Search results",
+      "url": "https://support.google.com/websearch/answer/12719076?hl=en",
+      "type": "Official help guide",
+      "cost": "Free to read; no payment needed.",
+      "caveat": "Eligibility and availability vary. Search removal does not remove the original publisher's content.",
+      "checked": "2026-12-30",
+      "verification": "Official page reachable",
+      "domain": "support.google.com"
+    },
+    "sec6_google_private": {
+      "name": "Google Search Help",
+      "title": "Remove my private info from Google Search",
+      "url": "https://support.google.com/websearch/answer/9673730?hl=en",
+      "type": "Official help guide",
+      "cost": "Free to read; no payment needed.",
+      "caveat": "Reporting is subject to review and removal policy. Use only for your own information or authorized representation.",
+      "checked": "2026-12-30",
+      "verification": "Official page reachable",
+      "domain": "support.google.com"
+    },
+    "sec6_ftc_people": {
+      "name": "FTC Consumer Advice",
+      "title": "What to know about people search sites that sell your information",
+      "url": "https://consumer.ftc.gov/articles/what-know-about-people-search-sites-sell-your-information",
+      "type": "Official guide",
+      "cost": "Free to read; no payment needed.",
+      "caveat": "US context; opt-outs may be reversible or require identity verification. Do not provide excessive data.",
+      "checked": "2026-12-30",
+      "verification": "Official page reachable",
+      "domain": "consumer.ftc.gov"
+    },
+    "sec6_g_connections": {
+      "name": "Google Account Help",
+      "title": "Manage links between your Google Account and third-party apps",
+      "url": "https://support.google.com/accounts/answer/13533235?hl=en",
+      "type": "Official help guide",
+      "cost": "Free to read; no payment needed.",
+      "caveat": "Disconnecting an app can affect functionality and may not delete data it already received.",
+      "checked": "2026-12-30",
+      "verification": "Official page reachable",
+      "domain": "support.google.com"
+    },
+    "sec6_g_activity": {
+      "name": "Google Account Help",
+      "title": "Find and control your Web & App Activity",
+      "url": "https://support.google.com/accounts/answer/54068?hl=en",
+      "type": "Official help guide",
+      "cost": "Free to read; no payment needed.",
+      "caveat": "Review deletion effects and preferences before changing settings.",
+      "checked": "2026-12-30",
+      "verification": "Official page reachable",
+      "domain": "support.google.com"
+    },
+    "sec6_apple_safety": {
+      "name": "Apple Personal Safety",
+      "title": "What is Safety Check?",
+      "url": "https://support.apple.com/guide/personal-safety/what-is-safety-check-ips8f999254d/web",
+      "type": "Official help guide",
+      "cost": "Free to read; no payment needed.",
+      "caveat": "Use only on own device. Changes to sharing may be noticed; follow Apple's safety advice and prioritize personal safety.",
+      "checked": "2026-12-30",
+      "verification": "Official page reachable",
+      "domain": "support.apple.com"
+    },
+    "sec6_ftc_homewifi": {
+      "name": "FTC Consumer Advice",
+      "title": "How to secure your home Wi-Fi network",
+      "url": "https://consumer.ftc.gov/articles/how-secure-your-home-wi-fi-network",
+      "type": "Official guide",
+      "cost": "Free to read; no payment needed.",
+      "caveat": "Router settings vary. Do not alter networks you do not own or administer; confirm with ISP.",
+      "checked": "2026-12-30",
+      "verification": "Official page reachable",
+      "domain": "consumer.ftc.gov"
+    },
+    "sec6_ftc_publicwifi": {
+      "name": "FTC Consumer Advice",
+      "title": "Are public Wi-Fi networks safe? What you need to know",
+      "url": "https://consumer.ftc.gov/articles/are-public-wi-fi-networks-safe-what-you-need-know",
+      "type": "Official guide",
+      "cost": "Free to read; no payment needed.",
+      "caveat": "HTTPS does not establish trustworthiness of a website. Avoid sensitive activity on unknown networks.",
+      "checked": "2026-12-30",
+      "verification": "Official page reachable",
+      "domain": "consumer.ftc.gov"
+    },
+    "sec6_ftc_cameras": {
+      "name": "FTC Consumer Advice",
+      "title": "How to secure your home security cameras",
+      "url": "https://consumer.ftc.gov/articles/how-secure-your-home-security-cameras",
+      "type": "Official guide",
+      "cost": "Free to read; no payment needed.",
+      "caveat": "Review vendor support, update policies, access and camera placement.",
+      "checked": "2026-12-30",
+      "verification": "Official page reachable",
+      "domain": "consumer.ftc.gov"
+    },
+    "sec6_ftc_iot": {
+      "name": "FTC Consumer Advice",
+      "title": "Securing your internet-connected devices at home",
+      "url": "https://consumer.ftc.gov/articles/securing-your-internet-connected-devices-home",
+      "type": "Official guide",
+      "cost": "Free to read; no payment needed.",
+      "caveat": "Follow device manufacturer's support instructions and consider replacement of unsupported devices.",
+      "checked": "2026-12-30",
+      "verification": "Official page reachable",
+      "domain": "consumer.ftc.gov"
+    },
+    "sec6_ncsc_backup": {
+      "name": "UK National Cyber Security Centre",
+      "title": "Backing up your data (small organisations)",
+      "url": "https://www.ncsc.gov.uk/collection/small-organisations-guide-to-cyber-security/backing-up-your-data",
+      "type": "Official guide",
+      "cost": "Free to read; no payment needed.",
+      "caveat": "Use tested backups with access restrictions. Cloud storage can have fees; confirm restore integrity.",
+      "checked": "2026-12-30",
+      "verification": "Official page reachable",
+      "domain": "www.ncsc.gov.uk"
+    },
+    "sec6_ncsc_data": {
+      "name": "UK National Cyber Security Centre",
+      "title": "Protect your data",
+      "url": "https://www.ncsc.gov.uk/collection/top-tips-for-staying-secure-online/protect-your-data",
+      "type": "Official guide",
+      "cost": "Free to read; no payment needed.",
+      "caveat": "Protect important data and use tested backups; restoring files is not guaranteed.",
+      "checked": "2026-12-30",
+      "verification": "Official page reachable",
+      "domain": "www.ncsc.gov.uk"
+    },
+    "sec6_ncsc_ransom": {
+      "name": "UK National Cyber Security Centre",
+      "title": "Mitigating malware and ransomware attacks",
+      "url": "https://www.ncsc.gov.uk/guidance/mitigating-malware-and-ransomware-attacks",
+      "type": "Official defensive guide",
+      "cost": "Free to read; no payment needed.",
+      "caveat": "Defensive guidance only. For a suspected incident involve your authorized IT/security team.",
+      "checked": "2026-12-30",
+      "verification": "Official page reachable",
+      "domain": "www.ncsc.gov.uk"
+    },
+    "sec6_cisa_ransom": {
+      "name": "CISA",
+      "title": "StopRansomware Guide",
+      "url": "https://www.cisa.gov/sites/default/files/2025-03/StopRansomware-Guide%20508.pdf",
+      "type": "Official PDF defensive guide",
+      "cost": "Free to read; no payment needed.",
+      "caveat": "US incident-reporting context. Follow organizational incident response procedures; do not attempt retaliation.",
+      "checked": "2026-12-30",
+      "verification": "Official source located",
+      "domain": "www.cisa.gov"
+    },
+    "sec6_ncsc_small_devices": {
+      "name": "UK National Cyber Security Centre",
+      "title": "Protecting your devices (small organisations)",
+      "url": "https://www.ncsc.gov.uk/collection/small-organisations-guide-to-cyber-security/protecting-your-devices",
+      "type": "Official defensive guide",
+      "cost": "Free to read; no payment needed.",
+      "caveat": "For authorized work devices. Verify organizational policy before settings changes.",
+      "checked": "2026-12-30",
+      "verification": "Official page reachable",
+      "domain": "www.ncsc.gov.uk"
+    },
+    "sec6_ncsc_small_email": {
+      "name": "UK National Cyber Security Centre",
+      "title": "Secure your email (small organisations)",
+      "url": "https://www.ncsc.gov.uk/collection/small-organisations-guide-to-cyber-security/secure-your-email",
+      "type": "Official defensive guide",
+      "cost": "Free to read; no payment needed.",
+      "caveat": "Admin controls require authorized access and can affect mail delivery.",
+      "checked": "2026-12-30",
+      "verification": "Official page reachable",
+      "domain": "www.ncsc.gov.uk"
+    },
+    "sec6_ftc_small": {
+      "name": "Federal Trade Commission",
+      "title": "Cybersecurity for small business",
+      "url": "https://www.ftc.gov/business-guidance/small-businesses/cybersecurity",
+      "type": "Official business guide",
+      "cost": "Free to read; no payment needed.",
+      "caveat": "US guidance is educational, not individualized regulatory or legal advice.",
+      "checked": "2026-12-30",
+      "verification": "Official page reachable",
+      "domain": "www.ftc.gov"
+    },
+    "sec6_ftc_vendor": {
+      "name": "Federal Trade Commission",
+      "title": "Cybersecurity for small business: Vendor security",
+      "url": "https://www.ftc.gov/business-guidance/blog/2018/12/cybersecurity-small-business-vendor-security",
+      "type": "Official business guide",
+      "cost": "Free to read; no payment needed.",
+      "caveat": "General education; legal or contractual requirements vary.",
+      "checked": "2026-12-30",
+      "verification": "Official page reachable",
+      "domain": "www.ftc.gov"
+    },
+    "sec6_ftc_start": {
+      "name": "Federal Trade Commission",
+      "title": "Start with Security: A guide for business",
+      "url": "https://www.ftc.gov/business-guidance/resources/start-security-guide-business",
+      "type": "Official business guide",
+      "cost": "Free to read; no payment needed.",
+      "caveat": "Examples are US-specific general security guidance; not a legal compliance guarantee.",
+      "checked": "2026-12-30",
+      "verification": "Official page reachable",
+      "domain": "www.ftc.gov"
+    },
+    "sec6_github_push": {
+      "name": "GitHub Docs",
+      "title": "Push protection",
+      "url": "https://docs.github.com/en/code-security/concepts/secret-security/push-protection",
+      "type": "Official developer documentation",
+      "cost": "Free to read; no payment needed.",
+      "caveat": "Availability varies by repositories and plan; never test with real secrets.",
+      "checked": "2026-12-30",
+      "verification": "Official page reachable",
+      "domain": "docs.github.com"
+    },
+    "sec6_github_remove": {
+      "name": "GitHub Docs",
+      "title": "Removing sensitive data from a repository",
+      "url": "https://docs.github.com/en/authentication/keeping-your-account-and-data-secure/removing-sensitive-data-from-a-repository",
+      "type": "Official developer documentation",
+      "cost": "Free to read; no payment needed.",
+      "caveat": "Revoke real exposed credentials first. Coordinate any history rewrite with collaborators.",
+      "checked": "2026-12-30",
+      "verification": "Official page reachable",
+      "domain": "docs.github.com"
+    },
+    "sec6_github_prevent": {
+      "name": "GitHub Docs",
+      "title": "Best practices for preventing data leaks in your organization",
+      "url": "https://docs.github.com/en/code-security/tutorials/secure-your-organization/prevent-data-leaks",
+      "type": "Official developer documentation",
+      "cost": "Free to read; no payment needed.",
+      "caveat": "Some organizational controls require a paid plan/admin access; read and choose available measures.",
+      "checked": "2026-12-30",
+      "verification": "Official page reachable",
+      "domain": "docs.github.com"
+    },
+    "sec6_owasp_asvs": {
+      "name": "OWASP",
+      "title": "Application Security Verification Standard",
+      "url": "https://asvs.owasp.org/",
+      "type": "Open security standard",
+      "cost": "Free to read; no payment needed.",
+      "caveat": "Free standard for authorized software verification. Use requirements to prevent flaws, not to test strangers' systems.",
+      "checked": "2026-12-30",
+      "verification": "Official page reachable",
+      "domain": "asvs.owasp.org"
+    },
+    "sec6_owasp_design": {
+      "name": "OWASP Cheat Sheet Series",
+      "title": "Secure product design",
+      "url": "https://cheatsheetseries.owasp.org/cheatsheets/Secure_Product_Design_Cheat_Sheet.html",
+      "type": "Open defensive guide",
+      "cost": "Free to read; no payment needed.",
+      "caveat": "Use only on your own or explicitly authorized products and data.",
+      "checked": "2026-12-30",
+      "verification": "Official page reachable",
+      "domain": "cheatsheetseries.owasp.org"
+    },
+    "sec6_owasp_dev": {
+      "name": "OWASP Cheat Sheet Series",
+      "title": "Secure application development",
+      "url": "https://cheatsheetseries.owasp.org/cheatsheets/Secure_Application_Development_Cheat_Sheet.html",
+      "type": "Open defensive guide",
+      "cost": "Free to read; no payment needed.",
+      "caveat": "Use defensive development practices, never attempt intrusion on others' systems.",
+      "checked": "2026-12-30",
+      "verification": "Official page reachable",
+      "domain": "cheatsheetseries.owasp.org"
+    },
+    "sec6_ms_course": {
+      "name": "Microsoft Learn",
+      "title": "Describe the concepts of cybersecurity",
+      "url": "https://learn.microsoft.com/training/paths/describe-basic-concepts-of-cybersecurity/",
+      "type": "Free learning path",
+      "cost": "Free learning material; optional credential may cost extra.",
+      "caveat": "Free study content; optional professional exams or cloud resources may cost extra.",
+      "checked": "2026-12-30",
+      "verification": "Official page reachable",
+      "domain": "learn.microsoft.com"
+    },
+    "sec6_cisco_intro": {
+      "name": "Cisco Networking Academy",
+      "title": "Introduction to cybersecurity",
+      "url": "https://www.netacad.com/courses/introduction-to-cybersecurity?courseLang=en-US",
+      "type": "Free online course",
+      "cost": "Free listed course; account may be required.",
+      "caveat": "Free course listing; enrollment may require a Cisco account. Certification or other courses may cost extra.",
+      "checked": "2026-12-30",
+      "verification": "Official page reachable",
+      "domain": "www.netacad.com"
+    },
+    "sec6_nice_career": {
+      "name": "NIST NICE",
+      "title": "Cybersecurity career pathway resources",
+      "url": "https://www.nist.gov/itl/applied-cybersecurity/nice/cybersecurity-career-pathway-resources",
+      "type": "Official career resources",
+      "cost": "Free to read; no payment needed.",
+      "caveat": "US framework can help map skills; career requirements vary by location/employer.",
+      "checked": "2026-12-30",
+      "verification": "Official page reachable",
+      "domain": "www.nist.gov"
+    },
+    "sec6_nice_roles": {
+      "name": "NIST NICE",
+      "title": "Occupations, jobs and work roles",
+      "url": "https://www.nist.gov/itl/applied-cybersecurity/nice/nice-framework-resource-center/occupations-jobs-and-work-roles",
+      "type": "Official career guide",
+      "cost": "Free to read; no payment needed.",
+      "caveat": "Job titles and hiring requirements vary. Work roles are descriptive, not hiring promises.",
+      "checked": "2026-12-30",
+      "verification": "Official page reachable",
+      "domain": "www.nist.gov"
+    },
+    "sec6_ms_crypto": {
+      "name": "Microsoft Learn",
+      "title": "Describe concepts of cryptography",
+      "url": "https://learn.microsoft.com/en-us/training/modules/describe-concepts-of-cryptography/",
+      "type": "Free learning module",
+      "cost": "Free learning material; optional credential may cost extra.",
+      "caveat": "Conceptual education; do not invent cryptography for production.",
+      "checked": "2026-12-30",
+      "verification": "Official page reachable",
+      "domain": "learn.microsoft.com"
+    },
+    "sec6_ms_methods": {
+      "name": "Microsoft Learn",
+      "title": "Describe security concepts and methodologies",
+      "url": "https://learn.microsoft.com/en-us/training/modules/describe-security-concepts-methodologies/",
+      "type": "Free learning module",
+      "cost": "Free learning material; optional credential may cost extra.",
+      "caveat": "Educational exercises only; no certification or hiring outcome promised.",
+      "checked": "2026-12-30",
+      "verification": "Official page reachable",
+      "domain": "learn.microsoft.com"
+    }
+  },
+  "goals": [
+    {
+      "id": "sec6-account-recovery",
+      "label": "Recover a compromised account",
+      "detail": "Regain access through the legitimate provider, prevent repeat compromise and notify affected people when appropriate.",
+      "group": "Account protection",
+      "keywords": [
+        "account hacked",
+        "lost email account",
+        "instagram hacked",
+        "recover WhatsApp",
+        "account takeover",
+        "compromised login",
+        "forgot password",
+        "unusual login"
+      ],
+      "question": "Which account are you trying to recover?",
+      "choices": [
+        {
+          "id": "google",
+          "label": "Google or Gmail",
+          "detail": "Recover a personal Google account and review security activity.",
+          "why": "Email often controls access to other services; regain control before changing downstream credentials.",
+          "items": [
+            {
+              "id": "sec6_g_hacked",
+              "action": "Use Google’s official recovery and suspicious-activity guide."
+            },
+            {
+              "id": "sec6_g_check",
+              "action": "Review the Security Checkup suggestions on a trusted device."
+            },
+            {
+              "id": "sec6_g_checkpass",
+              "action": "Check whether passwords saved in Google Password Manager are flagged."
+            }
+          ],
+          "steps": [
+            "On a trusted device, open the official provider site yourself instead of clicking sign-in links from messages.",
+            "Use recovery only for your own account; review recent security activity and unknown devices after access is restored.",
+            "Change compromised or reused passwords through each service and check recovery email, phone, and mail-forwarding rules.",
+            "Warn contacts if deceptive messages were sent from you, and monitor new security alerts."
+          ]
+        },
+        {
+          "id": "apple",
+          "label": "Apple Account",
+          "detail": "Use secure trusted-device and account recovery methods.",
+          "why": "The correct procedure depends on whether you still control a trusted device.",
+          "items": [
+            {
+              "id": "sec6_apple_hacked",
+              "action": "Follow Apple’s compromised-account guide."
+            },
+            {
+              "id": "sec6_apple_forgot",
+              "action": "Review the actual reset path if you cannot sign in."
+            },
+            {
+              "id": "sec6_apple_theft",
+              "action": "Read how Stolen Device Protection works after recovery, if your device supports it."
+            }
+          ],
+          "steps": [
+            "Check whether you still control your recovery email or trusted phone/device.",
+            "Follow Apple’s official instructions and avoid services claiming they can fast-track account recovery.",
+            "After access returns, review recognized devices, trusted phone numbers and unwanted sharing.",
+            "Set an independent recovery method and keep it in a safe place before relying on device protection."
+          ]
+        },
+        {
+          "id": "microsoft",
+          "label": "Microsoft or Outlook",
+          "detail": "Recover your personal Microsoft account.",
+          "why": "The official sign-in helper routes you to the appropriate recovery process.",
+          "items": [
+            {
+              "id": "sec6_ms_hacked",
+              "action": "Use Microsoft’s compromised-account help."
+            },
+            {
+              "id": "sec6_ms_recovery",
+              "action": "Use the recovery-form guidance only if the official flow requests it."
+            },
+            {
+              "id": "sec6_ms_mfa",
+              "action": "Set up supported alternate verification after recovering access."
+            }
+          ],
+          "steps": [
+            "Use a clean trusted device and Microsoft’s genuine sign-in page.",
+            "If the recovery form is required, fill it yourself with information you legitimately own.",
+            "After access returns, review devices, mailbox forwarding and unexpected changes; remove unauthorized access.",
+            "Set stronger unique credentials and preserve independent supported verification methods."
+          ]
+        },
+        {
+          "id": "social",
+          "label": "Social media or messaging",
+          "detail": "Recover Instagram, X or WhatsApp without paying a recovery agent.",
+          "why": "A social platform requires account-specific proof, and scam recovery agents commonly exploit urgent situations.",
+          "items": [
+            {
+              "id": "sec6_ig_recover",
+              "action": "Use the official Instagram account recovery instructions if that is your service."
+            },
+            {
+              "id": "sec6_x_hacked",
+              "action": "Use the official X compromised-account help if that is your service."
+            },
+            {
+              "id": "sec6_wa_recover",
+              "action": "Use the official WhatsApp recovery guide if that is your service."
+            }
+          ],
+          "steps": [
+            "Confirm the genuine app or site domain and start only the relevant account-owner flow.",
+            "Do not send an OTP, login link or backup code to anyone offering private recovery assistance.",
+            "Review linked devices, recovery methods, sessions, posts and messages after access returns.",
+            "Tell affected contacts through a trusted channel not to respond to suspicious requests sent in your name."
+          ]
+        }
+      ],
+      "notice": "This is general defensive guidance, not account recovery on your behalf. Only access your own accounts or accounts you are explicitly authorized to manage."
+    },
+    {
+      "id": "sec6-passwords-passkeys",
+      "label": "Set up passwords, passkeys and recovery",
+      "detail": "Replace credential reuse with a plan you can actually maintain.",
+      "group": "Account protection",
+      "keywords": [
+        "password manager",
+        "passkey setup",
+        "2FA",
+        "MFA",
+        "strong password",
+        "password vault",
+        "backup codes",
+        "protect sign in"
+      ],
+      "question": "Which sign-in setup fits you?",
+      "choices": [
+        {
+          "id": "builtin",
+          "label": "Use built-in password manager",
+          "detail": "For people already using Google or Apple on personal devices.",
+          "why": "A built-in manager may be the lowest-friction path if your devices and account are secured.",
+          "items": [
+            {
+              "id": "sec6_g_manager",
+              "action": "Review Google Password Manager setup if you use Chrome or Android."
+            },
+            {
+              "id": "sec6_apple_passwords",
+              "action": "Review Apple’s Passwords app if you use compatible Apple devices."
+            },
+            {
+              "id": "sec6_g_passkeys",
+              "action": "Learn how Google accounts support passkeys."
+            }
+          ],
+          "steps": [
+            "Identify your two most important accounts: usually email and the primary device account.",
+            "Protect the platform account and device screen lock before storing new credentials.",
+            "Create a strong unique credential, or a passkey where supported, for each owned account.",
+            "Test the intended sign-in and verify an independent recovery method without logging out all devices."
+          ]
+        },
+        {
+          "id": "portable",
+          "label": "Use a portable vault",
+          "detail": "Choose a free browser/device-sync option or an offline desktop vault.",
+          "why": "A portable manager can reduce credential reuse on mixed devices.",
+          "items": [
+            {
+              "id": "sec6_bw_getstarted",
+              "action": "Review Bitwarden’s workflow, using its free individual option if appropriate."
+            },
+            {
+              "id": "sec6_bw_plans",
+              "action": "Check which features are actually included before setting up."
+            },
+            {
+              "id": "sec6_keepass",
+              "action": "Compare the offline-local KeePassXC guide for people who prefer their own file."
+            }
+          ],
+          "steps": [
+            "Select a manager based on compatibility, recovery and trusted download source.",
+            "Set a unique master secret and create only a small test vault first.",
+            "Keep a secure independent backup for recovery; never put plaintext passwords into shared notes.",
+            "Move two critical accounts at a time and verify access before replacing any existing storage."
+          ]
+        },
+        {
+          "id": "passkeys",
+          "label": "Prefer passkeys where supported",
+          "detail": "Use phishing-resistant account sign-in when your devices and services support it.",
+          "why": "A passkey can reduce exposure to traditional password phishing, but not every service supports it.",
+          "items": [
+            {
+              "id": "sec6_g_passkeys",
+              "action": "Follow Google’s official passkey setup guidance on your own account."
+            },
+            {
+              "id": "sec6_apple_passkeys",
+              "action": "Read Apple’s security explanation and recovery requirements."
+            },
+            {
+              "id": "sec6_ms_mfa",
+              "action": "Check supported additional verification methods for a Microsoft account."
+            }
+          ],
+          "steps": [
+            "List two services you own that document passkey support.",
+            "Check that you control the device where the passkey will be created.",
+            "Create a passkey only using the official app/site and test a sign-in while retaining recovery access.",
+            "Keep verified fallback methods for unsupported devices and services."
+          ]
+        }
+      ]
+    },
+    {
+      "id": "sec6-scam-safety",
+      "label": "Recognize phishing and respond to scams",
+      "detail": "Protect yourself from deceptive calls, emails, DMs, QR codes and urgent payment requests.",
+      "group": "Scam protection",
+      "keywords": [
+        "phishing",
+        "online scam",
+        "OTP scam",
+        "fake email",
+        "fake link",
+        "digital arrest",
+        "fraud",
+        "scam recovery"
+      ],
+      "question": "What happened?",
+      "choices": [
+        {
+          "id": "prevent",
+          "label": "I received a suspicious message or call",
+          "detail": "Verify without clicking or replying.",
+          "why": "A separate trusted channel is safer than trusting the contact details in the suspicious message.",
+          "items": [
+            {
+              "id": "sec6_ftc_calls",
+              "action": "Read the official advice on urgent money-at-risk calls."
+            },
+            {
+              "id": "sec6_india_book",
+              "action": "Review India-focused examples if relevant."
+            },
+            {
+              "id": "sec6_ftc_phish",
+              "action": "Review phishing signs and safe handling."
+            }
+          ],
+          "steps": [
+            "Do not click, call back using supplied details, reply, share OTPs or make an urgent payment.",
+            "Independently open the organization’s known official app or website to verify the alleged problem.",
+            "Use your provider’s report or block action if a message is genuinely suspicious.",
+            "Document repeated attempts privately and tell trusted contacts without forwarding active scam links."
+          ]
+        },
+        {
+          "id": "clicked",
+          "label": "I clicked a suspicious link or entered information",
+          "detail": "Contain the possible exposure with official assistance.",
+          "why": "The response depends on whether credentials, payment or an app install were involved.",
+          "items": [
+            {
+              "id": "sec6_ftc_scammed",
+              "action": "Read the incident-specific next steps."
+            },
+            {
+              "id": "sec6_ftc_social",
+              "action": "Check email and social-account recovery if credentials were entered."
+            },
+            {
+              "id": "sec6_ncsc_devices",
+              "action": "Review official device protection guidance if software was installed."
+            }
+          ],
+          "steps": [
+            "Stop interacting with the page or message; use a trusted device and official service channels.",
+            "If credentials were entered, contact the affected provider and change compromised credentials through the legitimate site.",
+            "If software was installed or a device may be affected, seek authorized technical support before attempting fixes.",
+            "If money or payment details were involved, contact the bank or payment provider promptly and review legitimate reporting routes."
+          ]
+        },
+        {
+          "id": "india",
+          "label": "I need India-specific fraud awareness",
+          "detail": "Learn and, only if applicable, use the official Indian cyber reporting route.",
+          "why": "Official government guidance helps avoid fraudulent recovery agents and fake complaint portals.",
+          "items": [
+            {
+              "id": "sec6_india_suspect",
+              "action": "Open only if you have a genuine suspect report to make; not for demonstrations."
+            },
+            {
+              "id": "sec6_india_book",
+              "action": "Read the citizen awareness booklet and locate current official reporting details."
+            },
+            {
+              "id": "sec6_india_senior",
+              "action": "Share the official awareness booklet with relatives who want help."
+            }
+          ],
+          "steps": [
+            "Write down the genuine event and preserve relevant evidence privately without spreading the suspicious link.",
+            "If money was involved, contact the bank/payment provider using trusted details promptly.",
+            "Use the genuine government portal only for a real report you decide to make; do not submit demo allegations or private data to unofficial sites.",
+            "Review common warning signs with family so they know not to disclose codes or make urgent unknown payments."
+          ]
+        }
+      ],
+      "notice": "General consumer safety only. Do not give a password, OTP or bank details to this platform. For actual fraud, use the appropriate official reporting and financial-provider channels."
+    },
+    {
+      "id": "sec6-mobile-security",
+      "label": "Secure your smartphone",
+      "detail": "Keep a personal phone supported, reduce permission exposure and prepare for loss.",
+      "group": "Device protection",
+      "keywords": [
+        "secure phone",
+        "Android security",
+        "iPhone security",
+        "mobile privacy",
+        "phone stolen",
+        "app permissions",
+        "Play Protect"
+      ],
+      "question": "Which phone do you use?",
+      "choices": [
+        {
+          "id": "android",
+          "label": "Android",
+          "detail": "Review updates, Play Protect, permissions and backup.",
+          "why": "Android controls vary by device maker; the official OS documentation offers a starting point.",
+          "items": [
+            {
+              "id": "sec6_android_updates",
+              "action": "Check security update status using official device settings."
+            },
+            {
+              "id": "sec6_android_play",
+              "action": "Review Play Protect and app installation practices."
+            },
+            {
+              "id": "sec6_android_permissions",
+              "action": "Understand app permissions on your phone."
+            }
+          ],
+          "steps": [
+            "Back up important data and note the device model and Android version.",
+            "Check for manufacturer-provided security updates and install supported updates when ready.",
+            "Confirm a screen lock and review app permissions one by one.",
+            "Remove only apps you recognize as unnecessary; keep recovery access and verify critical apps still work."
+          ]
+        },
+        {
+          "id": "iphone",
+          "label": "iPhone",
+          "detail": "Review app access, backup and stolen-device protection.",
+          "why": "Apple’s safety options can reduce the risk of unauthorized account changes after device theft.",
+          "items": [
+            {
+              "id": "sec6_apple_theft",
+              "action": "Read compatibility and behavior before enabling Stolen Device Protection."
+            },
+            {
+              "id": "sec6_apple_permissions",
+              "action": "Review app access to device information."
+            },
+            {
+              "id": "sec6_apple_backup",
+              "action": "Choose a compatible backup method before security-setting changes."
+            }
+          ],
+          "steps": [
+            "Confirm you control the Apple Account and a trusted recovery method.",
+            "Check that the phone is running a supported version and review manufacturer updates.",
+            "Review app permissions and screen-lock settings, changing only what is unnecessary.",
+            "Understand what Stolen Device Protection changes and confirm secure backup and recovery before enabling it."
+          ]
+        }
+      ]
+    },
+    {
+      "id": "sec6-computer-hardening",
+      "label": "Secure your laptop or desktop",
+      "detail": "Review OS protection and data recovery with safeguards against accidental lockouts.",
+      "group": "Device protection",
+      "keywords": [
+        "secure laptop",
+        "Windows security",
+        "Mac security",
+        "device encryption",
+        "computer security",
+        "BitLocker",
+        "FileVault",
+        "operating system updates"
+      ],
+      "question": "Which computer do you use?",
+      "choices": [
+        {
+          "id": "windows",
+          "label": "Windows computer",
+          "detail": "Review supported updates, Windows Security and encryption prerequisites.",
+          "why": "Built-in Microsoft settings help you assess baseline protection without third-party downloads.",
+          "items": [
+            {
+              "id": "sec6_windows_update",
+              "action": "Use the supported Windows Update instructions."
+            },
+            {
+              "id": "sec6_windows_security",
+              "action": "Review built-in hardware-backed security status without changing firmware blindly."
+            },
+            {
+              "id": "sec6_windows_encryption",
+              "action": "Check encryption availability and recovery-key requirements."
+            }
+          ],
+          "steps": [
+            "Identify the installed Windows version and verify it still receives support; if not, plan an upgrade or replacement path.",
+            "Back up important files before installing supported updates.",
+            "Open the official Windows Security settings to review protection status and note warnings.",
+            "Read recovery-key requirements and verify you can retrieve the correct key before changing encryption."
+          ]
+        },
+        {
+          "id": "mac",
+          "label": "Mac computer",
+          "detail": "Review FileVault, updates and backup prerequisites.",
+          "why": "Device encryption and secure backup reduce unauthorized access after device loss.",
+          "items": [
+            {
+              "id": "sec6_mac_filevault",
+              "action": "Read the FileVault encryption guide and recovery requirements."
+            },
+            {
+              "id": "sec6_mac_tm",
+              "action": "Review securing a Time Machine backup disk."
+            },
+            {
+              "id": "sec6_ncsc_devices",
+              "action": "Use the general supported-device checklist."
+            }
+          ],
+          "steps": [
+            "Identify the macOS version, confirm supported updates, and back up important files.",
+            "Review login and screen-lock controls using current Apple documentation.",
+            "Assess FileVault and ensure a safe independent recovery method exists before changing anything.",
+            "Review the backup’s protection and test restoring a harmless file rather than erasing data."
+          ]
+        }
+      ]
+    },
+    {
+      "id": "sec6-safe-sharing",
+      "label": "Share client files without exposing private data",
+      "detail": "Review photos, Office files, screenshots and file access before sending to clients or posting online.",
+      "group": "Creator and freelancer privacy",
+      "keywords": [
+        "privacy file sharing",
+        "photo metadata",
+        "EXIF removal",
+        "client files",
+        "remove hidden data",
+        "PDF privacy",
+        "private link",
+        "sharing permissions",
+        "safe screenshots"
+      ],
+      "question": "What are you about to share?",
+      "choices": [
+        {
+          "id": "docs",
+          "label": "Office documents and workbooks",
+          "detail": "Check hidden information and sharing rights.",
+          "why": "Comments, tracked changes, authors, embedded data or unintended edit access can survive ordinary editing.",
+          "items": [
+            {
+              "id": "sec6_office_meta",
+              "action": "Read Document Inspector guidance before editing the original."
+            },
+            {
+              "id": "sec6_drive_share",
+              "action": "Learn how sharing and folder permissions work."
+            },
+            {
+              "id": "sec6_drive_tips",
+              "action": "Review access-level decisions and limitations."
+            }
+          ],
+          "steps": [
+            "Make a separate copy of your document and inspect visible text, comments, change history and embedded content.",
+            "If supported, use Document Inspector on the copy and review findings before removing anything.",
+            "Export only the information the recipient needs and verify output visually.",
+            "Grant the minimum required access to the intended recipient and verify the link does not unexpectedly expose a wider folder."
+          ]
+        },
+        {
+          "id": "photos",
+          "label": "Photos, screenshots and image exports",
+          "detail": "Review location metadata and visible identifying information.",
+          "why": "Image content and metadata can leak location or sensitive client details separately.",
+          "items": [
+            {
+              "id": "sec6_photo_meta",
+              "action": "Review Apple’s photo-location controls if using a compatible Apple device."
+            },
+            {
+              "id": "sec6_photo_info",
+              "action": "Inspect the file information shown by the phone."
+            },
+            {
+              "id": "sec6_eff_meta",
+              "action": "Understand why metadata deserves separate review."
+            }
+          ],
+          "steps": [
+            "Keep an original privately and make a separate share copy.",
+            "Check visible faces, addresses, tabs, notification banners, filenames, documents and reflections.",
+            "Use a supported metadata inspection workflow and remove unnecessary location metadata from the share copy.",
+            "Reopen the exact exported file and inspect it again; do not assume a tool removed every hidden or identifying detail."
+          ]
+        },
+        {
+          "id": "links",
+          "label": "Cloud folders and delivery links",
+          "detail": "Limit who can view or edit deliverables and remove stale access.",
+          "why": "A correct file can still reach the wrong audience through the wrong sharing setting.",
+          "items": [
+            {
+              "id": "sec6_drive_share",
+              "action": "Review Google Drive sharing and link settings if using Drive."
+            },
+            {
+              "id": "sec6_drive_tips",
+              "action": "Learn about common file-delivery choices."
+            },
+            {
+              "id": "sec6_g_connections",
+              "action": "Review unnecessary connected Google-account apps if applicable."
+            }
+          ],
+          "steps": [
+            "Create a dedicated client delivery folder that contains only intended files.",
+            "Review members and existing links; prefer named recipients and minimal permission where appropriate.",
+            "Test a harmless example link using only authorized accounts before sharing actual client data.",
+            "Set a review date and remove access that is no longer needed, after confirming the intended delivery arrangement."
+          ]
+        }
+      ],
+      "notice": "Only inspect files and accounts you own or are authorized to manage. Preserve originals and do not upload confidential client documents to untrusted tools."
+    },
+    {
+      "id": "sec6-personal-footprint",
+      "label": "Review your online footprint and privacy",
+      "detail": "Reduce unwanted exposure in search results and app-sharing settings.",
+      "group": "Personal privacy",
+      "keywords": [
+        "online footprint",
+        "digital footprint",
+        "remove address online",
+        "search results",
+        "people search",
+        "personal data",
+        "privacy controls",
+        "app tracking"
+      ],
+      "question": "Where would you like to start?",
+      "choices": [
+        {
+          "id": "public",
+          "label": "Information in public search results",
+          "detail": "Find and request removal under genuine publisher policies.",
+          "why": "Search removal can reduce visibility but does not necessarily remove source websites.",
+          "items": [
+            {
+              "id": "sec6_google_remove",
+              "action": "Review eligible personal-information removal tools in your region."
+            },
+            {
+              "id": "sec6_google_private",
+              "action": "Read removal categories and the distinction between search and source."
+            },
+            {
+              "id": "sec6_ftc_people",
+              "action": "Review US people-search opt-out principles if relevant."
+            }
+          ],
+          "steps": [
+            "Search your own name or public aliases and record only links to information actually concerning you.",
+            "Distinguish the original publisher from search-result visibility and choose the appropriate legitimate request path.",
+            "Submit only necessary information yourself and review confirmation or refusal.",
+            "After a reasonable time, recheck the original source and search results independently."
+          ]
+        },
+        {
+          "id": "apps",
+          "label": "Review who can access your information",
+          "detail": "Examine activity controls, connected apps and permissions.",
+          "why": "Reducing unnecessary app access is often practical and reversible.",
+          "items": [
+            {
+              "id": "sec6_g_connections",
+              "action": "Review apps linked to your own Google account; remove only known unnecessary access."
+            },
+            {
+              "id": "sec6_g_activity",
+              "action": "Review how Google activity controls work before changing preferences."
+            },
+            {
+              "id": "sec6_apple_safety",
+              "action": "Read Safety Check guidance if using an iPhone; carefully assess personal safety."
+            }
+          ],
+          "steps": [
+            "List the apps and accounts you use without exposing any personal details to a third party.",
+            "Review connected apps, sharing settings and activity controls on genuine settings pages.",
+            "Change one nonessential permission at a time and verify that critical services still work.",
+            "Set a future review date; understand disconnected apps may retain previously received data."
+          ]
+        }
+      ],
+      "notice": "Review only your own information or information you are authorized to manage. If privacy changes could affect personal safety, follow appropriate guidance and seek trusted help before making them."
+    },
+    {
+      "id": "sec6-networks",
+      "label": "Secure home Wi-Fi and travel connections",
+      "detail": "Review the network you control and build safer habits when connecting elsewhere.",
+      "group": "Network safety",
+      "keywords": [
+        "wifi security",
+        "router security",
+        "public wifi",
+        "home network",
+        "router password",
+        "smart home security",
+        "Wi-Fi travel"
+      ],
+      "question": "Which network situation?",
+      "choices": [
+        {
+          "id": "home",
+          "label": "My home router and connected devices",
+          "detail": "Review supported settings and device access as the owner.",
+          "why": "Changing router settings can interrupt service, so use the ISP/vendor documentation for your authorized router.",
+          "items": [
+            {
+              "id": "sec6_ftc_homewifi",
+              "action": "Read guidance on passwords, encryption, guest access and updates."
+            },
+            {
+              "id": "sec6_ftc_iot",
+              "action": "Review connected-device ownership and software support."
+            },
+            {
+              "id": "sec6_ftc_cameras",
+              "action": "Check whether cameras and connected devices have unnecessary access."
+            }
+          ],
+          "steps": [
+            "Confirm you own/administer the network and identify the router model; locate its genuine vendor or ISP support page.",
+            "Before changing settings, record safe recovery information and review whether the router is still receiving security updates.",
+            "Review supported Wi-Fi security settings and choose a unique router-admin password; follow official instructions.",
+            "Check recognized connected devices and guest-network capability; do not scan or interfere with networks you do not manage."
+          ]
+        },
+        {
+          "id": "travel",
+          "label": "Public Wi-Fi, cafes or travel",
+          "detail": "Connect carefully without assuming a network is trustworthy.",
+          "why": "Even encrypted traffic can reach an untrustworthy site and fake hotspot names can mislead.",
+          "items": [
+            {
+              "id": "sec6_ftc_publicwifi",
+              "action": "Read the FTC advice on public Wi-Fi and site authenticity."
+            },
+            {
+              "id": "sec6_ncsc_devices",
+              "action": "Check device update and screen-lock precautions."
+            },
+            {
+              "id": "sec6_android_permissions",
+              "action": "If Android, review app permissions before travel."
+            }
+          ],
+          "steps": [
+            "Use supported updated devices and disable automatic joining of unfamiliar networks where appropriate.",
+            "Verify the genuine network name with its operator and prefer mobile data or a trusted connection for sensitive activity.",
+            "Check website authenticity before entering credentials; do not bypass browser security warnings.",
+            "Forget networks no longer needed after a visit and review sign-in alerts if suspicious activity occurred."
+          ]
+        }
+      ]
+    },
+    {
+      "id": "sec6-backup-recovery",
+      "label": "Create a backup and ransomware readiness plan",
+      "detail": "Protect personal or authorized business data with verified restore tests and a response plan.",
+      "group": "Data protection",
+      "keywords": [
+        "backup files",
+        "restore files",
+        "ransomware prevention",
+        "ransomware response",
+        "disaster recovery",
+        "backup laptop",
+        "3-2-1 backup"
+      ],
+      "question": "What data do you need to protect?",
+      "choices": [
+        {
+          "id": "personal",
+          "label": "Personal files and creative work",
+          "detail": "Make backups that can be restored.",
+          "why": "Synchronization alone may not preserve earlier file versions or files lost during an incident.",
+          "items": [
+            {
+              "id": "sec6_windows_backup",
+              "action": "Windows: compare the official backup options."
+            },
+            {
+              "id": "sec6_mac_tm",
+              "action": "Mac: review how to protect a backup disk."
+            },
+            {
+              "id": "sec6_android_backup",
+              "action": "Android: understand what is included in phone backup."
+            }
+          ],
+          "steps": [
+            "List your important data types and note where originals live; do not copy secrets into the inventory.",
+            "Choose appropriate backup storage and protect it from unauthorized access.",
+            "Back up selected harmless files and restore one file into a separate test folder.",
+            "Record the successful restore date and schedule a recurring backup check."
+          ]
+        },
+        {
+          "id": "team",
+          "label": "Small business or freelance client files",
+          "detail": "Plan backups, recovery responsibilities and a defensive incident response.",
+          "why": "Recovery plans need data ownership, access restrictions and tested restoration in addition to software.",
+          "items": [
+            {
+              "id": "sec6_ncsc_backup",
+              "action": "Review backup protection and restoration checks for small organizations."
+            },
+            {
+              "id": "sec6_ncsc_ransom",
+              "action": "Read defensive ransomware mitigation guidance."
+            },
+            {
+              "id": "sec6_cisa_ransom",
+              "action": "Review the official response checklist in a safe educational context."
+            }
+          ],
+          "steps": [
+            "Identify authorized data owners and business-critical data; define recovery priorities and an approved backup approach.",
+            "Use restricted backup access and consider separated or offline backups under your organization’s policy.",
+            "Run a non-destructive restore test with fictional data and record who is responsible.",
+            "Write an escalation process; if an incident is suspected, involve the authorized IT/security team promptly rather than improvising."
+          ]
+        }
+      ],
+      "notice": "If ransomware or an actual intrusion is suspected, seek authorized incident-response assistance. The roadmap does not diagnose incidents or guarantee recovery."
+    },
+    {
+      "id": "sec6-small-team",
+      "label": "Protect a freelance or small-team business",
+      "detail": "Create practical access, email and vendor security habits before taking sensitive work.",
+      "group": "Business security",
+      "keywords": [
+        "small business cybersecurity",
+        "freelancer security",
+        "client data protection",
+        "team accounts",
+        "vendor security",
+        "business email compromise",
+        "secure business"
+      ],
+      "question": "What is the immediate priority?",
+      "choices": [
+        {
+          "id": "accounts",
+          "label": "Secure team accounts and work devices",
+          "detail": "Review account ownership, device security and least necessary access.",
+          "why": "A small team needs known owners and clear recovery paths more than a long technical checklist.",
+          "items": [
+            {
+              "id": "sec6_ncsc_small_devices",
+              "action": "Review supported work devices and basic defensive settings."
+            },
+            {
+              "id": "sec6_ncsc_small_email",
+              "action": "Read official guidance for authorized mail-security controls."
+            },
+            {
+              "id": "sec6_ftc_2fa",
+              "action": "Learn how stronger verification reduces password-related account risk."
+            }
+          ],
+          "steps": [
+            "List company-controlled accounts and approved administrators without collecting passwords in a spreadsheet.",
+            "Enable appropriate supported stronger verification only with approval and an independent recovery plan.",
+            "Review privileged accounts and remove obsolete access under authorized offboarding procedures.",
+            "Record security contacts and a monthly review date; avoid sharing privileged credentials."
+          ]
+        },
+        {
+          "id": "clients",
+          "label": "Protect client data and payment communications",
+          "detail": "Build safe delivery, data minimization and independently verified payment changes.",
+          "why": "A compromised mailbox or excessive shared access can expose client work.",
+          "items": [
+            {
+              "id": "sec6_ftc_vendor",
+              "action": "Learn how to manage vendor-security expectations."
+            },
+            {
+              "id": "sec6_ftc_start",
+              "action": "Review general examples of basic data protection and least access."
+            },
+            {
+              "id": "sec6_drive_share",
+              "action": "Review permissions for shared files when using Google Drive."
+            }
+          ],
+          "steps": [
+            "Document what client information is actually needed and which trusted services hold it.",
+            "Restrict file access to authorized collaborators and review vendor requirements before sharing.",
+            "Treat unexpected invoice/payment changes as requests requiring independent trusted-channel verification.",
+            "Set a retention/deletion review and involve the client or owner before changing shared access."
+          ]
+        }
+      ],
+      "notice": "General security education, not an assurance of compliance with any privacy, employment, payment or contractual requirement. Use authorized company procedures."
+    },
+    {
+      "id": "sec6-secure-projects",
+      "label": "Build safer open-source projects",
+      "detail": "Design defensively, keep project secrets out of repositories and review your own code.",
+      "group": "Developer security",
+      "keywords": [
+        "GitHub security",
+        "protect secrets",
+        "secret scanning",
+        "API keys leaked",
+        "secure open source",
+        "secure coding",
+        "repository security",
+        "OWASP"
+      ],
+      "question": "Which part of your project needs attention?",
+      "choices": [
+        {
+          "id": "repo",
+          "label": "Keep secrets out of my repositories",
+          "detail": "Prevent accidental credential leaks in repositories you own.",
+          "why": "Public version history can preserve sensitive information even after editing the current file.",
+          "items": [
+            {
+              "id": "sec6_github_push",
+              "action": "Read the GitHub push-protection concept; check availability in your repository."
+            },
+            {
+              "id": "sec6_github_prevent",
+              "action": "Review organization data-leak prevention recommendations."
+            },
+            {
+              "id": "sec6_github_remove",
+              "action": "Read the official cleanup process, including credential rotation before history changes."
+            }
+          ],
+          "steps": [
+            "Inventory the types of secrets and private files your project uses without writing the real values.",
+            "Keep actual credentials in the approved local or deployment secret store; use only clearly fake example values in docs and tests.",
+            "Review staged files and available project protections before publishing any change.",
+            "If a real credential was exposed, revoke or rotate it through the provider immediately, then plan any history cleanup with authorized collaborators."
+          ]
+        },
+        {
+          "id": "design",
+          "label": "Review application security requirements",
+          "detail": "Turn defensive principles into checks for a harmless test project.",
+          "why": "A requirements checklist helps prevent common mistakes early without testing other people’s applications.",
+          "items": [
+            {
+              "id": "sec6_owasp_asvs",
+              "action": "Use relevant verification requirements for software you control."
+            },
+            {
+              "id": "sec6_owasp_design",
+              "action": "Read secure product design guidance."
+            },
+            {
+              "id": "sec6_owasp_dev",
+              "action": "Review secure development lifecycle principles."
+            }
+          ],
+          "steps": [
+            "Draw your own toy app’s data-flow diagram with fictional users and no production secrets.",
+            "List what data is necessary and which authorized roles can access it.",
+            "Select a few relevant defensive verification requirements and implement safe defaults on a local test project.",
+            "Record which requirements you checked and limitations; seek qualified review before handling real users’ sensitive data."
+          ]
+        }
+      ],
+      "notice": "Only work on software, accounts and systems you own or are explicitly authorized to assess. No scanning, exploitation or intrusion of third-party systems."
+    },
+    {
+      "id": "sec6-career-foundations",
+      "label": "Learn defensive cybersecurity for a career",
+      "detail": "Choose a free introduction, understand defensive roles and complete a harmless practice portfolio.",
+      "group": "Career foundations",
+      "keywords": [
+        "cybersecurity career",
+        "cyber security beginner",
+        "defensive security",
+        "security analyst",
+        "SOC learning",
+        "security portfolio",
+        "learn cryptography",
+        "ethical security"
+      ],
+      "question": "Which learning direction interests you?",
+      "choices": [
+        {
+          "id": "foundations",
+          "label": "Start from zero",
+          "detail": "Learn the vocabulary, risk, identity and common defensive practices.",
+          "why": "Starting with concepts and real defensive responsibilities is a better foundation than collecting attack tools.",
+          "items": [
+            {
+              "id": "sec6_ms_course",
+              "action": "Start the beginner Microsoft Learn cybersecurity learning path."
+            },
+            {
+              "id": "sec6_ms_methods",
+              "action": "Study security concepts and methodologies using the free module."
+            },
+            {
+              "id": "sec6_ms_crypto",
+              "action": "Study the cryptography concept module without implementing your own protocol."
+            }
+          ],
+          "steps": [
+            "Choose a realistic study schedule and complete the first course module.",
+            "Write short definitions of confidentiality, integrity, availability and authentication in your own words.",
+            "Create a fictional asset list and describe defensive measures for each item.",
+            "Explain one tradeoff in a simple study note; do not run intrusive tests or use real customer data."
+          ]
+        },
+        {
+          "id": "defensive-role",
+          "label": "Explore defensive security work",
+          "detail": "Understand roles, incident procedures, secure design and portfolio evidence.",
+          "why": "Role frameworks help compare the responsibilities of analysts and secure development teams.",
+          "items": [
+            {
+              "id": "sec6_nice_roles",
+              "action": "Explore work-role descriptions instead of relying on job titles alone."
+            },
+            {
+              "id": "sec6_nice_career",
+              "action": "Compare pathway expectations and training resources."
+            },
+            {
+              "id": "sec6_owasp_asvs",
+              "action": "Read defensive software requirements for owned toy apps if interested in secure development."
+            }
+          ],
+          "steps": [
+            "Pick one defensive role and list its typical tasks using official descriptions.",
+            "Select a few beginner skills and complete relevant official free lessons.",
+            "Create a fictional incident timeline or a checklist for your own toy software without scanning anyone else’s systems.",
+            "Write a short portfolio entry describing assumptions, safe scope and what you learned."
+          ]
+        }
+      ],
+      "notice": "Use only intentionally authorized training environments, your own toy applications and fictional data. No real-system testing, intrusion, attacks or claims that a course guarantees employment."
+    }
+  ],
+  "blueprints": {
+    "sec6-account-recovery": {
+      "learn": [
+        {
+          "id": "sec6_ftc_social",
+          "action": "Read the recovery sequence and identify which provider owns your account."
+        },
+        {
+          "id": "sec6_g_hacked",
+          "action": "Learn how providers secure accounts and review suspicious activity; the steps here are specifically for Google."
+        }
+      ],
+      "outcome": "A completed recovery checklist, independent backup sign-in methods and a plan for monitoring account changes.",
+      "question": "Once the main account is under your control, what should you check next?",
+      "options": [
+        {
+          "id": "hardening",
+          "label": "Secure sign-in after recovery",
+          "detail": "Replace weak or exposed sign-in methods and make future recovery possible.",
+          "items": [
+            {
+              "id": "sec6_g_mfa",
+              "action": "Review Google’s supported verification methods if this is your provider."
+            },
+            {
+              "id": "sec6_ftc_2fa",
+              "action": "Compare authentication methods before choosing a stronger one."
+            },
+            {
+              "id": "sec6_wa_secure",
+              "action": "Review WhatsApp security settings if used."
+            }
+          ],
+          "steps": [
+            "Choose a stronger factor supported by the recovered service.",
+            "Keep an independent recovery method securely available before disabling old options.",
+            "Review connected apps and devices and remove access you no longer recognize."
+          ]
+        },
+        {
+          "id": "incident",
+          "label": "Record and contain consequences",
+          "detail": "Document observed changes, monitor other accounts and decide whether to report.",
+          "items": [
+            {
+              "id": "sec6_ftc_scammed",
+              "action": "Read further steps if payment or financial loss was involved."
+            },
+            {
+              "id": "sec6_ftc_idtheft",
+              "action": "Review identity-theft next steps if your own personal data was exposed; US-specific reporting."
+            },
+            {
+              "id": "sec6_india_book",
+              "action": "For India, consult the citizen awareness guide and official reporting routes."
+            }
+          ],
+          "steps": [
+            "Write a private timeline of what actually happened and preserve relevant evidence.",
+            "Review payment or linked accounts through official channels, and contact the provider if you notice unauthorized activity.",
+            "Report a genuine incident through local official channels; avoid public disclosure of private data."
+          ]
+        }
+      ],
+      "compare": {
+        "google": {
+          "best": "Personal Google account owners.",
+          "tradeoff": "Recovery may take time; Password Checkup only covers credentials saved in Google’s manager.",
+          "access": "Free official guidance; available controls vary by service and device."
+        },
+        "apple": {
+          "best": "Apple Account owners with recognized devices.",
+          "tradeoff": "Recovery and waiting periods depend on account configuration; never disable safeguards to rush recovery.",
+          "access": "Free official guidance; available controls vary by service and device."
+        },
+        "microsoft": {
+          "best": "Personal Microsoft/Outlook accounts.",
+          "tradeoff": "Organization or school accounts require their authorized administrators.",
+          "access": "Free official guidance; available controls vary by service and device."
+        },
+        "social": {
+          "best": "Creators, freelancers and messaging users.",
+          "tradeoff": "Support availability and recovery evidence differ by platform; a result is not guaranteed.",
+          "access": "Free official guidance; available controls vary by service and device."
+        }
+      }
+    },
+    "sec6-passwords-passkeys": {
+      "learn": [
+        {
+          "id": "sec6_ncsc_pm",
+          "action": "Understand password-manager workflow before choosing one."
+        },
+        {
+          "id": "sec6_fido_passkeys",
+          "action": "Learn the difference between passkeys and passwords, including compatibility."
+        }
+      ],
+      "outcome": "A small set of critical accounts protected with unique credentials, stronger verification and an independently protected recovery method.",
+      "question": "What should you secure first?",
+      "options": [
+        {
+          "id": "critical",
+          "label": "Start with email and important accounts",
+          "detail": "Protect the services that control account recovery.",
+          "items": [
+            {
+              "id": "sec6_ftc_pw",
+              "action": "Read practical guidance on strong unique credentials."
+            },
+            {
+              "id": "sec6_g_checkpass",
+              "action": "Check saved Google passwords for unsafe reuse, if applicable."
+            },
+            {
+              "id": "sec6_ftc_2fa",
+              "action": "Choose appropriate additional verification."
+            }
+          ],
+          "steps": [
+            "List your critical owned accounts without writing the actual passwords.",
+            "Change one reused or flagged password at a time; store the replacement securely.",
+            "Verify recovery and stronger sign-in before progressing to the next account."
+          ]
+        },
+        {
+          "id": "recovery",
+          "label": "Create a recovery plan",
+          "detail": "Avoid losing access when a phone breaks or a device is replaced.",
+          "items": [
+            {
+              "id": "sec6_g_backupcode",
+              "action": "If you use Google, learn how backup codes work."
+            },
+            {
+              "id": "sec6_g_mfa",
+              "action": "Review Google verification methods and alternatives."
+            },
+            {
+              "id": "sec6_ms_mfa",
+              "action": "Review Microsoft’s alternate methods if used."
+            }
+          ],
+          "steps": [
+            "Record which recovery methods are configured without copying passwords or codes into ordinary notes.",
+            "Keep backup codes in a protected independent location and maintain a secure recovery device.",
+            "Review the plan after device changes and replace any exposed recovery codes."
+          ]
+        }
+      ],
+      "compare": {
+        "builtin": {
+          "best": "People using a single personal device ecosystem.",
+          "tradeoff": "Cross-platform support and recovery details can differ.",
+          "access": "Free official guidance; available controls vary by service and device."
+        },
+        "portable": {
+          "best": "Mixed operating systems or people who want control of vault storage.",
+          "tradeoff": "Account sync may require a provider; offline vaults require careful personal backup.",
+          "access": "Free individual Bitwarden tier or free open-source KeePassXC; no need to purchase anything."
+        },
+        "passkeys": {
+          "best": "People who control compatible devices and want phishing-resistant sign-in.",
+          "tradeoff": "Service compatibility, synchronization and recovery vary.",
+          "access": "Free official guidance; available controls vary by service and device."
+        }
+      }
+    },
+    "sec6-scam-safety": {
+      "learn": [
+        {
+          "id": "sec6_ftc_phish",
+          "action": "Learn common phishing warning signs and safe reporting principles."
+        },
+        {
+          "id": "sec6_ftc_scams",
+          "action": "Learn how urgency, impersonation and unusual payment demands are used."
+        }
+      ],
+      "outcome": "A small personal verification checklist and an appropriate recovery/reporting plan if an incident occurred.",
+      "question": "Build a safety routine for which situation?",
+      "options": [
+        {
+          "id": "family",
+          "label": "Help a friend or family member",
+          "detail": "Create a short checklist and encourage independent verification.",
+          "items": [
+            {
+              "id": "sec6_india_senior",
+              "action": "Use the official senior-citizen booklet where India-specific advice is relevant."
+            },
+            {
+              "id": "sec6_ftc_calls",
+              "action": "Review the urgent-call warning examples."
+            },
+            {
+              "id": "sec6_ftc_scams",
+              "action": "Practice distinguishing warning signs from genuine contact."
+            }
+          ],
+          "steps": [
+            "Write a one-page reminder: slow down, do not share codes, independently verify and consult a trusted person.",
+            "Use fictional harmless examples, never actual phishing links, to discuss how to respond.",
+            "Agree on a trusted contact route for unexpected money requests."
+          ]
+        },
+        {
+          "id": "fraud",
+          "label": "Prepare a record and use support",
+          "detail": "Preserve evidence and contact the appropriate provider.",
+          "items": [
+            {
+              "id": "sec6_ftc_idtheft",
+              "action": "Learn possible identity-exposure consequences; US-specific guidance."
+            },
+            {
+              "id": "sec6_ftc_scammed",
+              "action": "Read what to do based on the type of exposure."
+            },
+            {
+              "id": "sec6_india_suspect",
+              "action": "For genuine India-specific reports, review the official suspect form."
+            }
+          ],
+          "steps": [
+            "Save relevant messages and timestamps in a private place; do not include OTPs or credentials in shared documents.",
+            "Contact the relevant service or bank through a verified channel and follow their instructions.",
+            "Keep a record of case numbers and follow-up deadlines; seek local official guidance."
+          ]
+        }
+      ],
+      "compare": {
+        "prevent": {
+          "best": "People who have not yet interacted with a suspicious request.",
+          "tradeoff": "Warning signs do not prove fraud; independently verify rather than publicly accuse someone.",
+          "access": "Free official guidance; available controls vary by service and device."
+        },
+        "clicked": {
+          "best": "People who may have exposed credentials, data or money.",
+          "tradeoff": "This cannot establish if a device is safe or guarantee recovery; contact appropriate authorities or support.",
+          "access": "Free official guidance; available controls vary by service and device."
+        },
+        "india": {
+          "best": "People seeking India-specific awareness and reporting guidance.",
+          "tradeoff": "Jurisdiction-specific and reporting options can change; check the official portal for the current process.",
+          "access": "Free official guidance; available controls vary by service and device."
+        }
+      }
+    },
+    "sec6-mobile-security": {
+      "learn": [
+        {
+          "id": "sec6_ncsc_devices",
+          "action": "Review the high-level supported-device checklist."
+        },
+        {
+          "id": "sec6_ftc_pw",
+          "action": "Understand how device and account protection work together."
+        }
+      ],
+      "outcome": "A documented phone safety check: supported OS, screen lock, reviewed permissions, recovery options and verified backup.",
+      "question": "Which part should you improve first?",
+      "options": [
+        {
+          "id": "permissions",
+          "label": "Limit tracking and unnecessary permissions",
+          "detail": "Check which apps can access sensors and personal information.",
+          "items": [
+            {
+              "id": "sec6_android_dashboard",
+              "action": "Android: review permission usage history when available."
+            },
+            {
+              "id": "sec6_android_permissions",
+              "action": "Android: review how each permission can be changed."
+            },
+            {
+              "id": "sec6_apple_permissions",
+              "action": "iPhone: review access to information by app."
+            }
+          ],
+          "steps": [
+            "Review high-sensitivity permissions such as camera, microphone, location and contacts on your own phone.",
+            "For one app, decide which access is genuinely needed and choose the most limited compatible permission.",
+            "Check that important features still work; repeat monthly."
+          ]
+        },
+        {
+          "id": "loss",
+          "label": "Prepare for loss or device replacement",
+          "detail": "Preserve data and independently accessible recovery methods.",
+          "items": [
+            {
+              "id": "sec6_android_backup",
+              "action": "Android: review what data is included and what is not."
+            },
+            {
+              "id": "sec6_apple_backup",
+              "action": "iPhone/Mac: review local backup requirements and restore access."
+            },
+            {
+              "id": "sec6_apple_forgot",
+              "action": "Apple: read recovery prerequisites before device replacement."
+            }
+          ],
+          "steps": [
+            "Choose a supported backup method and check the most recent completed backup.",
+            "Keep a protected independent recovery method; never store recovery codes solely on the phone.",
+            "Practice locating the official help guide from another trusted device, without wiping anything."
+          ]
+        }
+      ],
+      "compare": {
+        "android": {
+          "best": "Personal Android device owners.",
+          "tradeoff": "Some versions and manufacturers support different settings and update timelines.",
+          "access": "Free official guidance; available controls vary by service and device."
+        },
+        "iphone": {
+          "best": "People who own compatible iPhones.",
+          "tradeoff": "Hardware/OS support and security delays vary; avoid changes that could lock you out.",
+          "access": "Free official guidance; available controls vary by service and device."
+        }
+      }
+    },
+    "sec6-computer-hardening": {
+      "learn": [
+        {
+          "id": "sec6_ncsc_devices",
+          "action": "Read the supported-device and update checklist."
+        },
+        {
+          "id": "sec6_ftc_pw",
+          "action": "Review separate credentials and account protections for devices."
+        }
+      ],
+      "outcome": "A baseline security checklist for the owned computer, with update status and safe backup/recovery records.",
+      "question": "What should you prioritize?",
+      "options": [
+        {
+          "id": "encrypt",
+          "label": "Review encryption and recovery",
+          "detail": "Understand whether encryption is active, supported and recoverable.",
+          "items": [
+            {
+              "id": "sec6_windows_encryption",
+              "action": "Windows: review supported device encryption behavior."
+            },
+            {
+              "id": "sec6_mac_filevault",
+              "action": "Mac: read the FileVault guide and safe recovery options."
+            },
+            {
+              "id": "sec6_mac_tm",
+              "action": "Mac: learn how to secure backup media."
+            }
+          ],
+          "steps": [
+            "Check current encryption status using documented settings without turning it on or off yet.",
+            "Verify that the recovery method or key is securely available and distinct from the device.",
+            "Proceed only after understanding your device requirements and backing up important files."
+          ]
+        },
+        {
+          "id": "backup",
+          "label": "Verify backup and restoration",
+          "detail": "Create a safe plan for restoring files after device loss.",
+          "items": [
+            {
+              "id": "sec6_windows_backup",
+              "action": "Windows: compare available backup approaches."
+            },
+            {
+              "id": "sec6_mac_tm",
+              "action": "Mac: review protected Time Machine storage."
+            },
+            {
+              "id": "sec6_ncsc_data",
+              "action": "Review general data and backup protection."
+            }
+          ],
+          "steps": [
+            "Choose two harmless files and make a backup using your approved method.",
+            "Test restoring one copy into a separate folder without overwriting the original.",
+            "Record the last successful backup and test date; keep recovery credentials safely independent."
+          ]
+        }
+      ],
+      "compare": {
+        "windows": {
+          "best": "Windows personal-device owners.",
+          "tradeoff": "Features vary by edition and hardware; work devices may require administrator approval.",
+          "access": "Free official guidance; available controls vary by service and device."
+        },
+        "mac": {
+          "best": "Mac personal-device owners.",
+          "tradeoff": "Encryption recovery errors can lead to permanent loss; follow official device/version documentation.",
+          "access": "Free official guidance; available controls vary by service and device."
+        }
+      }
+    },
+    "sec6-safe-sharing": {
+      "learn": [
+        {
+          "id": "sec6_eff_meta",
+          "action": "Understand what metadata can reveal beyond visible content."
+        },
+        {
+          "id": "sec6_drive_tips",
+          "action": "Review basic file-sharing access decisions."
+        }
+      ],
+      "outcome": "A sanitized copy of a harmless example file and a recipient-restricted sharing checklist that preserves the original.",
+      "question": "What follow-up check would help?",
+      "options": [
+        {
+          "id": "checklist",
+          "label": "Build a repeatable pre-send checklist",
+          "detail": "Use an example file before applying your process to work.",
+          "items": [
+            {
+              "id": "sec6_office_meta",
+              "action": "Review what hidden-data features the Office inspector covers."
+            },
+            {
+              "id": "sec6_photo_meta",
+              "action": "Review how locations can be managed in photos."
+            },
+            {
+              "id": "sec6_drive_share",
+              "action": "Confirm sharing access before sending."
+            }
+          ],
+          "steps": [
+            "Write a short checklist for file copy, visible content, metadata, hidden content, recipients and access level.",
+            "Test it with fictitious example files and your own account.",
+            "Store the checklist rather than copies of client files or sensitive credentials."
+          ]
+        },
+        {
+          "id": "audit",
+          "label": "Review old delivery links and connected apps",
+          "detail": "Reduce stale access without accidentally removing needed collaborators.",
+          "items": [
+            {
+              "id": "sec6_drive_share",
+              "action": "Review individual links and access lists."
+            },
+            {
+              "id": "sec6_g_connections",
+              "action": "Review connected app details in your Google account."
+            },
+            {
+              "id": "sec6_drive_tips",
+              "action": "Check restrictions and account-specific behavior."
+            }
+          ],
+          "steps": [
+            "Inventory old work folders you own, noting intended recipients and purpose.",
+            "Ask before changing shared/team workspaces where access is still required.",
+            "Remove genuinely obsolete access and document a future review date."
+          ]
+        }
+      ],
+      "compare": {
+        "docs": {
+          "best": "Writers, designers, small teams and freelancers sharing Office files.",
+          "tradeoff": "Inspection does not cover every format or hidden item; cloud permissions do not prevent screenshots.",
+          "access": "Free official guidance; available controls vary by service and device."
+        },
+        "photos": {
+          "best": "Creators sharing photos, screenshots or client imagery.",
+          "tradeoff": "Metadata removal does not anonymize visible content; device tools differ.",
+          "access": "Free official guidance; available controls vary by service and device."
+        },
+        "links": {
+          "best": "Freelancers who deliver cloud files and assets.",
+          "tradeoff": "Other providers differ, and a recipient may retain an already-downloaded copy.",
+          "access": "Free official guidance; available controls vary by service and device."
+        }
+      }
+    },
+    "sec6-personal-footprint": {
+      "learn": [
+        {
+          "id": "sec6_ftc_people",
+          "action": "Read how people-search listings can expose personal information; US context."
+        },
+        {
+          "id": "sec6_google_private",
+          "action": "Understand Google’s search removal limits and policies."
+        }
+      ],
+      "outcome": "A private inventory of your own exposed information and reversible privacy changes, with realistic removal expectations.",
+      "question": "Which follow-up would be most useful?",
+      "options": [
+        {
+          "id": "monitor",
+          "label": "Create a private recheck routine",
+          "detail": "Avoid keeping an unnecessary duplicate database of your own personal information.",
+          "items": [
+            {
+              "id": "sec6_google_remove",
+              "action": "Learn how the available search tool handles personal information."
+            },
+            {
+              "id": "sec6_ftc_people",
+              "action": "Review opt-out limitations for US people-search sites."
+            }
+          ],
+          "steps": [
+            "Record the source URL, request date and status, avoiding unnecessary copies of sensitive data.",
+            "Choose a monthly recheck instead of repeatedly submitting the same request.",
+            "Review genuine replies and retain only the records needed to manage open requests."
+          ]
+        },
+        {
+          "id": "minimize",
+          "label": "Reduce future exposure",
+          "detail": "Use privacy settings consciously and consider what you share.",
+          "items": [
+            {
+              "id": "sec6_android_dashboard",
+              "action": "On Android, review reported app permission use."
+            },
+            {
+              "id": "sec6_apple_permissions",
+              "action": "On iPhone, review app information access."
+            },
+            {
+              "id": "sec6_eff_meta",
+              "action": "Learn the difference between content and metadata."
+            }
+          ],
+          "steps": [
+            "Review the data needed by three frequently used apps and restrict access if unnecessary.",
+            "Check photos, contact details and visibility before the next public post.",
+            "Use separate public contact details only where appropriate and do not publish recovery addresses or codes."
+          ]
+        }
+      ],
+      "compare": {
+        "public": {
+          "best": "People concerned about their own exposed phone, address or personal identifiers.",
+          "tradeoff": "Removal eligibility, timing and effectiveness vary. No guarantee of complete deletion.",
+          "access": "Free official guidance; available controls vary by service and device."
+        },
+        "apps": {
+          "best": "People reviewing everyday account and app permissions.",
+          "tradeoff": "Safety Check or sharing changes may be noticed by others; prioritize safety and understand consequences first.",
+          "access": "Free official guidance; available controls vary by service and device."
+        }
+      }
+    },
+    "sec6-networks": {
+      "learn": [
+        {
+          "id": "sec6_ftc_homewifi",
+          "action": "Read the basic home-network safety guide."
+        },
+        {
+          "id": "sec6_ftc_publicwifi",
+          "action": "Understand what public Wi-Fi can and cannot protect."
+        }
+      ],
+      "outcome": "A home network checklist or travel checklist with documented safe settings and verified support sources.",
+      "question": "Which next-step safety check fits?",
+      "options": [
+        {
+          "id": "iot",
+          "label": "Inventory smart devices at home",
+          "detail": "Reduce unnecessary internet-connected devices and stale access.",
+          "items": [
+            {
+              "id": "sec6_ftc_iot",
+              "action": "Review connected devices, updates and credentials."
+            },
+            {
+              "id": "sec6_ftc_cameras",
+              "action": "Review camera access, placement and updates."
+            }
+          ],
+          "steps": [
+            "Write a local list of devices you actually control; include vendor, support status and purpose.",
+            "Review account access and supported updates for one device at a time.",
+            "Plan safe replacement of unsupported devices; avoid publicly exposing device information."
+          ]
+        },
+        {
+          "id": "travelcheck",
+          "label": "Make a pre-travel security checklist",
+          "detail": "Prepare devices and recovery without testing strangers’ networks.",
+          "items": [
+            {
+              "id": "sec6_ftc_publicwifi",
+              "action": "Review risks of unfamiliar Wi-Fi."
+            },
+            {
+              "id": "sec6_ftc_2fa",
+              "action": "Review sign-in verification and backup options."
+            },
+            {
+              "id": "sec6_ncsc_data",
+              "action": "Prepare a tested backup before leaving."
+            }
+          ],
+          "steps": [
+            "Update devices using official instructions and securely back up important files.",
+            "Review account recovery and mobile data options.",
+            "Write a short checklist for verifying network names, avoiding unfamiliar login links, and checking official sign-in alerts."
+          ]
+        }
+      ],
+      "compare": {
+        "home": {
+          "best": "Owners and authorized administrators of a home network.",
+          "tradeoff": "Settings vary by router and ISP; some changes may disconnect devices.",
+          "access": "Free official guidance; available controls vary by service and device."
+        },
+        "travel": {
+          "best": "Mobile workers, travelers and students using shared connections.",
+          "tradeoff": "No network technology alone proves the website or the hotspot is safe.",
+          "access": "Free official guidance; available controls vary by service and device."
+        }
+      }
+    },
+    "sec6-backup-recovery": {
+      "learn": [
+        {
+          "id": "sec6_ncsc_data",
+          "action": "Review data protection and backup fundamentals."
+        },
+        {
+          "id": "sec6_ncsc_backup",
+          "action": "Learn how small organizations test and protect backups."
+        }
+      ],
+      "outcome": "A private list of critical files, a protected backup plan and a documented successful restore of harmless files.",
+      "question": "Which part should you work on next?",
+      "options": [
+        {
+          "id": "restore",
+          "label": "Test an actual restore safely",
+          "detail": "Verify that a backup contains usable files before an emergency.",
+          "items": [
+            {
+              "id": "sec6_windows_backup",
+              "action": "Use Microsoft guidance to understand Windows backup options."
+            },
+            {
+              "id": "sec6_mac_tm",
+              "action": "Mac: review backup disk protection beforehand."
+            },
+            {
+              "id": "sec6_ncsc_backup",
+              "action": "Review the recommended small-business backup approach."
+            }
+          ],
+          "steps": [
+            "Choose a non-sensitive example file you can safely restore.",
+            "Restore it to a separate location and compare its contents without overwriting the original.",
+            "Record success and repeat after major device or configuration changes."
+          ]
+        },
+        {
+          "id": "incident",
+          "label": "Create an incident checklist",
+          "detail": "Make it clear whom to contact and what information to preserve.",
+          "items": [
+            {
+              "id": "sec6_ncsc_ransom",
+              "action": "Read preventive and response guidance without simulating malware."
+            },
+            {
+              "id": "sec6_cisa_ransom",
+              "action": "Use the official guide for a tabletop planning exercise."
+            }
+          ],
+          "steps": [
+            "Prepare a private contact list for authorized IT, managers and relevant providers.",
+            "Write down when to escalate suspected compromise and how to document observed symptoms without making risky changes.",
+            "Discuss the plan using a fictional outage scenario; never use malware or attempt real-world tests on other systems."
+          ]
+        }
+      ],
+      "compare": {
+        "personal": {
+          "best": "Personal-device owners and solo creators.",
+          "tradeoff": "Storage space, compatibility and cloud plan limits vary; backup coverage may be partial.",
+          "access": "Free official guidance; available controls vary by service and device."
+        },
+        "team": {
+          "best": "Freelance partnerships and authorized small business teams.",
+          "tradeoff": "Recovery and cloud storage can cost money; use approved organizational procedures and professional incident support.",
+          "access": "Free official guidance; available controls vary by service and device."
+        }
+      }
+    },
+    "sec6-small-team": {
+      "learn": [
+        {
+          "id": "sec6_ftc_small",
+          "action": "Read the small-business security topics and identify the most relevant risks."
+        },
+        {
+          "id": "sec6_ftc_start",
+          "action": "Read the general business security practices and data minimization principles."
+        }
+      ],
+      "outcome": "A documented minimal-security policy agreed by the relevant owner, with access rules and a review schedule.",
+      "question": "Which procedure should you write first?",
+      "options": [
+        {
+          "id": "onboard",
+          "label": "Create an onboarding/offboarding checklist",
+          "detail": "Reduce stale access and account-sharing problems.",
+          "items": [
+            {
+              "id": "sec6_ncsc_small_devices",
+              "action": "Review device protections for new team members."
+            },
+            {
+              "id": "sec6_ftc_start",
+              "action": "Review minimum necessary access and data principles."
+            },
+            {
+              "id": "sec6_ncsc_small_email",
+              "action": "Review the official small-org email guidance."
+            }
+          ],
+          "steps": [
+            "List permitted tools and account owners, giving only the access each role needs.",
+            "Document how approved access is created and reviewed; never put credentials in the checklist.",
+            "Document how to revoke departed members’ access and preserve required work under the owner’s policy."
+          ]
+        },
+        {
+          "id": "vendor",
+          "label": "Create a vendor and client-file review",
+          "detail": "Keep the toolchain understandable even when it grows.",
+          "items": [
+            {
+              "id": "sec6_ftc_vendor",
+              "action": "Review vendor security questions."
+            },
+            {
+              "id": "sec6_ftc_small",
+              "action": "Review other small-business security topics."
+            },
+            {
+              "id": "sec6_drive_tips",
+              "action": "Review file access settings in a supported workspace."
+            }
+          ],
+          "steps": [
+            "List approved vendors, what information they handle and who owns the account.",
+            "Verify official privacy/security and access documentation before adding tools.",
+            "Review stale access and agree internally before removing information or permissions."
+          ]
+        }
+      ],
+      "compare": {
+        "accounts": {
+          "best": "Owners and authorized administrators of tiny teams.",
+          "tradeoff": "Some controls need vendor/admin permissions or paid business plans; do not make unauthorized changes.",
+          "access": "Free official guidance; available controls vary by service and device."
+        },
+        "clients": {
+          "best": "Freelancers and teams handling client information.",
+          "tradeoff": "Compliance and contractual duties vary; consult qualified support for specific obligations.",
+          "access": "Free official guidance; available controls vary by service and device."
+        }
+      }
+    },
+    "sec6-secure-projects": {
+      "learn": [
+        {
+          "id": "sec6_owasp_design",
+          "action": "Read secure product design concepts to learn about defensive requirements."
+        },
+        {
+          "id": "sec6_github_push",
+          "action": "Understand secret push protection before your next repository change."
+        }
+      ],
+      "outcome": "A defensive pre-publish checklist for an owned demo project using dummy values and documented secure defaults.",
+      "question": "Which follow-up checklist do you want?",
+      "options": [
+        {
+          "id": "prepublish",
+          "label": "Prepare an open-source release checklist",
+          "detail": "Make each release easier to review and safer to share.",
+          "items": [
+            {
+              "id": "sec6_github_prevent",
+              "action": "Review the published organizational practices."
+            },
+            {
+              "id": "sec6_github_push",
+              "action": "Review what project secret protections are available."
+            },
+            {
+              "id": "sec6_owasp_dev",
+              "action": "Choose relevant secure lifecycle practices."
+            }
+          ],
+          "steps": [
+            "Use fictitious sample settings and confirm no real credentials or confidential data are in the release tree.",
+            "Check who can merge or deploy, read dependencies’ official instructions, and document safe defaults.",
+            "Publish only after authorized review; record what you did and did not verify."
+          ]
+        },
+        {
+          "id": "review",
+          "label": "Prepare a defensive requirements review",
+          "detail": "Organize improvements without intrusive security testing.",
+          "items": [
+            {
+              "id": "sec6_owasp_asvs",
+              "action": "Select a few requirements matching your toy app."
+            },
+            {
+              "id": "sec6_owasp_design",
+              "action": "Review secure design and access-control principles."
+            }
+          ],
+          "steps": [
+            "Document your project scope and explicitly exclude third-party services and accounts from testing.",
+            "Review the selected requirements with your own non-sensitive sample data.",
+            "Write a backlog of gaps and propose safe remedies; seek permission and expertise before any real security assessment."
+          ]
+        }
+      ],
+      "compare": {
+        "repo": {
+          "best": "Open-source maintainers working on their own repositories.",
+          "tradeoff": "Secret scanning and push protection coverage varies by plan and repository; cleanup is not a guarantee a previously exposed secret is safe.",
+          "access": "Free official guidance; available controls vary by service and device."
+        },
+        "design": {
+          "best": "Beginner developers and makers with owned apps.",
+          "tradeoff": "Formal security review needs context and expertise; a checklist alone does not prove safety.",
+          "access": "Free official guidance; available controls vary by service and device."
+        }
+      }
+    },
+    "sec6-career-foundations": {
+      "learn": [
+        {
+          "id": "sec6_cisco_intro",
+          "action": "Read the free introductory course outline and prerequisites."
+        },
+        {
+          "id": "sec6_nice_career",
+          "action": "Explore career-pathway resources and compare realistic role requirements."
+        }
+      ],
+      "outcome": "A personal study outline, completed foundational lessons and one safe portfolio example based entirely on fictional data.",
+      "question": "What kind of outcome do you want?",
+      "options": [
+        {
+          "id": "study",
+          "label": "Build a four-session study plan",
+          "detail": "Target beginner concepts, not certification claims.",
+          "items": [
+            {
+              "id": "sec6_cisco_intro",
+              "action": "Choose the free introductory course if available."
+            },
+            {
+              "id": "sec6_ms_course",
+              "action": "Choose selected free Microsoft Learn modules."
+            },
+            {
+              "id": "sec6_ms_crypto",
+              "action": "Review one cryptography concept lesson."
+            }
+          ],
+          "steps": [
+            "Schedule one manageable session for each topic: risk, identity, data protection and recovery.",
+            "Take original notes and explain examples using fictional data.",
+            "Review gaps and choose the next official lesson based on comprehension."
+          ]
+        },
+        {
+          "id": "portfolio",
+          "label": "Build a defensive mini-portfolio",
+          "detail": "Show genuine reasoning rather than real-world offensive work.",
+          "items": [
+            {
+              "id": "sec6_nice_roles",
+              "action": "Map your chosen project to a defensive role."
+            },
+            {
+              "id": "sec6_owasp_design",
+              "action": "Review safe product design principles."
+            },
+            {
+              "id": "sec6_ms_methods",
+              "action": "Use defensive concepts to frame the project."
+            }
+          ],
+          "steps": [
+            "Choose a fictional small business or owned toy app and define what you are protecting.",
+            "Create a harmless inventory, access-review checklist and tabletop incident timeline.",
+            "Publish only the original fictional material if you decide to share it, and name limitations honestly."
+          ]
+        }
+      ],
+      "compare": {
+        "foundations": {
+          "best": "New learners with little technical background.",
+          "tradeoff": "Courses are not employment guarantees; professional exams can cost extra.",
+          "access": "Free learning modules; optional credentials and enrollment conditions vary."
+        },
+        "defensive-role": {
+          "best": "Learners with basic digital literacy deciding on a defensive security direction.",
+          "tradeoff": "Requirements differ by country and employer; some roles require advanced training or credentials.",
+          "access": "Free official guidance; available controls vary by service and device."
+        }
+      }
+    }
+  }
+}

@@ -1,0 +1,2698 @@
+{
+  "resources": {
+    "cr_apple_enhance": {
+      "name": "Apple Podcasts for Creators",
+      "title": "Enhance episodes with chapters, links and more",
+      "url": "https://podcasters.apple.com/support/5545-enhance-episodes-with-chapters-links-more",
+      "type": "Editorial guide",
+      "cost": "Free public guide.",
+      "caveat": "Features vary by host and platform; review accurate transcripts.",
+      "checked": "2026-12-30",
+      "verification": "Official page reachable",
+      "domain": "podcasters.apple.com"
+    },
+    "cr_apple_episode": {
+      "name": "Apple Podcasts for Creators",
+      "title": "Episode art and official template",
+      "url": "https://podcasters.apple.com/support/5516-episode-art-template",
+      "type": "Design guide + template",
+      "cost": "Free public guide.",
+      "caveat": "Episode art optional; choose original or licensed images.",
+      "checked": "2026-12-30",
+      "verification": "Official page reachable",
+      "domain": "podcasters.apple.com"
+    },
+    "cr_apple_present": {
+      "name": "Apple Podcasts for Creators",
+      "title": "Present your podcast",
+      "url": "https://podcasters.apple.com/support/867-featured-present-your-podcast",
+      "type": "Branding and packaging guide",
+      "cost": "Free public guide.",
+      "caveat": "Free guidance; display and submission rules are current in publisher documentation.",
+      "checked": "2026-12-30",
+      "verification": "Official page reachable",
+      "domain": "podcasters.apple.com"
+    },
+    "cr_apple_rss": {
+      "name": "Apple Podcasts for Creators",
+      "title": "Podcast RSS feed requirements",
+      "url": "https://podcasters.apple.com/support/823-podcast-requirements",
+      "type": "Technical submission guide",
+      "cost": "Free public guide.",
+      "caveat": "Public feed must meet requirements; free directory submission is distinct from paid membership plans.",
+      "checked": "2026-12-30",
+      "verification": "Official page reachable",
+      "domain": "podcasters.apple.com"
+    },
+    "cr_apple_submit": {
+      "name": "Apple Podcasts for Creators",
+      "title": "Submit a new show",
+      "url": "https://podcasters.apple.com/support/897-submit-a-show",
+      "type": "Publishing walkthrough",
+      "cost": "Free public guide.",
+      "caveat": "Apple Podcasts Connect account and review are required. Optional paid-subscription program has fees.",
+      "checked": "2026-12-30",
+      "verification": "Official page reachable",
+      "domain": "podcasters.apple.com"
+    },
+    "cr_apple_test": {
+      "name": "Apple Podcasts for Creators",
+      "title": "Test your podcast RSS feed",
+      "url": "https://podcasters.apple.com/support/828-test-your-podcast",
+      "type": "Test walkthrough",
+      "cost": "Free public guide.",
+      "caveat": "Test before public submission; review artwork and playable media.",
+      "checked": "2026-12-30",
+      "verification": "Official page reachable",
+      "domain": "podcasters.apple.com"
+    },
+    "cr_asci": {
+      "name": "Advertising Standards Council of India",
+      "title": "Influencer advertising FAQs",
+      "url": "https://www.ascionline.in/social/faqs/",
+      "type": "India industry standards guidance",
+      "cost": "Free public guide.",
+      "caveat": "India self-regulatory guidance; read applicable laws too. Not individual legal advice.",
+      "checked": "2026-12-30",
+      "verification": "Official page reachable",
+      "domain": "www.ascionline.in"
+    },
+    "cr_aud_compress": {
+      "name": "Audacity Support",
+      "title": "Reducing dynamic range: Compressor / Limiter",
+      "url": "https://support.audacityteam.org/audio-editing/reducing-dynamic-range-compressor-limiter",
+      "type": "Open-source audio tutorial",
+      "cost": "Free public guide.",
+      "caveat": "Use speech you own; excessive compression can reduce quality.",
+      "checked": "2026-12-30",
+      "verification": "Official page reachable",
+      "domain": "support.audacityteam.org"
+    },
+    "cr_aud_export": {
+      "name": "Audacity Support",
+      "title": "Saving and exporting projects",
+      "url": "https://support.audacityteam.org/basics/saving-and-exporting-projects",
+      "type": "Open-source audio tutorial",
+      "cost": "Free public guide.",
+      "caveat": "Use local export, retain editable originals; compatible desktop device needed.",
+      "checked": "2026-12-30",
+      "verification": "Official page reachable",
+      "domain": "support.audacityteam.org"
+    },
+    "cr_brainy": {
+      "name": "BrainyShack / Notion",
+      "title": "BrainyShack Content Planner",
+      "url": "https://www.notion.com/en-gb/templates/brainyshack-content-planner",
+      "type": "Template",
+      "cost": "Listed at $0; a Notion account may be required.",
+      "caveat": "Independent creator listing has an explicit zero-price offer in its public metadata. Check current final price before obtaining, duplicate privately, and respect the template license.",
+      "checked": "2026-12-30",
+      "verification": "Creator listing located",
+      "domain": "www.notion.com",
+      "previewImage": "https://www.notion.com/en-gb/front-api/og-image/templates/brainyshack-content-planner?v=2"
+    },
+    "cr_buffer_analytics": {
+      "name": "Buffer Help",
+      "title": "Getting started with Buffer analytics features",
+      "url": "https://support.buffer.com/en-us/articles/getting-started-with-buffers-analytics-features-UVAe3hwLD8",
+      "type": "Reporting walkthrough",
+      "cost": "Free public guide.",
+      "caveat": "Some data/features require connected professional accounts or paid plans; native exports are alternatives.",
+      "checked": "2026-12-30",
+      "verification": "Official source located",
+      "domain": "support.buffer.com"
+    },
+    "cr_buffer_editorial": {
+      "name": "Buffer",
+      "title": "Content calendar template and collaboration workflow",
+      "url": "https://buffer.com/resources/content-calendar-template/",
+      "type": "Template and workflow",
+      "cost": "Free template option; account or a copy may be required.",
+      "caveat": "Free ready-to-use editorial calendar; do not assume you need the accompanying paid product.",
+      "checked": "2026-12-30",
+      "verification": "Official page reachable",
+      "domain": "buffer.com"
+    },
+    "cr_buffer_templates": {
+      "name": "Buffer",
+      "title": "Social Media Templates & Post Ideas Library",
+      "url": "https://buffer.com/templates",
+      "type": "Template collection",
+      "cost": "Free template option; account or a copy may be required.",
+      "caveat": "Use a format as inspiration; create your own original copy and examples.",
+      "checked": "2026-12-30",
+      "verification": "Official page reachable",
+      "domain": "buffer.com"
+    },
+    "cr_calendar": {
+      "name": "Buffer",
+      "title": "Social media calendar: 11 free templates",
+      "url": "https://buffer.com/resources/social-media-calendar-template/",
+      "type": "Template collection",
+      "cost": "Free template option; account or a copy may be required.",
+      "caveat": "Pick the spreadsheet or printable format; no scheduling subscription is needed to plan.",
+      "checked": "2026-12-30",
+      "verification": "Official page reachable",
+      "domain": "buffer.com"
+    },
+    "cr_canvaig": {
+      "name": "Canva",
+      "title": "Create a cohesive Instagram feed",
+      "url": "https://www.canva.com/learn/cohesive-and-curated-instagram-feed-for-your-business/",
+      "type": "Guide with design examples",
+      "cost": "Free public guide.",
+      "caveat": "Use only free-marked templates; resize workflow may require Pro. Create original slides instead.",
+      "checked": "2026-12-30",
+      "verification": "Official page reachable",
+      "domain": "www.canva.com"
+    },
+    "cr_canvaintro": {
+      "name": "Canva",
+      "title": "How to make a YouTube intro video",
+      "url": "https://www.canva.com/learn/how-to-make-youtube-intro-video/",
+      "type": "Tutorial + templates",
+      "cost": "Free public guide.",
+      "caveat": "Use your own visuals; keep any intro short and avoid copyrighted audio. Some templates are premium.",
+      "checked": "2026-12-30",
+      "verification": "Official page reachable",
+      "domain": "www.canva.com"
+    },
+    "cr_canvapins": {
+      "name": "Canva",
+      "title": "Pinterest image tips and templates",
+      "url": "https://www.canva.com/learn/master-art-pinterest-images/",
+      "type": "Design tutorial + templates",
+      "cost": "Free public guide.",
+      "caveat": "Some design examples are older; check current Pin options and choose free layouts.",
+      "checked": "2026-12-30",
+      "verification": "Official page reachable",
+      "domain": "www.canva.com"
+    },
+    "cr_canvapodcast": {
+      "name": "Canva",
+      "title": "Free and customizable podcast cover templates",
+      "url": "https://www.canva.com/podcasts/templates/cover/",
+      "type": "Template collection",
+      "cost": "Free template option; account or a copy may be required.",
+      "caveat": "Select free-marked templates and assets; check current podcast directory artwork specs.",
+      "checked": "2026-12-30",
+      "verification": "Official source located",
+      "domain": "www.canva.com"
+    },
+    "cr_canvaquote": {
+      "name": "Canva",
+      "title": "How to design a creative quote graphic",
+      "url": "https://www.canva.com/learn/how-to-design-a-creative-quote-for-social-media/",
+      "type": "Design tutorial",
+      "cost": "Free public guide.",
+      "caveat": "Use your own words or attributed quotes you have rights to share.",
+      "checked": "2026-12-30",
+      "verification": "Official page reachable",
+      "domain": "www.canva.com"
+    },
+    "cr_canvathumb": {
+      "name": "Canva",
+      "title": "YouTube thumbnail templates",
+      "url": "https://www.canva.com/youtube-thumbnails/templates/",
+      "type": "Template collection",
+      "cost": "Free template option; account or a copy may be required.",
+      "caveat": "Use a free-marked layout and free assets; a category may also contain premium options.",
+      "checked": "2026-12-30",
+      "verification": "Official source located",
+      "domain": "www.canva.com"
+    },
+    "cr_creatorpartners": {
+      "name": "YouTube Creators",
+      "title": "How to Grow your Channel from YouTube Partners",
+      "url": "https://www.youtube.com/watch?v=qrVhV-oRKVA",
+      "type": "Video",
+      "cost": "Free to watch; ads may appear.",
+      "caveat": "Practitioner experiences and tips, not guaranteed growth.",
+      "checked": "2026-12-30",
+      "verification": "Official page reachable",
+      "domain": "www.youtube.com",
+      "previewImage": "https://i.ytimg.com/vi/qrVhV-oRKVA/hqdefault.jpg",
+      "previewLocal": "previews/cr_creatorpartners.jpg"
+    },
+    "cr_endorse": {
+      "name": "FTC Consumer Advice",
+      "title": "Endorsement Guides: What People Are Asking",
+      "url": "https://consumer.ftc.gov/business-guidance/resources/ftcs-endorsement-guides-what-people-are-asking",
+      "type": "US official guidance",
+      "cost": "Free public guide.",
+      "caveat": "General US-oriented information, not legal advice.",
+      "checked": "2026-12-30",
+      "verification": "Official page reachable",
+      "domain": "consumer.ftc.gov"
+    },
+    "cr_ftc": {
+      "name": "Federal Trade Commission",
+      "title": "Disclosures 101 for social media influencers",
+      "url": "https://www.ftc.gov/node/60343",
+      "type": "US official regulatory education",
+      "cost": "Free public guide.",
+      "caveat": "US guidance; check rules relevant to audience and any other jurisdictions. Not individual legal advice.",
+      "checked": "2026-12-30",
+      "verification": "Official page reachable",
+      "domain": "www.ftc.gov"
+    },
+    "cr_fundvideo": {
+      "name": "YouTube Creators",
+      "title": "The 10 YouTube Fundamentals",
+      "url": "https://www.youtube.com/watch?v=6R6UO_a34FM",
+      "type": "Video",
+      "cost": "Free to watch; ads may appear.",
+      "caveat": "Older editorial storytelling fundamentals, not a current platform UI or policy tutorial.",
+      "checked": "2026-12-30",
+      "verification": "Official page reachable",
+      "domain": "www.youtube.com",
+      "previewImage": "https://i.ytimg.com/vi/6R6UO_a34FM/hqdefault.jpg",
+      "previewLocal": "previews/cr_fundvideo.jpg"
+    },
+    "cr_google_seo": {
+      "name": "Google Search Central",
+      "title": "SEO Starter Guide",
+      "url": "https://developers.google.com/search/docs/fundamentals/seo-starter-guide",
+      "type": "Documentation",
+      "cost": "Free public guide.",
+      "caveat": "Search optimization is not guaranteed rankings; write useful original articles first.",
+      "checked": "2026-12-30",
+      "verification": "Official page reachable",
+      "domain": "developers.google.com"
+    },
+    "cr_gum_details": {
+      "name": "Gumroad Help",
+      "title": "Filling out payout settings",
+      "url": "https://gumroad.com/help/article/260-your-payout-settings-page",
+      "type": "Official payout setup guide",
+      "cost": "Free public guide.",
+      "caveat": "Do not use false country or identity information. Underage creators must follow applicable rules.",
+      "checked": "2026-12-30",
+      "verification": "Official page reachable",
+      "domain": "gumroad.com"
+    },
+    "cr_gum_fee": {
+      "name": "Gumroad Help",
+      "title": "Gumroad fees",
+      "url": "https://gumroad.com/help/article/66-gumroads-fees",
+      "type": "Official fee guide",
+      "cost": "Free public guide.",
+      "caveat": "No monthly charge in published guide; fees differ by sale source and may change. Review before pricing.",
+      "checked": "2026-12-30",
+      "verification": "Official page reachable",
+      "domain": "gumroad.com"
+    },
+    "cr_gum_paid": {
+      "name": "Gumroad Help",
+      "title": "Getting paid by Gumroad",
+      "url": "https://gumroad.com/help/article/13-getting-paid",
+      "type": "Official payout guide",
+      "cost": "Free public guide.",
+      "caveat": "Country, identity verification, minimums and supported payout method govern withdrawals; buyer payments are not creator payout eligibility.",
+      "checked": "2026-12-30",
+      "verification": "Official page reachable",
+      "domain": "gumroad.com"
+    },
+    "cr_hub_content": {
+      "name": "HubSpot Academy",
+      "title": "Content Marketing Certification Course",
+      "url": "https://academy.hubspot.com/courses/content-marketing",
+      "type": "Course",
+      "cost": "Free course; account required.",
+      "caveat": "Some product examples are commercial; the training itself is free.",
+      "checked": "2026-12-30",
+      "verification": "Official page reachable",
+      "domain": "academy.hubspot.com"
+    },
+    "cr_hub_social": {
+      "name": "HubSpot Academy",
+      "title": "Social Media Marketing Certification",
+      "url": "https://academy.hubspot.com/courses/social-media",
+      "type": "Course",
+      "cost": "Free course; account required.",
+      "caveat": "Account and course assessments may be needed for certification; course covers business and marketing strategy.",
+      "checked": "2026-12-30",
+      "verification": "Official page reachable",
+      "domain": "academy.hubspot.com"
+    },
+    "cr_ig_community": {
+      "name": "Meta",
+      "title": "Replies, prompts and insights in broadcast channels",
+      "url": "https://about.fb.com/news/2024/12/get-closer-to-your-community-with-replies-prompts-and-insights/",
+      "type": "Feature explainer",
+      "cost": "Free-to-read guide; platform account or eligibility required to use feature.",
+      "caveat": "Channel availability depends on account. Avoid collecting private responses in a report.",
+      "checked": "2026-12-30",
+      "verification": "Official page reachable",
+      "domain": "about.fb.com"
+    },
+    "cr_ig_edits": {
+      "name": "Meta",
+      "title": "Inspiring creativity that brings people together",
+      "url": "https://about.fb.com/news/2025/06/inspiring-creativity-that-brings-people-together/",
+      "type": "Official creation overview",
+      "cost": "Free-to-read guide; platform account or eligibility required to use feature.",
+      "caveat": "Feature access and editor availability vary; not a guarantee of reach.",
+      "checked": "2026-12-30",
+      "verification": "Official page reachable",
+      "domain": "about.fb.com"
+    },
+    "cr_ig_trial": {
+      "name": "Meta",
+      "title": "Test content with non-followers using Trial Reels",
+      "url": "https://about.fb.com/news/2024/12/trial-reels-try-content-non-followers-first-see-what-perfoms-best/",
+      "type": "Feature explainer",
+      "cost": "Free-to-read guide; platform account or eligibility required to use feature.",
+      "caveat": "Public-facing trial can reach real people; availability and metric timing may vary.",
+      "checked": "2026-12-30",
+      "verification": "Official page reachable",
+      "domain": "about.fb.com"
+    },
+    "cr_kit_form": {
+      "name": "Kit",
+      "title": "Email signup forms and newsletter lead capture",
+      "url": "https://kit.com/features/forms",
+      "type": "Tool / free starter features",
+      "cost": "Free starter option; verify plan limits.",
+      "caveat": "Commercial vendor; use permission-based forms and provide notice.",
+      "checked": "2026-12-30",
+      "verification": "Official page reachable",
+      "domain": "kit.com"
+    },
+    "cr_kit_landing": {
+      "name": "Kit",
+      "title": "Free landing page builder and templates",
+      "url": "https://kit.com/features/landing-pages",
+      "type": "Landing page templates",
+      "cost": "Free starter option; paid features optional.",
+      "caveat": "Verify current limits; use an explicit signup promise and easy unsubscribe.",
+      "checked": "2026-12-30",
+      "verification": "Official page reachable",
+      "domain": "kit.com"
+    },
+    "cr_kofi_begin": {
+      "name": "Ko-fi Help",
+      "title": "Beginner FAQs",
+      "url": "https://help.ko-fi.com/hc/en-us/articles/29745501815709-Beginner-FAQs",
+      "type": "Official starter guide",
+      "cost": "Free public guide.",
+      "caveat": "Consider processor eligibility, service fees, and information shown to buyers; no earnings guarantee.",
+      "checked": "2026-12-30",
+      "verification": "Official page reachable",
+      "domain": "help.ko-fi.com"
+    },
+    "cr_kofi_fee": {
+      "name": "Ko-fi Help",
+      "title": "Does Ko-fi take a fee?",
+      "url": "https://help.ko-fi.com/hc/en-us/articles/360002506494-Does-Ko-fi-take-a-fee",
+      "type": "Official fee guide",
+      "cost": "Free public guide.",
+      "caveat": "Some settings and sale types have service fees; processor fees are separate.",
+      "checked": "2026-12-30",
+      "verification": "Official page reachable",
+      "domain": "help.ko-fi.com"
+    },
+    "cr_kofi_geo": {
+      "name": "Ko-fi Help",
+      "title": "Can I use Stripe in my country?",
+      "url": "https://help.ko-fi.com/hc/en-us/articles/360009265834-Can-I-use-Stripe-in-my-country",
+      "type": "Official country eligibility guide",
+      "cost": "Free public guide.",
+      "caveat": "Requires supported Stripe or PayPal receipt capability; verify India/local account terms before promising support.",
+      "checked": "2026-12-30",
+      "verification": "Official page reachable",
+      "domain": "help.ko-fi.com"
+    },
+    "cr_mediakit": {
+      "name": "Canva",
+      "title": "Free and customizable media kit templates",
+      "url": "https://www.canva.com/media-kits/templates/",
+      "type": "Template collection",
+      "cost": "Free template option; account or a copy may be required.",
+      "caveat": "Choose a free-marked layout; do not invent audience numbers or claim mock campaigns were paid projects.",
+      "checked": "2026-12-30",
+      "verification": "Official source located",
+      "domain": "www.canva.com"
+    },
+    "cr_mediakitguide": {
+      "name": "Canva",
+      "title": "What is a media kit: how-tos, templates and examples",
+      "url": "https://www.canva.com/docs/media-kits/",
+      "type": "Guide + examples",
+      "cost": "Free public guide.",
+      "caveat": "Use current, accurate data and your own images. Some media assets are premium.",
+      "checked": "2026-12-30",
+      "verification": "Official page reachable",
+      "domain": "www.canva.com"
+    },
+    "cr_nobegin": {
+      "name": "Moona / Notion Marketplace",
+      "title": "Content calendar – Beginner",
+      "url": "https://www.notion.com/en-US/templates/content-calendar-beginner",
+      "type": "Template",
+      "cost": "Listed at $0; a Notion account may be required.",
+      "caveat": "Independent creator listing has an explicit zero-price offer in its public metadata. Check current final price before obtaining, duplicate privately, and respect the template license.",
+      "checked": "2026-12-30",
+      "verification": "Creator listing located",
+      "domain": "www.notion.com",
+      "previewImage": "https://www.notion.com/en-us/front-api/og-image/templates/content-calendar-beginner?v=2"
+    },
+    "cr_nocreator": {
+      "name": "JeeVrites / Notion Marketplace",
+      "title": "Creator Content Planner Lite",
+      "url": "https://www.notion.com/templates/creator-content-planner-lite",
+      "type": "Template",
+      "cost": "Listed at $0; a Notion account may be required.",
+      "caveat": "Independent creator listing has an explicit zero-price offer in its public metadata. Check current final price before obtaining, duplicate privately, and respect the template license.",
+      "checked": "2026-12-30",
+      "verification": "Creator listing located",
+      "domain": "www.notion.com",
+      "previewImage": "https://www.notion.com/en-us/front-api/og-image/templates/creator-content-planner-lite?v=2"
+    },
+    "cr_notioncross": {
+      "name": "Jacob Bozarth · Podcast Primer / Notion",
+      "title": "Creator Content Calendar: YouTube, Podcast, Social",
+      "url": "https://www.notion.com/templates/creator-content-calendar",
+      "type": "Template listing",
+      "cost": "Listed at $0; a Notion account may be required.",
+      "caveat": "Independent creator listing has an explicit zero-price offer in its public metadata. Check current final price before obtaining, duplicate privately, and respect the template license.",
+      "checked": "2026-12-30",
+      "verification": "Creator listing located",
+      "domain": "www.notion.com",
+      "previewImage": "https://www.notion.com/en-us/front-api/og-image/templates/creator-content-calendar?v=2"
+    },
+    "cr_obs_overview": {
+      "name": "OBS Project",
+      "title": "OBS Studio overview guide",
+      "url": "https://obsproject.com/kb/OBS-studio-overview",
+      "type": "Open-source recording tutorial",
+      "cost": "Free public guide.",
+      "caveat": "Requires compatible desktop hardware; use only your own footage or appropriately licensed assets.",
+      "checked": "2026-12-30",
+      "verification": "Official page reachable",
+      "domain": "obsproject.com"
+    },
+    "cr_pillars": {
+      "name": "Buffer",
+      "title": "How to create content pillars (+ free template)",
+      "url": "https://buffer.com/resources/content-pillars-for-social-media/",
+      "type": "Guide + Notion template",
+      "cost": "Free public guide.",
+      "caveat": "Free instructional article; the template is optional. Buffer has a commercial scheduler.",
+      "checked": "2026-12-30",
+      "verification": "Official page reachable",
+      "domain": "buffer.com"
+    },
+    "cr_pin_analytics": {
+      "name": "Pinterest Business Help",
+      "title": "Review Pinterest Analytics",
+      "url": "https://help.pinterest.com/en/business/article/pinterest-analytics",
+      "type": "Analytics guide",
+      "cost": "Free-to-read guide; platform account or eligibility required to use feature.",
+      "caveat": "Business account required; distinguish saves, clicks and impressions.",
+      "checked": "2026-12-30",
+      "verification": "Official page reachable",
+      "domain": "help.pinterest.com"
+    },
+    "cr_pin_brand": {
+      "name": "Pinterest Business Help",
+      "title": "Paid partnerships for brands",
+      "url": "https://help.pinterest.com/en/business/article/approve-or-remove-paid-partnership-tags",
+      "type": "Official partnership feature guide",
+      "cost": "Free-to-read guide; platform account or eligibility required to use feature.",
+      "caveat": "Brand approval and eligibility are required; not a guarantee of deals.",
+      "checked": "2026-12-30",
+      "verification": "Official page reachable",
+      "domain": "help.pinterest.com"
+    },
+    "cr_pin_hub": {
+      "name": "Pinterest Business Help",
+      "title": "Use Creator Hub",
+      "url": "https://help.pinterest.com/en/business/article/use-the-creator-hub",
+      "type": "Creator workflow guide",
+      "cost": "Free-to-read guide; platform account or eligibility required to use feature.",
+      "caveat": "Account features can vary; inspect trends for your intended audience.",
+      "checked": "2026-12-30",
+      "verification": "Official page reachable",
+      "domain": "help.pinterest.com"
+    },
+    "cr_pin_perf": {
+      "name": "Pinterest Business Help",
+      "title": "Pin performance and distribution",
+      "url": "https://help.pinterest.com/en/business/article/pin-performance-and-distribution",
+      "type": "Distribution guide",
+      "cost": "Free public guide.",
+      "caveat": "Use original ideas and relevant links; reach is not guaranteed.",
+      "checked": "2026-12-30",
+      "verification": "Official page reachable",
+      "domain": "help.pinterest.com"
+    },
+    "cr_pin_stats": {
+      "name": "Pinterest Business Help",
+      "title": "Review your Pin stats",
+      "url": "https://help.pinterest.com/en/business/article/pin-stats",
+      "type": "Analytics guide",
+      "cost": "Free-to-read guide; platform account or eligibility required to use feature.",
+      "caveat": "Business account required for full stats; some metrics lag.",
+      "checked": "2026-12-30",
+      "verification": "Official page reachable",
+      "domain": "help.pinterest.com"
+    },
+    "cr_pin_upload": {
+      "name": "Pinterest Help",
+      "title": "Create a Pin from an image or video",
+      "url": "https://help.pinterest.com/en/article/create-a-pin-from-an-image-or-video",
+      "type": "Publishing walkthrough",
+      "cost": "Free-to-read guide; platform account or eligibility required to use feature.",
+      "caveat": "Some publishing options require a business account; check destination link and rights.",
+      "checked": "2026-12-30",
+      "verification": "Official page reachable",
+      "domain": "help.pinterest.com"
+    },
+    "cr_pitchtemplate": {
+      "name": "Aloisio / Gumroad",
+      "title": "UGC Pitch Starter Pack — 5 Free Templates",
+      "url": "https://aloisio7.gumroad.com/l/ugc-pitch-starter-pack",
+      "type": "Pitch template listing",
+      "cost": "Listed $0+; enter zero if still offered.",
+      "caveat": "Independent listing. Personalize each pitch; no bulk sending, no redistribution, no booking promise.",
+      "checked": "2026-12-30",
+      "verification": "Creator listing located",
+      "domain": "aloisio7.gumroad.com",
+      "previewImage": "https://public-files.gumroad.com/mn37bpvfxdnzjyyou50dd4brnbxm",
+      "previewLocal": "previews/cr_pitchtemplate.jpg"
+    },
+    "cr_podplanner": {
+      "name": "Knurtt / Gumroad",
+      "title": "Podcast Planning Notion Template",
+      "url": "https://knurtt.gumroad.com/l/notion-podcast-planner",
+      "type": "Template listing",
+      "cost": "Suggested $2; listing permits free download.",
+      "caveat": "Third-party listing; enter 0 if still offered, review final price and avoid paying unless desired.",
+      "checked": "2026-12-30",
+      "verification": "Creator listing located",
+      "domain": "knurtt.gumroad.com",
+      "previewImage": "https://public-files.gumroad.com/6w24qlkq68vlj2imhiail4dklxt5",
+      "previewLocal": "previews/cr_podplanner.jpg"
+    },
+    "cr_spotify_publish": {
+      "name": "Spotify for Creators",
+      "title": "Publishing audio episodes",
+      "url": "https://support.spotify.com/us/creators/article/publishing-audio-episodes/",
+      "type": "Publishing documentation",
+      "cost": "Free-to-read guide; platform account or eligibility required to use feature.",
+      "caveat": "Available if the show is hosted with Spotify. Verify account, content checks and hosting conditions.",
+      "checked": "2026-12-30",
+      "verification": "Official page reachable",
+      "domain": "support.spotify.com"
+    },
+    "cr_spotify_rss": {
+      "name": "Spotify for Creators",
+      "title": "Find and enable your RSS feed",
+      "url": "https://support.spotify.com/sg-en/creators/article/finding-and-enabling-your-rss-feed/",
+      "type": "Distribution guide",
+      "cost": "Free public guide.",
+      "caveat": "Spotify-hosted feeds may require enabling; other directories need separate submission. Check public feed metadata.",
+      "checked": "2026-12-30",
+      "verification": "Official page reachable",
+      "domain": "support.spotify.com"
+    },
+    "cr_stewart": {
+      "name": "Stewart Gauld / Gumroad",
+      "title": "Social Media Planner + Marketing Blueprint",
+      "url": "https://stewartgauld.gumroad.com/l/Social-media-planner",
+      "type": "Template + PDF",
+      "cost": "Pay what you want; listed as free at $0.",
+      "caveat": "An independent seller listing, not an endorsement. Enter 0 if available; verify final price and consent to any emails.",
+      "checked": "2026-12-30",
+      "verification": "Creator listing located",
+      "domain": "stewartgauld.gumroad.com",
+      "previewImage": "https://public-files.gumroad.com/sozb3dv06ro00mc3ea62xja7l2au",
+      "previewLocal": "previews/cr_stewart.jpg"
+    },
+    "cr_substack_cost": {
+      "name": "Substack",
+      "title": "How much does Substack cost?",
+      "url": "https://support.substack.com/hc/en-us/articles/360037607131-How-much-does-Substack-cost",
+      "type": "Pricing guidance",
+      "cost": "Free to read; free publishing; paid subscriptions have fees.",
+      "caveat": "Fees and payment method depend on country and feature. Do not activate paid until payout eligibility is confirmed.",
+      "checked": "2026-12-30",
+      "verification": "Official source located",
+      "domain": "support.substack.com"
+    },
+    "cr_substack_geo": {
+      "name": "Substack",
+      "title": "Geographies where payments are supported",
+      "url": "https://support.substack.com/hc/en-us/articles/360041314672-Are-there-any-countries-or-geographies-where-payments-aren-t-supported-on-Substack",
+      "type": "Eligibility guidance",
+      "cost": "Free public guide.",
+      "caveat": "Free publication can be a starting point; paid options depend on Stripe access and verification, including in India.",
+      "checked": "2026-12-30",
+      "verification": "Official source located",
+      "domain": "support.substack.com"
+    },
+    "cr_traffic": {
+      "name": "Google Analytics Help",
+      "title": "Traffic-source dimensions and manual tagging",
+      "url": "https://support.google.com/analytics/answer/11242870",
+      "type": "Analytics reference",
+      "cost": "Free public guide.",
+      "caveat": "Normalize source and medium values; avoid reading correlation as a causal effect.",
+      "checked": "2026-12-30",
+      "verification": "Official page reachable",
+      "domain": "support.google.com"
+    },
+    "cr_trendsrelated": {
+      "name": "Google Trends",
+      "title": "Find associated searches and what people searched for",
+      "url": "https://support.google.com/trends/answer/4355000",
+      "type": "Research guide",
+      "cost": "Free public guide.",
+      "caveat": "Search trends are relative interest, not demand or guaranteed sales. Select the intended country.",
+      "checked": "2026-12-30",
+      "verification": "Official page reachable",
+      "domain": "support.google.com"
+    },
+    "cr_trendtopics": {
+      "name": "Google Trends",
+      "title": "Compare search terms and topics",
+      "url": "https://support.google.com/trends/answer/17309543",
+      "type": "Research guide",
+      "cost": "Free public guide.",
+      "caveat": "Compare like with like; multilingual topics and literal terms differ.",
+      "checked": "2026-12-30",
+      "verification": "Official page reachable",
+      "domain": "support.google.com"
+    },
+    "cr_utm": {
+      "name": "Google Analytics Help",
+      "title": "URL builders: collect campaign data with custom URLs",
+      "url": "https://support.google.com/analytics/answer/10917952",
+      "type": "Campaign tagging guide",
+      "cost": "Free public guide.",
+      "caveat": "Never place personal identifiers, subscriber information or secrets in URL tags. Analytics may require consent.",
+      "checked": "2026-12-30",
+      "verification": "Official page reachable",
+      "domain": "support.google.com"
+    },
+    "cr_w3c_caption": {
+      "name": "W3C WAI",
+      "title": "Captions and subtitles",
+      "url": "https://www.w3.org/WAI/media/av/captions/",
+      "type": "Accessibility guide",
+      "cost": "Free public guide.",
+      "caveat": "Verify generated captions against the recording; use accessible non-speech cues as relevant.",
+      "checked": "2026-12-30",
+      "verification": "Official page reachable",
+      "domain": "www.w3.org"
+    },
+    "cr_w3c_plan": {
+      "name": "W3C WAI",
+      "title": "Planning audio and video media",
+      "url": "https://www.w3.org/WAI/media/av/planning/",
+      "type": "Accessibility guide",
+      "cost": "Free public guide.",
+      "caveat": "Planning guidance, not video production software.",
+      "checked": "2026-12-30",
+      "verification": "Official page reachable",
+      "domain": "www.w3.org"
+    },
+    "cr_w3c_transcript": {
+      "name": "W3C WAI",
+      "title": "Transcripts",
+      "url": "https://www.w3.org/WAI/media/av/transcripts/",
+      "type": "Accessibility guide",
+      "cost": "Free public guide.",
+      "caveat": "Correct drafts and obtain permission before including identifiable guest content.",
+      "checked": "2026-12-30",
+      "verification": "Official page reachable",
+      "domain": "www.w3.org"
+    },
+    "cr_wp_course": {
+      "name": "WordPress.com",
+      "title": "Create your blog — beginner course",
+      "url": "https://wordpress.com/support/courses/create-your-blog/",
+      "type": "Course",
+      "cost": "Free public guide.",
+      "caveat": "WordPress.com offers a free hosted starter; custom domain or advanced features may cost.",
+      "checked": "2026-12-30",
+      "verification": "Official page reachable",
+      "domain": "wordpress.com"
+    },
+    "cr_wp_news": {
+      "name": "WordPress.com",
+      "title": "Start a newsletter",
+      "url": "https://wordpress.com/support/newsletter/",
+      "type": "Newsletter guide",
+      "cost": "Free public guide.",
+      "caveat": "Free publishing option; account required; paid subscription processing costs and verification differ.",
+      "checked": "2026-12-30",
+      "verification": "Official page reachable",
+      "domain": "wordpress.com"
+    },
+    "cr_wp_post": {
+      "name": "WordPress.com",
+      "title": "Create a post",
+      "url": "https://wordpress.com/support/posts/",
+      "type": "Publishing guide",
+      "cost": "Free public guide.",
+      "caveat": "Review visibility and newsletter notification settings before publishing.",
+      "checked": "2026-12-30",
+      "verification": "Official page reachable",
+      "domain": "wordpress.com"
+    },
+    "cr_wp_start": {
+      "name": "WordPress.com",
+      "title": "Set up your blog in five steps",
+      "url": "https://wordpress.com/support/five-step-blog-setup/",
+      "type": "Tutorial",
+      "cost": "Free public guide.",
+      "caveat": "Choose a free address; avoid premium domain or theme unless you decide to pay.",
+      "checked": "2026-12-30",
+      "verification": "Official page reachable",
+      "domain": "wordpress.com"
+    },
+    "cr_wp_subs": {
+      "name": "WordPress.com",
+      "title": "Manage subscribers",
+      "url": "https://wordpress.com/support/subscribers/",
+      "type": "Audience management guide",
+      "cost": "Free public guide.",
+      "caveat": "Export only your authorized subscriber list; do not share addresses or add people without consent.",
+      "checked": "2026-12-30",
+      "verification": "Official page reachable",
+      "domain": "wordpress.com"
+    },
+    "cr_x_alt": {
+      "name": "X Help Center",
+      "title": "How to add image descriptions",
+      "url": "https://help.x.com/en/using-x/add-image-descriptions",
+      "type": "Accessibility guide",
+      "cost": "Free-to-read guide; platform account or eligibility required to use feature.",
+      "caveat": "Write meaningful alt text; do not include unnecessary personal information.",
+      "checked": "2026-12-30",
+      "verification": "Official page reachable",
+      "domain": "help.x.com"
+    },
+    "cr_x_altwrite": {
+      "name": "X Help Center",
+      "title": "How to write great image descriptions",
+      "url": "https://help.x.com/en/using-x/write-image-descriptions",
+      "type": "Editorial guide",
+      "cost": "Free public guide.",
+      "caveat": "Summarize essential text and add source link when needed.",
+      "checked": "2026-12-30",
+      "verification": "Official page reachable",
+      "domain": "help.x.com"
+    },
+    "cr_x_mediadata": {
+      "name": "X Help Center",
+      "title": "Media Studio Analytics",
+      "url": "https://help.x.com/en/using-x/media-studio-analytics",
+      "type": "Analytics guide",
+      "cost": "Free-to-read guide; platform account or eligibility required to use feature.",
+      "caveat": "Only if eligible for Media Studio; some counts differ from public view counts.",
+      "checked": "2026-12-30",
+      "verification": "Official page reachable",
+      "domain": "help.x.com"
+    },
+    "cr_x_views": {
+      "name": "X Help Center",
+      "title": "View counts",
+      "url": "https://help.x.com/en/using-x/view-counts",
+      "type": "Metrics guide",
+      "cost": "Free public guide.",
+      "caveat": "Views are not necessarily unique people; no guaranteed earnings.",
+      "checked": "2026-12-30",
+      "verification": "Official page reachable",
+      "domain": "help.x.com"
+    },
+    "cr_yt_ab": {
+      "name": "YouTube Help",
+      "title": "A/B test titles and thumbnails",
+      "url": "https://support.google.com/youtube/answer/16391400",
+      "type": "Official experiment guide",
+      "cost": "Free-to-read guide; platform account or eligibility required to use feature.",
+      "caveat": "Desktop Studio, advanced feature access and content restrictions; not all videos qualify.",
+      "checked": "2026-12-30",
+      "verification": "Official page reachable",
+      "domain": "support.google.com"
+    },
+    "cr_yt_brand": {
+      "name": "YouTube Help",
+      "title": "YouTube branded content policies",
+      "url": "https://support.google.com/youtube/answer/17596007",
+      "type": "Official policy guide",
+      "cost": "Free public guide.",
+      "caveat": "Platform labels do not replace local disclosure requirements.",
+      "checked": "2026-12-30",
+      "verification": "Official page reachable",
+      "domain": "support.google.com"
+    },
+    "cr_yt_chapters": {
+      "name": "YouTube Help",
+      "title": "Video chapters",
+      "url": "https://support.google.com/youtube/answer/9884579",
+      "type": "Official feature guide",
+      "cost": "Free-to-read guide; platform account or eligibility required to use feature.",
+      "caveat": "Automatic chapters may be unavailable; check manual chapter conditions and eligibility.",
+      "checked": "2026-12-30",
+      "verification": "Official page reachable",
+      "domain": "support.google.com"
+    },
+    "cr_yt_discover": {
+      "name": "YouTube Help",
+      "title": "YouTube performance FAQ and troubleshooting",
+      "url": "https://support.google.com/youtubecreatorstudio/answer/141805",
+      "type": "Official strategy guide",
+      "cost": "Free public guide.",
+      "caveat": "No formula guarantees recommendation or growth.",
+      "checked": "2026-12-30",
+      "verification": "Official page reachable",
+      "domain": "support.google.com"
+    },
+    "cr_yt_eligible": {
+      "name": "YouTube Help",
+      "title": "Check eligibility for the expanded YouTube Partner Program",
+      "url": "https://support.google.com/youtube/troubleshooter/13536952?hl=en",
+      "type": "Official eligibility checker",
+      "cost": "Free public guide.",
+      "caveat": "Eligibility is country-, account- and policy-dependent; India is listed. No income guarantee.",
+      "checked": "2026-12-30",
+      "verification": "Official page reachable",
+      "domain": "support.google.com"
+    },
+    "cr_yt_encoder": {
+      "name": "YouTube Help",
+      "title": "Create a live stream with an encoder",
+      "url": "https://support.google.com/youtube/answer/2907883",
+      "type": "Technical tutorial",
+      "cost": "Free public guide.",
+      "caveat": "Never share your stream key; test privately or record locally first.",
+      "checked": "2026-12-30",
+      "verification": "Official page reachable",
+      "domain": "support.google.com"
+    },
+    "cr_yt_ideas": {
+      "name": "YouTube Help",
+      "title": "Tips to learn what content to create",
+      "url": "https://support.google.com/youtube/answer/13616340",
+      "type": "Strategy guide",
+      "cost": "Free public guide.",
+      "caveat": "Use your own observations; do not copy other creators’ scripts or visuals.",
+      "checked": "2026-12-30",
+      "verification": "Official page reachable",
+      "domain": "support.google.com"
+    },
+    "cr_yt_live": {
+      "name": "YouTube Help",
+      "title": "Get started with live streaming",
+      "url": "https://support.google.com/youtube/answer/2474026",
+      "type": "Official eligibility and options",
+      "cost": "Free public guide.",
+      "caveat": "A verified account, age eligibility and account standing can matter; mobile has additional requirements.",
+      "checked": "2026-12-30",
+      "verification": "Official page reachable",
+      "domain": "support.google.com"
+    },
+    "cr_yt_livetips": {
+      "name": "YouTube Help",
+      "title": "YouTube live streaming tips",
+      "url": "https://support.google.com/youtube/answer/12917058",
+      "type": "Official event preparation guide",
+      "cost": "Free public guide.",
+      "caveat": "Check chat moderation, accessibility, consent and broadcast eligibility.",
+      "checked": "2026-12-30",
+      "verification": "Official page reachable",
+      "domain": "support.google.com"
+    },
+    "cr_yt_modules": {
+      "name": "YouTube Help",
+      "title": "Choose how you want to monetize",
+      "url": "https://support.google.com/youtube/answer/94522?hl=en",
+      "type": "Official monetization guide",
+      "cost": "Free public guide.",
+      "caveat": "Fan funding and ads have different thresholds and rules; check Studio Earn before planning around payouts.",
+      "checked": "2026-12-30",
+      "verification": "Official page reachable",
+      "domain": "support.google.com"
+    },
+    "cr_yt_perf": {
+      "name": "YouTube Help",
+      "title": "Understand your YouTube content performance",
+      "url": "https://support.google.com/youtube/answer/12220281",
+      "type": "Official analytics guide",
+      "cost": "Free-to-read guide; platform account or eligibility required to use feature.",
+      "caveat": "Compare formats separately and use definitions current in Studio.",
+      "checked": "2026-12-30",
+      "verification": "Official page reachable",
+      "domain": "support.google.com"
+    },
+    "cr_yt_research": {
+      "name": "YouTube Help",
+      "title": "Research content and find trends",
+      "url": "https://support.google.com/youtube/answer/17232321",
+      "type": "Research guide",
+      "cost": "Free-to-read guide; platform account or eligibility required to use feature.",
+      "caveat": "Research access depends on account and rollout; use general trends without a channel if unavailable.",
+      "checked": "2026-12-30",
+      "verification": "Official page reachable",
+      "domain": "support.google.com"
+    },
+    "cr_yt_retention": {
+      "name": "YouTube Help",
+      "title": "Measure key moments for audience retention",
+      "url": "https://support.google.com/youtube/answer/9314415",
+      "type": "Official analytics guide",
+      "cost": "Free-to-read guide; platform account or eligibility required to use feature.",
+      "caveat": "Metrics can lag and require sufficient data. Retention is not a prediction of future reach.",
+      "checked": "2026-12-30",
+      "verification": "Official page reachable",
+      "domain": "support.google.com"
+    },
+    "cr_yt_uploadlong": {
+      "name": "YouTube Help",
+      "title": "Upload YouTube videos",
+      "url": "https://support.google.com/youtube/answer/57407",
+      "type": "Official publishing guide",
+      "cost": "Free-to-read guide; platform account or eligibility required to use feature.",
+      "caveat": "Private, unlisted and public visibility differ. Review rights, audience setting and privacy.",
+      "checked": "2026-12-30",
+      "verification": "Official page reachable",
+      "domain": "support.google.com"
+    }
+  },
+  "goals": [
+    {
+      "id": "cr-strategy",
+      "label": "Define a content niche and audience",
+      "detail": "Find an audience problem worth making content about, with realistic validation before creating a series.",
+      "group": "Planning & improvement",
+      "keywords": [
+        "content niche",
+        "creator strategy",
+        "pick a niche",
+        "content ideas research audience",
+        "what to post",
+        "niche validation",
+        "start content creator"
+      ],
+      "question": "What evidence do you have?",
+      "choices": [
+        {
+          "id": "starting",
+          "label": "I am starting from zero",
+          "detail": "No existing audience or performance data.",
+          "why": "Test a specific problem in your own community before trying to become everything to everyone.",
+          "items": [
+            {
+              "id": "cr_trendtopics",
+              "action": "Compare two problem terms in the target country, then inspect related topics."
+            },
+            {
+              "id": "cr_pillars",
+              "action": "Choose 2–3 repeatable themes and write a practical result for each."
+            },
+            {
+              "id": "cr_fundvideo",
+              "action": "Watch the creator fundamentals; adapt one principle to your own topic."
+            },
+            {
+              "id": "cr_nocreator",
+              "action": "Use the idea-bank template to record questions and a one-line answer."
+            }
+          ],
+          "steps": [
+            "Write one sentence describing exactly who you can help and what they need to do.",
+            "Collect five questions that you can answer accurately without copying another creator.",
+            "Compare two related topic terms; record evidence, then draft three distinct content ideas.",
+            "Show two example drafts privately to willing testers; ask which would help them most and why."
+          ]
+        },
+        {
+          "id": "existing",
+          "label": "I already publish",
+          "detail": "You have posts, clips or an existing audience.",
+          "why": "Use comments and real performance to narrow your next series, rather than chasing random trends.",
+          "items": [
+            {
+              "id": "cr_yt_ideas",
+              "action": "Group past posts by topic and format; compare performance proportionally."
+            },
+            {
+              "id": "cr_yt_research",
+              "action": "Look for recurring questions/topic gaps in the studio research tool."
+            },
+            {
+              "id": "cr_trendsrelated",
+              "action": "Cross-check recurring themes against public associated searches."
+            },
+            {
+              "id": "cr_brainy",
+              "action": "Record observations in the idea hub and assign a next experiment."
+            }
+          ],
+          "steps": [
+            "List the last ten pieces and the concrete audience question each answered.",
+            "Identify three recurring questions or requests from real comments, without copying anyone’s identifying information.",
+            "Separate useful content signals (qualified replies, saves or retention) from raw follower/view counts.",
+            "Choose a two-piece follow-up series; compare it with similar previous posts."
+          ]
+        }
+      ],
+      "notice": "Platform terms, features and eligibility can change. No audience or income is guaranteed. Use only original or properly licensed work, and do not disclose private audience information."
+    },
+    {
+      "id": "cr-youtube-long",
+      "label": "Create a YouTube long-form channel",
+      "detail": "Write, record, package, publish and improve useful longer videos, including faceless tutorials.",
+      "group": "Video & social platforms",
+      "keywords": [
+        "youtube long form",
+        "long videos",
+        "start youtube channel",
+        "faceless tutorial",
+        "youtube tutorials",
+        "youtube video editing",
+        "video essay"
+      ],
+      "question": "How do you want to make your first video?",
+      "choices": [
+        {
+          "id": "voice",
+          "label": "Faceless screen recording or voice-over",
+          "detail": "Explain a useful process with original screen clips, diagrams or narration.",
+          "why": "A concrete demonstration can be useful without an on-camera presence.",
+          "items": [
+            {
+              "id": "cr_obs_overview",
+              "action": "Create one capture scene and verify your mic before recording."
+            },
+            {
+              "id": "cr_yt_uploadlong",
+              "action": "Check private/unlisted upload controls and metadata settings."
+            },
+            {
+              "id": "cr_canvathumb",
+              "action": "Draft a free-marked thumbnail showing the actual outcome."
+            },
+            {
+              "id": "cr_w3c_caption",
+              "action": "Plan captions and correct names and numbers manually."
+            }
+          ],
+          "steps": [
+            "Pick one audience problem and show a result within the opening minute.",
+            "Write a short outline with three stages; record each stage using your own screen or diagrams.",
+            "Edit out delays and redact private tabs, personal details and credentials.",
+            "Create a thumbnail, title and accurate captions; export and watch the full draft."
+          ]
+        },
+        {
+          "id": "camera",
+          "label": "On-camera tutorial, interview or commentary",
+          "detail": "Talk to camera or use a willing guest, with original footage.",
+          "why": "Voice and presence can communicate nuance, but a strong promise and sound matter more than a costly studio.",
+          "items": [
+            {
+              "id": "cr_w3c_plan",
+              "action": "Check script and recording accessibility before setup."
+            },
+            {
+              "id": "cr_creatorpartners",
+              "action": "Compare creators’ format choices; choose one practical style."
+            },
+            {
+              "id": "cr_canvaintro",
+              "action": "Use an original title visual only if it helps explain the topic."
+            },
+            {
+              "id": "cr_yt_uploadlong",
+              "action": "Create a private draft and review required audience/visibility settings."
+            }
+          ],
+          "steps": [
+            "Write a one-sentence outcome, evidence you can actually show, and three key points.",
+            "Set up a quiet space and a phone/camera; confirm guest consent if applicable.",
+            "Record a short take, cut repetition, and add necessary text or descriptive context.",
+            "Make a title and thumbnail that promise exactly what your video delivers."
+          ]
+        }
+      ],
+      "notice": "Platform terms, features and eligibility can change. No audience or income is guaranteed. Use only original or properly licensed work, and do not disclose private audience information."
+    },
+    {
+      "id": "cr-instagram",
+      "label": "Grow a useful Instagram creator account",
+      "detail": "Create Reels or carousels around demonstrable outcomes and build an audience you can sustain.",
+      "group": "Video & social platforms",
+      "keywords": [
+        "instagram growth",
+        "instagram creator",
+        "reels",
+        "instagram carousel",
+        "instagram account",
+        "instagram engagement",
+        "Instagram influencer"
+      ],
+      "question": "Which format matches your content?",
+      "choices": [
+        {
+          "id": "reels",
+          "label": "Reels with original demonstrations",
+          "detail": "Short visual lessons, demonstrations and behind-the-scenes clips.",
+          "why": "A process with a clear beginning and an end gives a viewer a reason to watch without needing sensational claims.",
+          "items": [
+            {
+              "id": "cr_ig_edits",
+              "action": "Review Meta’s current creation options and use only tools your account/device supports."
+            },
+            {
+              "id": "cr_ig_trial",
+              "action": "Learn how Trial Reels work before using a public test."
+            },
+            {
+              "id": "cr_w3c_caption",
+              "action": "Review caption accuracy and include non-speech context where needed."
+            },
+            {
+              "id": "cr_canvaquote",
+              "action": "Create an original readable text overlay or graphic."
+            }
+          ],
+          "steps": [
+            "Write an honest opening sentence that shows the problem and result.",
+            "Record three short clips of the actual process and remove unnecessary transitions.",
+            "Check the Reel with the sound muted; add clear captions and remove third-party audio you cannot use.",
+            "Review post settings and the intended audience before choosing whether to publish."
+          ]
+        },
+        {
+          "id": "carousel",
+          "label": "Educational carousels and visual posts",
+          "detail": "Share step-by-step visual guidance, comparisons and original examples.",
+          "why": "Slides make a longer explanation scannable, easy to revisit and easier to create with a limited setup.",
+          "items": [
+            {
+              "id": "cr_canvaig",
+              "action": "Use an example visual structure, then design your own consistent slides."
+            },
+            {
+              "id": "cr_canvaquote",
+              "action": "Practise readable type hierarchy with one original takeaway."
+            },
+            {
+              "id": "cr_buffer_templates",
+              "action": "Choose a practical content format rather than copying language."
+            },
+            {
+              "id": "cr_nobegin",
+              "action": "Save ideas and track draft/review status in the template."
+            }
+          ],
+          "steps": [
+            "Outline one question and a five-page explanation with one point per page.",
+            "Use minimal type, a strong first page, descriptive examples, and high color contrast.",
+            "Check every claim and export each slide in readable order.",
+            "Write a useful caption and include alt text where supported; invite specific questions, not engagement bait."
+          ]
+        }
+      ],
+      "notice": "Platform terms, features and eligibility can change. No audience or income is guaranteed. Use only original or properly licensed work, and do not disclose private audience information."
+    },
+    {
+      "id": "cr-pinterest-x",
+      "label": "Publish searchable ideas on Pinterest or X",
+      "detail": "Turn original educational material into evergreen visual or concise text posts.",
+      "group": "Video & social platforms",
+      "keywords": [
+        "pinterest creator",
+        "pinterest growth",
+        "x creator",
+        "twitter thread",
+        "x content",
+        "pins",
+        "pinterest traffic",
+        "build in public"
+      ],
+      "question": "Which experience suits your audience?",
+      "choices": [
+        {
+          "id": "pins",
+          "label": "Pinterest for searchable visual ideas",
+          "detail": "Create a helpful visual guide worth saving and a relevant destination page.",
+          "why": "Searchable, evergreen Pins suit topics people research at their own pace, like how-to guides and layouts.",
+          "items": [
+            {
+              "id": "cr_pin_upload",
+              "action": "Review image/video creation and destination link controls."
+            },
+            {
+              "id": "cr_canvapins",
+              "action": "Choose a visual layout with readable text and a clear purpose."
+            },
+            {
+              "id": "cr_pin_perf",
+              "action": "Learn how original Pins and engagement work."
+            },
+            {
+              "id": "cr_pin_hub",
+              "action": "Review available creator ideas and account tools."
+            }
+          ],
+          "steps": [
+            "Find one visual question that a reader can answer from a Pin and its destination.",
+            "Design an original vertical graphic; test text at phone size.",
+            "Write an accurate title and short description without keyword stuffing.",
+            "Check the direct destination on a phone; prepare a second unique idea for the same audience."
+          ]
+        },
+        {
+          "id": "text",
+          "label": "X for explanations and discussion",
+          "detail": "Write concise posts or a connected set of useful explanations.",
+          "why": "A short problem–example–result format allows someone to understand the value without following a link.",
+          "items": [
+            {
+              "id": "cr_buffer_templates",
+              "action": "Choose a concise problem/example format and write original copy."
+            },
+            {
+              "id": "cr_x_alt",
+              "action": "Add alt text to original screenshots or diagrams."
+            },
+            {
+              "id": "cr_x_altwrite",
+              "action": "Draft a descriptive summary for complex images."
+            },
+            {
+              "id": "cr_x_views",
+              "action": "Understand why a view count is not a unique reader or sale."
+            }
+          ],
+          "steps": [
+            "Write the concrete problem in one sentence, then show the useful result with evidence.",
+            "If an image helps, create one screenshot or diagram and remove private details.",
+            "Keep each post independently understandable; link only when it adds context.",
+            "Reply thoughtfully to relevant discussions rather than repeatedly dropping promotional links."
+          ]
+        }
+      ],
+      "notice": "Platform terms, features and eligibility can change. No audience or income is guaranteed. Use only original or properly licensed work, and do not disclose private audience information."
+    },
+    {
+      "id": "cr-ugc",
+      "label": "Build a UGC portfolio and brand partnership workflow",
+      "detail": "Prepare honest samples and a kit for brands, then understand pricing scope, disclosures and delivery before pitching.",
+      "group": "Creator business",
+      "keywords": [
+        "ugc",
+        "user generated content",
+        "brand deals",
+        "media kit",
+        "influencer sponsorship",
+        "creator portfolio",
+        "product demo",
+        "brand partnerships",
+        "paid content"
+      ],
+      "question": "Which relationship do you want to pursue?",
+      "choices": [
+        {
+          "id": "sample",
+          "label": "UGC creator producing assets for brands",
+          "detail": "Create a sample product demo, vertical how-to and review based on products you actually use.",
+          "why": "A brand can assess creative quality without a large following; transparent concept work is sufficient for an initial portfolio.",
+          "items": [
+            {
+              "id": "cr_mediakit",
+              "action": "Choose a free-marked portfolio/media kit layout and label sample work."
+            },
+            {
+              "id": "cr_pitchtemplate",
+              "action": "Review sample pitch structure at the zero-price listing if still available."
+            },
+            {
+              "id": "cr_w3c_caption",
+              "action": "Prepare accurate captions for each demonstration."
+            },
+            {
+              "id": "cr_endorse",
+              "action": "Learn about material connections and truthful endorsement requirements for US-targeted content."
+            }
+          ],
+          "steps": [
+            "Choose a product you already use; write a brief and label it self-initiated, not a paid collaboration.",
+            "Film three original samples: a problem–solution demonstration, how-to and an honest review.",
+            "Make a one-page kit with links to samples and a truthful description of who you can help.",
+            "Draft one personalized pitch with scope, deliverable type and a request to discuss terms; do not mass-send."
+          ]
+        },
+        {
+          "id": "sponsor",
+          "label": "Influencer seeking sponsorship for their own audience",
+          "detail": "Offer a relevant original placement to a brand that fits your existing viewers.",
+          "why": "Audience trust and fit matter more than inflated follower numbers or an unaudited sponsorship rate.",
+          "items": [
+            {
+              "id": "cr_mediakitguide",
+              "action": "Build the kit around verifiable audience fit, example posts and contact details."
+            },
+            {
+              "id": "cr_mediakit",
+              "action": "Choose a simple free-marked media kit rather than purchasing a course."
+            },
+            {
+              "id": "cr_yt_brand",
+              "action": "Read branded content requirements if video will be on YouTube."
+            },
+            {
+              "id": "cr_pin_brand",
+              "action": "Understand brand approval of Pinterest paid partnership tags if relevant."
+            }
+          ],
+          "steps": [
+            "Collect real metrics with the measurement window and platform; omit sensitive or unverifiable information.",
+            "List three brands whose offerings are relevant to your content and viewers.",
+            "Draft a tailored proposal explaining the audience problem, original concept and planned deliverables.",
+            "Discuss usage scope, revision rounds, exclusivity, payment date and disclosure before agreeing to anything."
+          ]
+        }
+      ],
+      "notice": "Rates depend on the scope, audience, location and negotiation. This is general educational guidance, not legal or tax advice. Only endorse products you honestly know; disclose material connections under applicable law and platform policies."
+    },
+    {
+      "id": "cr-newsletter",
+      "label": "Launch a newsletter or educational blog",
+      "detail": "Build a free-to-start email or web publishing workflow with useful issues, clear signup and consent.",
+      "group": "Newsletter & podcast",
+      "keywords": [
+        "newsletter",
+        "email creator",
+        "substack",
+        "newsletter writer",
+        "blogging",
+        "start blog",
+        "wordpress",
+        "email subscriber",
+        "content writing newsletter"
+      ],
+      "question": "Where would you like your readers to find you?",
+      "choices": [
+        {
+          "id": "email",
+          "label": "Email newsletter",
+          "detail": "Send readable, useful issues to people who explicitly choose to subscribe.",
+          "why": "A permission-based list lets readers follow recurring useful lessons without relying only on one social feed.",
+          "items": [
+            {
+              "id": "cr_wp_news",
+              "action": "Read newsletter settings and free publishing workflow."
+            },
+            {
+              "id": "cr_kit_landing",
+              "action": "Compare a focused signup-page template with a public article archive."
+            },
+            {
+              "id": "cr_substack_cost",
+              "action": "Read the difference between free publication and paid subscriptions."
+            },
+            {
+              "id": "cr_nocreator",
+              "action": "Record issues and a feasible sending schedule."
+            }
+          ],
+          "steps": [
+            "Write a reader promise, suggested frequency, and a single recurring practical topic.",
+            "Draft two useful issues that can stand on their own; avoid scraped email lists.",
+            "Choose a free publishing tool, review consent and unsubscribe controls, and prepare a signup page.",
+            "Preview the first issue and send only to opted-in readers when you are ready."
+          ]
+        },
+        {
+          "id": "blog",
+          "label": "Public educational blog",
+          "detail": "Write searchable how-to articles and resource guides with a simple free site.",
+          "why": "A useful article can answer someone’s specific question without requiring them to sign up or follow an account.",
+          "items": [
+            {
+              "id": "cr_wp_course",
+              "action": "Follow the beginner course; select a free suitable theme."
+            },
+            {
+              "id": "cr_wp_start",
+              "action": "Set a title, address, purpose and essential pages."
+            },
+            {
+              "id": "cr_wp_post",
+              "action": "Learn how to preview and publish a structured article."
+            },
+            {
+              "id": "cr_google_seo",
+              "action": "Write descriptive titles, readable headings and useful links."
+            }
+          ],
+          "steps": [
+            "Pick one narrow audience problem and outline a complete answer with a tested example.",
+            "Draft a first article with descriptive headings and verified external sources.",
+            "Set up a free address and readable theme; preview on your phone and computer.",
+            "Publish only when checked; update inaccurate links or information over time."
+          ]
+        }
+      ],
+      "notice": "Protect reader email addresses; collect only with consent and provide an unsubscribe mechanism. Free publishing is not the same as paid-subscription payout eligibility. No income or search ranking is guaranteed."
+    },
+    {
+      "id": "cr-podcast",
+      "label": "Start a podcast with free tools",
+      "detail": "Plan, record, edit and distribute your original spoken-word show; no paid production setup required to test.",
+      "group": "Newsletter & podcast",
+      "keywords": [
+        "podcast",
+        "podcasting",
+        "podcast launch",
+        "audio creator",
+        "podcast editing",
+        "podcast episodes",
+        "spotify podcast",
+        "apple podcast"
+      ],
+      "question": "Which kind of episode fits your first test?",
+      "choices": [
+        {
+          "id": "solo",
+          "label": "Solo educational or spoken-word episode",
+          "detail": "Explain one useful topic using your voice and a structured outline.",
+          "why": "A short solo pilot is simple to test without booking a guest, buying equipment or composing music.",
+          "items": [
+            {
+              "id": "cr_podplanner",
+              "action": "Adapt free-at-zero episode planning template if you use Notion."
+            },
+            {
+              "id": "cr_aud_export",
+              "action": "Save an editable project and export a playable copy."
+            },
+            {
+              "id": "cr_aud_compress",
+              "action": "Learn gentle speech level adjustments; listen for distortion."
+            },
+            {
+              "id": "cr_w3c_transcript",
+              "action": "Create an accurate readable transcript."
+            }
+          ],
+          "steps": [
+            "Choose one question; write a short introduction, three helpful points and a recap.",
+            "Record a five-minute test using available equipment and remove background noise at source.",
+            "Trim needless pauses, listen on headphones and a phone, then keep an editable original.",
+            "Write the episode title, summary and an accurate transcript."
+          ]
+        },
+        {
+          "id": "interview",
+          "label": "Interview or conversation show",
+          "detail": "Record a conversation with a willing guest and a specific topic.",
+          "why": "A single well-planned guest conversation can demonstrate whether the format offers listeners useful perspectives.",
+          "items": [
+            {
+              "id": "cr_apple_present",
+              "action": "Read how to present a show for listeners or potential guests."
+            },
+            {
+              "id": "cr_podplanner",
+              "action": "Use a shared outline and episode-note structure if the free listing still applies."
+            },
+            {
+              "id": "cr_w3c_plan",
+              "action": "Plan accessibility and recording permissions before production."
+            },
+            {
+              "id": "cr_w3c_transcript",
+              "action": "Prepare accurate speaker labels and remove private material."
+            }
+          ],
+          "steps": [
+            "Invite a willing guest with a realistic topic and seek explicit recording/publication consent.",
+            "Prepare five open questions and confirm which topics are off limits.",
+            "Rehearse the audio setup and record only after consent; keep backups securely.",
+            "Edit with the guest’s privacy in mind; review a transcript and show notes before any release."
+          ]
+        }
+      ],
+      "notice": "Only record people with consent. Avoid uploading private recordings or copyrighted music and use original/licensed cover material. Hosting, submission and monetization access vary."
+    },
+    {
+      "id": "cr-creator-money",
+      "label": "Choose a sustainable creator income model",
+      "detail": "Compare platform payouts versus optional support or digital products; check eligibility, fees and rights before charging anyone.",
+      "group": "Creator business",
+      "keywords": [
+        "monetize creator",
+        "youtube monetization",
+        "creator income",
+        "earn from youtube",
+        "gumroad digital products",
+        "ko-fi support",
+        "creator monetization",
+        "make money content",
+        "tips donations"
+      ],
+      "question": "Which income path is realistic for you?",
+      "choices": [
+        {
+          "id": "platform",
+          "label": "Native platform monetization",
+          "detail": "Check platform account eligibility before planning around ads or fan funding.",
+          "why": "Platform programs are only useful if you satisfy the current account, country and content requirements.",
+          "items": [
+            {
+              "id": "cr_yt_eligible",
+              "action": "Check your country and YouTube’s expanded-program eligibility criteria."
+            },
+            {
+              "id": "cr_yt_modules",
+              "action": "Separate early fan funding options from ad-sharing tiers and restrictions."
+            },
+            {
+              "id": "cr_substack_geo",
+              "action": "If considering paid newsletters, review Stripe country and account limitations."
+            }
+          ],
+          "steps": [
+            "Choose one platform where you already publish original content.",
+            "Read its current eligibility and identify what evidence/account conditions are missing.",
+            "Write a no-earnings budget and a plan based on helping viewers rather than hypothetical reach.",
+            "Only explore payouts through official settings when you become eligible; do not share financial or identity documents publicly."
+          ]
+        },
+        {
+          "id": "support",
+          "label": "Optional audience support or original digital products",
+          "detail": "Offer a small useful product or an optional way for satisfied users to support free work.",
+          "why": "A product or voluntary support can be tested by value and payout readiness, rather than waiting for ad revenue.",
+          "items": [
+            {
+              "id": "cr_gum_paid",
+              "action": "Verify country and payout method before listing a product intended for payment."
+            },
+            {
+              "id": "cr_gum_fee",
+              "action": "Use current platform fees and currency/refund conditions in your price calculation."
+            },
+            {
+              "id": "cr_kofi_begin",
+              "action": "Compare a voluntary support page and optional products."
+            },
+            {
+              "id": "cr_kofi_geo",
+              "action": "Confirm whether your payment processor can receive funds in your actual location."
+            }
+          ],
+          "steps": [
+            "Identify one original, small deliverable that solves a real audience need; make a free trial or sample.",
+            "Document what a buyer receives, software compatibility and any license limits.",
+            "Check payout eligibility, payment fees and refund/fulfillment terms before charging anyone.",
+            "Prepare a value-first optional support message or transparent product listing; do not publish until independently checked."
+          ]
+        }
+      ],
+      "notice": "General education only—not income, investment, legal or tax advice. No guarantee of approval or earnings. Confirm your real country, age, tax and identity requirements before enabling payments."
+    },
+    {
+      "id": "cr-creator-measure",
+      "label": "Measure content performance and run useful experiments",
+      "detail": "Evaluate whether people find a piece useful, compare like-for-like posts and plan the next experiment without false viral scores.",
+      "group": "Planning & improvement",
+      "keywords": [
+        "content analytics",
+        "youtube analytics",
+        "instagram insights",
+        "measure engagement",
+        "social media metrics",
+        "content performance",
+        "retention analytics",
+        "content experiment"
+      ],
+      "question": "What result do you want to measure?",
+      "choices": [
+        {
+          "id": "attention",
+          "label": "Viewer attention and usefulness",
+          "detail": "Look at watch time, retention, saves, comments or another meaningful native signal.",
+          "why": "Comparing equivalent pieces helps identify what to improve without attaching too much meaning to raw view counts.",
+          "items": [
+            {
+              "id": "cr_yt_retention",
+              "action": "Identify a confusing moment or a strong segment in a specific video."
+            },
+            {
+              "id": "cr_yt_perf",
+              "action": "Review format-specific content and reach metrics."
+            },
+            {
+              "id": "cr_pin_stats",
+              "action": "Read how individual Pin interactions differ from impressions."
+            },
+            {
+              "id": "cr_x_views",
+              "action": "Distinguish raw views from unique people."
+            }
+          ],
+          "steps": [
+            "Define one question and meaningful success metric before publishing the next piece.",
+            "Choose two similar pieces with a comparable format and date range.",
+            "Record native aggregate results and note external factors or missing data.",
+            "Write an explanation of what the data does and does not support; adjust one element next time."
+          ]
+        },
+        {
+          "id": "action",
+          "label": "Useful actions outside the platform",
+          "detail": "Evaluate visits to a project or resource, qualified replies or voluntary signups.",
+          "why": "A concrete next action tells you whether a reader found enough value to investigate further.",
+          "items": [
+            {
+              "id": "cr_utm",
+              "action": "Learn to tag non-personal campaign labels for your own links."
+            },
+            {
+              "id": "cr_traffic",
+              "action": "Read channel source/medium definitions and manual tags."
+            },
+            {
+              "id": "cr_pin_analytics",
+              "action": "Check outbound click metrics if you use Pinterest."
+            },
+            {
+              "id": "cr_buffer_analytics",
+              "action": "Explore native or connected aggregate analytics limitations before using any paid tool."
+            }
+          ],
+          "steps": [
+            "Choose one non-sensitive outcome such as visits to a page or voluntary signups.",
+            "Use a simple consistent campaign label; never include names, emails or personal goals in the URL.",
+            "Check your links and consent settings before measuring; use native click data if you do not have analytics.",
+            "Compare similar promotion windows and decide which genuine problem deserves another example."
+          ]
+        }
+      ],
+      "notice": "Platform terms, features and eligibility can change. No audience or income is guaranteed. Use only original or properly licensed work, and do not disclose private audience information."
+    },
+    {
+      "id": "cr-creator-workflow",
+      "label": "Build a sustainable content production workflow",
+      "detail": "Make original content repeatable: from idea, script, recording and review to a realistic publishing schedule and reuse.",
+      "group": "Planning & improvement",
+      "keywords": [
+        "content calendar",
+        "creator workflow",
+        "content batch",
+        "content production",
+        "repurpose content",
+        "social media planning",
+        "content workflow",
+        "content schedule"
+      ],
+      "question": "How much can you realistically produce?",
+      "choices": [
+        {
+          "id": "one",
+          "label": "One useful piece a week",
+          "detail": "Develop a small cadence and a repeatable checklist that fits limited time.",
+          "why": "A lightweight editorial workflow makes consistency easier without requiring paid tools or a daily publishing schedule.",
+          "items": [
+            {
+              "id": "cr_calendar",
+              "action": "Select a free weekly calendar in your preferred format."
+            },
+            {
+              "id": "cr_nobegin",
+              "action": "Create planned, drafted, reviewed and completed statuses."
+            },
+            {
+              "id": "cr_w3c_plan",
+              "action": "Add an accessibility checkpoint before producing media."
+            }
+          ],
+          "steps": [
+            "Pick one audience question that can be answered in one short sitting.",
+            "Block realistic research, draft and review time; choose a repeatable structure.",
+            "Create and review the piece with an accuracy/rights/privacy checklist.",
+            "Record how long it took and what to reduce next time."
+          ]
+        },
+        {
+          "id": "multi",
+          "label": "One source piece plus related formats",
+          "detail": "Repurpose an original piece into platform-native, useful variations.",
+          "why": "A strong core explanation can become several smaller pieces, if each is useful on its own rather than a duplicate.",
+          "items": [
+            {
+              "id": "cr_notioncross",
+              "action": "Link long-form pieces and their related clips or summaries in a calendar."
+            },
+            {
+              "id": "cr_buffer_editorial",
+              "action": "Use a draft, design, review and schedule workflow."
+            },
+            {
+              "id": "cr_buffer_templates",
+              "action": "Adapt a structure to each platform without copying copy."
+            },
+            {
+              "id": "cr_apple_enhance",
+              "action": "Use the original podcast notes/chapters for accurate derivative explanations when relevant."
+            }
+          ],
+          "steps": [
+            "Choose one original core piece and identify three distinct reader questions within it.",
+            "Create a visual explanation, concise text answer or clip that stands alone; remove private context.",
+            "Review each derivative’s rights, caption/readability and relevant link before scheduling.",
+            "Measure separately by format; keep only derivative formats that help the target audience."
+          ]
+        }
+      ],
+      "notice": "Platform terms, features and eligibility can change. No audience or income is guaranteed. Use only original or properly licensed work, and do not disclose private audience information."
+    },
+    {
+      "id": "cr-live-creator",
+      "label": "Plan and rehearse a live workshop or stream",
+      "detail": "Use free tools to run a useful original live demonstration or discussion while controlling privacy and moderation.",
+      "group": "Video & social platforms",
+      "keywords": [
+        "live streaming",
+        "streamer",
+        "obs",
+        "live workshop",
+        "youtube live",
+        "live tutorial",
+        "go live",
+        "livestream"
+      ],
+      "question": "How would you like to stream?",
+      "choices": [
+        {
+          "id": "simple",
+          "label": "Phone or webcam workshop",
+          "detail": "A simple live lesson or Q&A where viewers can follow a clear demonstration.",
+          "why": "For a small teaching pilot a webcam or available phone may be enough; check platform eligibility before public streaming.",
+          "items": [
+            {
+              "id": "cr_yt_live",
+              "action": "Check current live-stream eligibility, restrictions and methods."
+            },
+            {
+              "id": "cr_yt_livetips",
+              "action": "Read the preparation and monitoring checklist."
+            },
+            {
+              "id": "cr_w3c_plan",
+              "action": "Decide what captions, transcript or explanation your audience may need."
+            }
+          ],
+          "steps": [
+            "Write a 15-minute run-of-show with a concrete promise, demo and Q&A.",
+            "Set a stable camera, quiet sound and a private rehearsal; clear the background of personal information.",
+            "Check eligible settings, audience visibility and moderation tools before attempting a broadcast.",
+            "Record an offline pilot first; invite willing viewers only after checking quality and permissions."
+          ]
+        },
+        {
+          "id": "encoder",
+          "label": "Desktop OBS demonstration",
+          "detail": "Use scenes and screen/video sources to make a controlled live demo.",
+          "why": "Scenes allow you to show a process and switch away from private areas without losing the audience.",
+          "items": [
+            {
+              "id": "cr_obs_overview",
+              "action": "Create a demo scene and a neutral standby scene."
+            },
+            {
+              "id": "cr_yt_encoder",
+              "action": "Read encoder settings and connection steps; keep keys private."
+            },
+            {
+              "id": "cr_yt_livetips",
+              "action": "Learn the preview, monitoring and chat workflow."
+            },
+            {
+              "id": "cr_w3c_caption",
+              "action": "Plan speech captions or a transcript when possible."
+            }
+          ],
+          "steps": [
+            "Set up two scenes: the public demo and a neutral break/standby screen.",
+            "Record a private two-minute test before connecting any streaming account.",
+            "Review the screen capture for personal data and ensure mic levels are clear.",
+            "Prepare moderation boundaries and test the stream privately/unlisted if your platform permits; never broadcast without choosing it."
+          ]
+        }
+      ],
+      "notice": "Platform terms, features and eligibility can change. No audience or income is guaranteed. Use only original or properly licensed work, and do not disclose private audience information."
+    }
+  ],
+  "blueprints": {
+    "cr-strategy": {
+      "learn": [
+        {
+          "id": "cr_hub_content",
+          "action": "Take the audience and topic planning lesson; define the reader or viewer problem."
+        },
+        {
+          "id": "cr_pillars",
+          "action": "Draft three content pillars and reject one that is too broad."
+        }
+      ],
+      "outcome": "A one-sentence audience promise, three content pillars, a shortlist of validated content questions and a 2-post test.",
+      "question": "What is stopping you from making your first test?",
+      "options": [
+        {
+          "id": "ideas",
+          "label": "I need more ideas",
+          "detail": "Build a bank that is specific enough to record this week.",
+          "items": [
+            {
+              "id": "cr_trendsrelated",
+              "action": "Use associated searches to identify a concrete follow-up question."
+            },
+            {
+              "id": "cr_buffer_templates",
+              "action": "Select a format and replace examples with your own answer."
+            },
+            {
+              "id": "cr_nobegin",
+              "action": "Add ten rough ideas and select two with a realistic production scope."
+            }
+          ],
+          "steps": [
+            "Write ten audience questions from real observations.",
+            "Label each idea with effort and how you will demonstrate the answer.",
+            "Pick the simplest two and plan one clear takeaway per piece."
+          ]
+        },
+        {
+          "id": "schedule",
+          "label": "I need a workable weekly schedule",
+          "detail": "Pick a realistic mix of useful content instead of a daily posting target.",
+          "items": [
+            {
+              "id": "cr_calendar",
+              "action": "Copy a printable or spreadsheet calendar."
+            },
+            {
+              "id": "cr_stewart",
+              "action": "Use the zero-price planner if desired; check the price."
+            },
+            {
+              "id": "cr_buffer_editorial",
+              "action": "Set research, draft, review and publish stages."
+            }
+          ],
+          "steps": [
+            "Block only the time you can actually commit.",
+            "Plan one cornerstone piece and one original derivative that answers a different question.",
+            "Choose a review date and explicitly remove ideas that exceed your available time."
+          ]
+        }
+      ],
+      "compare": {
+        "starting": {
+          "best": "New creators with an untested topic",
+          "tradeoff": "Search interest does not reveal whether people will trust or act on your content.",
+          "access": "Research guides and a free planner; start with existing devices."
+        },
+        "existing": {
+          "best": "Creators with enough past posts to compare",
+          "tradeoff": "Small samples and platform metrics can be noisy; do not infer causation from one post.",
+          "access": "Free native analytics and an optional planner; account access required."
+        }
+      }
+    },
+    "cr-youtube-long": {
+      "learn": [
+        {
+          "id": "cr_fundvideo",
+          "action": "Review storytelling and repeatable format principles; older UI details may differ."
+        },
+        {
+          "id": "cr_yt_ideas",
+          "action": "Read how to pick and compare sustainable topics rather than follow one viral post."
+        }
+      ],
+      "outcome": "A complete original video draft, thumbnail, title, accessibility checklist, and an optional reviewed publication plan.",
+      "question": "Which part should we work on next?",
+      "options": [
+        {
+          "id": "packaging",
+          "label": "Improve title, thumbnail and chapters",
+          "detail": "Make it easier for people to decide whether to watch.",
+          "items": [
+            {
+              "id": "cr_canvathumb",
+              "action": "Pick a free-marked template or start blank; show the actual finished result."
+            },
+            {
+              "id": "cr_yt_chapters",
+              "action": "Create a manual timestamp list if eligible."
+            },
+            {
+              "id": "cr_yt_ab",
+              "action": "Read whether desktop Studio title/thumbnail experiments are available to your account."
+            }
+          ],
+          "steps": [
+            "Draft three honest titles with the viewer problem at the front.",
+            "Create two distinct thumbnail concepts using your own images; check for readability at phone size.",
+            "Add accurate chapter labels; use native experiments only if eligible, otherwise get feedback from willing testers."
+          ]
+        },
+        {
+          "id": "retention",
+          "label": "Improve pacing and retention",
+          "detail": "Find places viewers lose the point or stop watching.",
+          "items": [
+            {
+              "id": "cr_yt_retention",
+              "action": "Review key moments and compare videos of similar length."
+            },
+            {
+              "id": "cr_yt_perf",
+              "action": "Separate impressions, clicks and watch time in the native reports."
+            },
+            {
+              "id": "cr_yt_discover",
+              "action": "Read why title/thumbnail changes do not guarantee discovery."
+            }
+          ],
+          "steps": [
+            "Watch the first 30 seconds without skipping; remove unrelated introductions.",
+            "Mark one point of confusion or needless repetition per section.",
+            "If you have enough viewer data, examine dips and spikes and test a single edit in a subsequent video."
+          ]
+        }
+      ],
+      "compare": {
+        "voice": {
+          "best": "Tutorials, code tools, demonstrations and explainers",
+          "tradeoff": "You need original material and a clear voice/visual narrative. Desktop screen recording may require a compatible computer.",
+          "access": "Free OBS software and tutorials, plus free-marked thumbnail options."
+        },
+        "camera": {
+          "best": "Explainers, interviews, reviews and personal experience",
+          "tradeoff": "Requires permission for guests and clear speech; avoid promising results that cannot be demonstrated.",
+          "access": "Use a phone, natural light, and free guides/templates to start."
+        }
+      }
+    },
+    "cr-instagram": {
+      "learn": [
+        {
+          "id": "cr_hub_social",
+          "action": "Complete the social content strategy lesson and write a realistic purpose."
+        },
+        {
+          "id": "cr_canvaig",
+          "action": "Review coherent visual examples and decide which two visual elements to repeat."
+        }
+      ],
+      "outcome": "One original publish-ready Reel or carousel and a small test that evaluates usefulness.",
+      "question": "What do you want to improve next?",
+      "options": [
+        {
+          "id": "test",
+          "label": "Learn what gets useful engagement",
+          "detail": "Compare original versions without promising virality.",
+          "items": [
+            {
+              "id": "cr_ig_trial",
+              "action": "Learn visibility and metrics of a trial; decide whether you want public exposure."
+            },
+            {
+              "id": "cr_buffer_analytics",
+              "action": "Review analytics definitions; use native Insights if a paid feature is not available."
+            }
+          ],
+          "steps": [
+            "Define a single success signal such as meaningful comments, saves or profile visits.",
+            "Create two distinct pieces that answer related questions—not duplicate spam.",
+            "Compare similar formats after enough time; use the result to choose the next idea."
+          ]
+        },
+        {
+          "id": "community",
+          "label": "Create a sustainable community routine",
+          "detail": "Build trust through real exchanges, not automated follow/unfollow or mass DMs.",
+          "items": [
+            {
+              "id": "cr_ig_community",
+              "action": "Review optional channel replies/prompts and insights."
+            },
+            {
+              "id": "cr_buffer_editorial",
+              "action": "Create a weekly content and reply block."
+            },
+            {
+              "id": "cr_pillars",
+              "action": "Choose themes based on questions viewers actually raise."
+            }
+          ],
+          "steps": [
+            "Write a recurring question or prompt that invites genuinely useful answers.",
+            "Set one short reply session and prioritize substantive questions.",
+            "Keep a private, non-identifying log of repeated needs and use it in next week’s content."
+          ]
+        }
+      ],
+      "compare": {
+        "reels": {
+          "best": "People with examples or visual processes",
+          "tradeoff": "Requires filming/editing and careful framing; avoid reposted media and copyrighted audio. Feature access varies.",
+          "access": "Free creation guides; use an available editor and your own footage."
+        },
+        "carousel": {
+          "best": "Writers, teachers, designers and creators with clear step-by-step ideas",
+          "tradeoff": "A polished visual is not useful unless the information is clear and factually correct.",
+          "access": "Free design examples and a basic account; some Canva assets require paid licenses."
+        }
+      }
+    },
+    "cr-pinterest-x": {
+      "learn": [
+        {
+          "id": "cr_pin_perf",
+          "action": "Learn what useful search-oriented content looks like."
+        },
+        {
+          "id": "cr_buffer_templates",
+          "action": "Find an appropriate structure and write a version in your own voice."
+        }
+      ],
+      "outcome": "Three original, accessible, platform-specific draft posts with working relevant links and a review plan.",
+      "question": "What kind of next step matters most?",
+      "options": [
+        {
+          "id": "traffic",
+          "label": "Understand whether people visit my work",
+          "detail": "Measure actions beyond views.",
+          "items": [
+            {
+              "id": "cr_pin_analytics",
+              "action": "Check saves and outbound clicks if a business account is available."
+            },
+            {
+              "id": "cr_utm",
+              "action": "Tag a link with a short non-personal campaign label."
+            },
+            {
+              "id": "cr_traffic",
+              "action": "Understand what source and medium mean before comparing traffic."
+            }
+          ],
+          "steps": [
+            "Select a destination and test every link.",
+            "Use consistent, non-identifying tags only if you already have consented measurement.",
+            "Compare outbound visits or qualified inquiries over similar time windows, not vanity metrics."
+          ]
+        },
+        {
+          "id": "visuals",
+          "label": "Improve the presentation of my posts",
+          "detail": "Create one strong example with accessible visuals.",
+          "items": [
+            {
+              "id": "cr_canvapins",
+              "action": "Use a free-marked Pin layout as a starting point."
+            },
+            {
+              "id": "cr_canvaquote",
+              "action": "Build a fully original text-led graphic."
+            },
+            {
+              "id": "cr_x_altwrite",
+              "action": "Write alt text that communicates the meaningful detail."
+            }
+          ],
+          "steps": [
+            "Choose a single idea and remove words that repeat the same point.",
+            "Use a readable visual with a clear hierarchy and avoid stock imagery unrelated to the message.",
+            "Check readability at small size and ensure the source link supports the claim."
+          ]
+        }
+      ],
+      "compare": {
+        "pins": {
+          "best": "Design inspiration, tutorials, checklists and useful landing pages",
+          "tradeoff": "Saves or impressions are not proof of traffic; links must work.",
+          "access": "Free publishing guides and free-marked designs; business account for full analytics."
+        },
+        "text": {
+          "best": "Build-in-public, technical notes, original insights and thoughtful replies",
+          "tradeoff": "View counts are not unique users, and advanced features may require a subscription.",
+          "access": "Basic posts can be free; do not buy Premium solely expecting earnings."
+        }
+      }
+    },
+    "cr-ugc": {
+      "learn": [
+        {
+          "id": "cr_mediakitguide",
+          "action": "Review what belongs in a credible one-page media kit."
+        },
+        {
+          "id": "cr_asci",
+          "action": "Read India-oriented advertising disclosures; if elsewhere, also check your applicable regulator."
+        }
+      ],
+      "outcome": "Three truthful sample assets or existing examples, a clear media kit, one tailored draft pitch, and a written delivery/disclosure checklist.",
+      "question": "What part needs more care?",
+      "options": [
+        {
+          "id": "portfolio",
+          "label": "My kit needs actual samples",
+          "detail": "Build a clean evidence-first creator portfolio.",
+          "items": [
+            {
+              "id": "cr_mediakit",
+              "action": "Select a free-marked media kit template and remove all placeholder statistics."
+            },
+            {
+              "id": "cr_mediakitguide",
+              "action": "Use links to the best samples and honest descriptions."
+            },
+            {
+              "id": "cr_w3c_plan",
+              "action": "Plan an accessible demo video and preview."
+            }
+          ],
+          "steps": [
+            "Select three original pieces that each show a different capability.",
+            "Label mock/spec work and provide real evidence rather than invented reviews.",
+            "Export a compact PDF and check all links; use only contact information you intend to make public."
+          ]
+        },
+        {
+          "id": "disclosures",
+          "label": "I need a deal and disclosure checklist",
+          "detail": "Reduce ambiguity before agreeing to a sponsored collaboration.",
+          "items": [
+            {
+              "id": "cr_ftc",
+              "action": "Read US material-connection rules when relevant."
+            },
+            {
+              "id": "cr_asci",
+              "action": "Read ASCI’s India-oriented influencer disclosures if relevant."
+            },
+            {
+              "id": "cr_yt_brand",
+              "action": "Check platform-specific branded-content labeling before publishing."
+            }
+          ],
+          "steps": [
+            "Write a short list of terms: deliverables, revisions, rights, duration, payment, deadline and cancellation.",
+            "Choose a prominent accurate disclosure for any material connection; check applicable requirements.",
+            "Ask a qualified advisor before making complex contractual/tax commitments. Keep deliverables and feedback in one private record."
+          ]
+        }
+      ],
+      "compare": {
+        "sample": {
+          "best": "Beginners with no brand clients or small audiences",
+          "tradeoff": "No booking or income guarantee; client usage rights, revisions and advertising permission must be scoped clearly.",
+          "access": "Examples and free templates; use items you already own."
+        },
+        "sponsor": {
+          "best": "Creators with a real audience and attributable examples",
+          "tradeoff": "Rates, platform labels and sponsored-content requirements vary; do not fabricate data or give unsupported product claims.",
+          "access": "Free media kit templates and official disclosure guidance; platform marketplace access varies."
+        }
+      }
+    },
+    "cr-newsletter": {
+      "learn": [
+        {
+          "id": "cr_hub_content",
+          "action": "Learn a practical content planning and editorial structure."
+        },
+        {
+          "id": "cr_wp_post",
+          "action": "Read how drafts, preview and publish settings work before making any post public."
+        }
+      ],
+      "outcome": "One reader promise, two edited drafts, a free-platform shortlist, a consent-based signup concept or working blog draft, and a publishing routine.",
+      "question": "What should you prioritize after writing?",
+      "options": [
+        {
+          "id": "subscription",
+          "label": "Build a clear signup page and welcome flow",
+          "detail": "Invite readers to subscribe without dark patterns.",
+          "items": [
+            {
+              "id": "cr_kit_form",
+              "action": "Inspect free form templates and optional thank-you message."
+            },
+            {
+              "id": "cr_kit_landing",
+              "action": "Adapt a focused landing page with your actual reader promise."
+            },
+            {
+              "id": "cr_wp_subs",
+              "action": "Review list management and subscriber export for the publishing tool."
+            }
+          ],
+          "steps": [
+            "Explain the topic and expected email frequency next to the signup field.",
+            "Keep the signup optional; do not add people who did not consent.",
+            "Draft a welcome issue with clear unsubscribe instructions and one useful action."
+          ]
+        },
+        {
+          "id": "growth",
+          "label": "Improve discoverability and learn from reading behavior",
+          "detail": "Use public helpful content and opt-in feedback, not guaranteed growth hacks.",
+          "items": [
+            {
+              "id": "cr_google_seo",
+              "action": "Apply the SEO starter guide to original helpful articles."
+            },
+            {
+              "id": "cr_traffic",
+              "action": "Understand referral tracking if you already use consented analytics."
+            },
+            {
+              "id": "cr_substack_geo",
+              "action": "Review country and payout restrictions only if considering paid subscriptions."
+            }
+          ],
+          "steps": [
+            "Link related original articles using clear labels rather than keyword stuffing.",
+            "Ask opted-in readers one useful question about a specific issue.",
+            "Review aggregate clicks or replies, revise a weak section, and write one follow-up."
+          ]
+        }
+      ],
+      "compare": {
+        "email": {
+          "best": "Creators with a recurring topic and willingness to write consistently",
+          "tradeoff": "Account/feature terms vary; paid tiers and payout access are separate. Email delivery is not guaranteed.",
+          "access": "Free-to-publish starts on several providers; verify current limits."
+        },
+        "blog": {
+          "best": "Writers who enjoy long-form search-based problem solving",
+          "tradeoff": "Traffic and rankings are uncertain; custom domains and premium designs may cost.",
+          "access": "Free WordPress.com hosted starter and public search documentation."
+        }
+      }
+    },
+    "cr-podcast": {
+      "learn": [
+        {
+          "id": "cr_apple_present",
+          "action": "Write a concise audience promise and show description."
+        },
+        {
+          "id": "cr_aud_export",
+          "action": "Learn the difference between editable project files and listening exports."
+        }
+      ],
+      "outcome": "A planned show, one original spoken-word pilot episode, transcript, summary, cover concept and an optional distribution checklist.",
+      "question": "Would you like help packaging or distributing it?",
+      "options": [
+        {
+          "id": "art",
+          "label": "Create the show cover and presentation",
+          "detail": "Make a readable square cover and clear show description.",
+          "items": [
+            {
+              "id": "cr_canvapodcast",
+              "action": "Choose free-marked podcast cover design and assets."
+            },
+            {
+              "id": "cr_apple_episode",
+              "action": "Review optional per-episode art and official specifications."
+            },
+            {
+              "id": "cr_apple_present",
+              "action": "Write descriptive title, author and show summary."
+            }
+          ],
+          "steps": [
+            "Sketch two original square covers and compare them at small sizes.",
+            "Add only licensed/original visuals and verify directory artwork specifications.",
+            "Write a concise show description and an episode summary that reflects the actual audio."
+          ]
+        },
+        {
+          "id": "distribution",
+          "label": "Prepare feed and directory submission",
+          "detail": "Choose a host, test your public feed and review submission rules.",
+          "items": [
+            {
+              "id": "cr_spotify_publish",
+              "action": "Read audio upload requirements for hosted shows."
+            },
+            {
+              "id": "cr_spotify_rss",
+              "action": "Learn how to enable a feed after the first episode."
+            },
+            {
+              "id": "cr_apple_rss",
+              "action": "Review technical feed requirements."
+            },
+            {
+              "id": "cr_apple_test",
+              "action": "Test the feed and artwork before directory submission."
+            },
+            {
+              "id": "cr_apple_submit",
+              "action": "Read the review and submission walkthrough."
+            }
+          ],
+          "steps": [
+            "Compare hosting and free-plan conditions; check how a feed can be exported or moved.",
+            "Use original spoken word; upload privately or schedule only once ready. Check public feed metadata.",
+            "Test the feed, artwork and playable episode; submit only after reviewing directory terms."
+          ]
+        }
+      ],
+      "compare": {
+        "solo": {
+          "best": "New creators who have a useful idea and quiet recording space",
+          "tradeoff": "Long unscripted speech can ramble; a local editor may require desktop hardware.",
+          "access": "Free audio editing tools and planning resources; use a phone recorder if no computer."
+        },
+        "interview": {
+          "best": "People with willing guests or useful collaborators",
+          "tradeoff": "Obtain recording and publication consent; respect guest privacy and edit requests. Remote recording stability varies.",
+          "access": "Free planning tools; no guest booking or posting required for a rehearsal."
+        }
+      }
+    },
+    "cr-creator-money": {
+      "learn": [
+        {
+          "id": "cr_yt_modules",
+          "action": "Understand the categories of creator earnings and separate eligibility from expectations."
+        },
+        {
+          "id": "cr_gum_paid",
+          "action": "Read the difference between buyer payment methods and creator payouts."
+        }
+      ],
+      "outcome": "A comparison of two income paths, an eligibility and fee checklist, and a small legitimate value-first test without an obligatory purchase.",
+      "question": "What is your main blocker?",
+      "options": [
+        {
+          "id": "payments",
+          "label": "I need to check withdrawals and payment options",
+          "detail": "Confirm supported payout methods before spending time on a store.",
+          "items": [
+            {
+              "id": "cr_gum_details",
+              "action": "Review country-specific identity and payout settings; never invent residency."
+            },
+            {
+              "id": "cr_kofi_geo",
+              "action": "Check official processor country eligibility."
+            },
+            {
+              "id": "cr_substack_geo",
+              "action": "Check paid newsletter payment availability if relevant."
+            }
+          ],
+          "steps": [
+            "Identify your actual country and the allowed payout provider for your chosen service.",
+            "Confirm age, identity and account requirements directly; do not route payments through another person’s account.",
+            "If you are not eligible, keep publishing free work and revisit the rules later."
+          ]
+        },
+        {
+          "id": "costs",
+          "label": "I need to understand fees and total price",
+          "detail": "Calculate gross and net earnings using current published terms, not optimistic estimates.",
+          "items": [
+            {
+              "id": "cr_gum_fee",
+              "action": "Read direct-sale, marketplace and refund fee terms."
+            },
+            {
+              "id": "cr_kofi_fee",
+              "action": "Check optional service fee settings and payment processing fees."
+            },
+            {
+              "id": "cr_substack_cost",
+              "action": "Compare free publishing versus paid subscriptions and processing charges."
+            }
+          ],
+          "steps": [
+            "Write an example gross price and use actual currently published fee terms.",
+            "Account for legitimate production, refund and fulfillment costs; consult an appropriate tax advisor for your situation.",
+            "Decide whether a useful free version plus optional support fits your audience better than a paid product."
+          ]
+        }
+      ],
+      "compare": {
+        "platform": {
+          "best": "Creators with eligible accounts or a clear audience and consistent original content",
+          "tradeoff": "Eligibility may change; meeting thresholds does not guarantee approval or income.",
+          "access": "Official eligibility and policy pages; do not buy subscriptions merely for uncertain payout."
+        },
+        "support": {
+          "best": "Creators who can deliver a specific useful template, guide or tool",
+          "tradeoff": "Fees, taxes, returns, fulfillment and country-specific payouts must be checked. Revenue is not guaranteed.",
+          "access": "Free-to-read payout and fee docs; service fees apply if you receive or sell."
+        }
+      }
+    },
+    "cr-creator-measure": {
+      "learn": [
+        {
+          "id": "cr_yt_perf",
+          "action": "Learn how a platform distinguishes views, impressions and watch time."
+        },
+        {
+          "id": "cr_traffic",
+          "action": "Review how source or campaign information can differ from an actual outcome."
+        }
+      ],
+      "outcome": "A private, aggregate baseline, one meaningful outcome, a single controlled content change and a dated follow-up review.",
+      "question": "What would help your next experiment?",
+      "options": [
+        {
+          "id": "compare",
+          "label": "Compare one packaging or topic choice",
+          "detail": "Avoid changing five things and guessing which mattered.",
+          "items": [
+            {
+              "id": "cr_yt_ab",
+              "action": "Read native title/thumbnail testing and eligibility."
+            },
+            {
+              "id": "cr_yt_ideas",
+              "action": "Group comparable topics and use useful work as a benchmark."
+            },
+            {
+              "id": "cr_pin_perf",
+              "action": "Learn the distribution context for original Pins."
+            }
+          ],
+          "steps": [
+            "Write one hypothesis and one change to make.",
+            "Keep the audience purpose and comparable format constant.",
+            "If formal testing is unavailable, record current limitations and avoid causal claims."
+          ]
+        },
+        {
+          "id": "report",
+          "label": "Build a simple weekly review",
+          "detail": "Turn native metrics into a short action list.",
+          "items": [
+            {
+              "id": "cr_buffer_editorial",
+              "action": "Set up a simple editorial review calendar."
+            },
+            {
+              "id": "cr_buffer_analytics",
+              "action": "Review what the analytics feature can and cannot report."
+            },
+            {
+              "id": "cr_x_mediadata",
+              "action": "Use video analytics only if your Media Studio account supports it."
+            }
+          ],
+          "steps": [
+            "Log the date range, source, metric definition and post type.",
+            "Record one takeaway about useful content, one uncertainty and a concrete next experiment.",
+            "Do not record follower identities or private replies without permission."
+          ]
+        }
+      ],
+      "compare": {
+        "attention": {
+          "best": "Creators who already have a few posts or videos",
+          "tradeoff": "Insufficient data or different formats can make results noisy. Platform metrics change.",
+          "access": "Free official native reporting guides; account/eligibility required for reports."
+        },
+        "action": {
+          "best": "Creators who link to their own project, newsletter or useful resource",
+          "tradeoff": "Attribution is incomplete; analytics must respect consent/privacy. An impression is not a purchase.",
+          "access": "Free link tagging and metrics guidance; a privacy-respecting measurement setup may be needed."
+        }
+      }
+    },
+    "cr-creator-workflow": {
+      "learn": [
+        {
+          "id": "cr_pillars",
+          "action": "Define the themes that make your workflow coherent."
+        },
+        {
+          "id": "cr_brainy",
+          "action": "Create a simple idea-to-publish board with your existing free tools."
+        }
+      ],
+      "outcome": "A workable two-week plan, a repeatable review checklist, at least one useful original piece and one optional derivative.",
+      "question": "Which bottleneck do you want to fix?",
+      "options": [
+        {
+          "id": "planning",
+          "label": "I spend too long deciding what to create",
+          "detail": "Reduce idea-to-draft friction with one repeatable structure.",
+          "items": [
+            {
+              "id": "cr_nocreator",
+              "action": "Use the idea and production board for a two-week batch."
+            },
+            {
+              "id": "cr_stewart",
+              "action": "Adapt the free-at-zero planner if helpful."
+            },
+            {
+              "id": "cr_buffer_templates",
+              "action": "Choose a format, then replace examples with your own."
+            }
+          ],
+          "steps": [
+            "Keep a short list of real audience problems and select one before recording.",
+            "Use a reusable outline: problem, example, result, next step.",
+            "Limit your initial batch to two pieces; assess how long research and review take."
+          ]
+        },
+        {
+          "id": "review",
+          "label": "I need a quality control checklist",
+          "detail": "Do a realistic final review without adding needless editing steps.",
+          "items": [
+            {
+              "id": "cr_w3c_caption",
+              "action": "Verify captions and language against the actual spoken content."
+            },
+            {
+              "id": "cr_w3c_transcript",
+              "action": "Prepare accessible alternate text where useful."
+            },
+            {
+              "id": "cr_x_alt",
+              "action": "Add an accurate image description for diagrams and screenshots."
+            }
+          ],
+          "steps": [
+            "Check factual claims, dependencies, links, copyrighted assets and identifying information.",
+            "Review the final content at phone size and with sound muted where appropriate.",
+            "Ask one willing tester to explain the takeaway; revise only what blocks understanding."
+          ]
+        }
+      ],
+      "compare": {
+        "one": {
+          "best": "New creators, students and busy people",
+          "tradeoff": "The small cadence may grow slowly; it is more informative to finish useful work than chase empty frequency.",
+          "access": "Free text or spreadsheet planner, plus optional free templates."
+        },
+        "multi": {
+          "best": "Creators with existing drafts, recordings or long-form posts",
+          "tradeoff": "Each platform needs different pacing and context; avoid automated repost spam and unlicensed material.",
+          "access": "Free calendar template and platform guides; scheduling service optional."
+        }
+      }
+    },
+    "cr-live-creator": {
+      "learn": [
+        {
+          "id": "cr_yt_live",
+          "action": "Read current platform distinctions and account prerequisites."
+        },
+        {
+          "id": "cr_yt_livetips",
+          "action": "Learn how to rehearse, preview and monitor a live event before broadcasting."
+        }
+      ],
+      "outcome": "A short run-of-show, a local rehearsal recording, tested audio and visuals, privacy checklist and optional live publishing plan.",
+      "question": "What is the next practical obstacle?",
+      "options": [
+        {
+          "id": "setup",
+          "label": "My technical setup is unstable",
+          "detail": "Diagnose audio, layout or network problems in a local recording first.",
+          "items": [
+            {
+              "id": "cr_obs_overview",
+              "action": "Check source visibility, mixer and scene controls."
+            },
+            {
+              "id": "cr_yt_encoder",
+              "action": "Review encoder requirements without going live."
+            },
+            {
+              "id": "cr_aud_compress",
+              "action": "Understand speech dynamics if recorded audio is too uneven."
+            }
+          ],
+          "steps": [
+            "Record a short local test and identify exactly which source fails.",
+            "Change one setting and replay; check alternate equipment you already own.",
+            "Avoid expensive equipment or new services until the local test succeeds."
+          ]
+        },
+        {
+          "id": "event",
+          "label": "My run-of-show or audience interaction needs work",
+          "detail": "Plan meaningful, consent-aware interaction rather than broadcasting for an unknown duration.",
+          "items": [
+            {
+              "id": "cr_yt_livetips",
+              "action": "Review event preparation and post-stream review tips."
+            },
+            {
+              "id": "cr_w3c_plan",
+              "action": "Plan accessible written context and spoken explanations."
+            },
+            {
+              "id": "cr_w3c_transcript",
+              "action": "Prepare an accurate recap or transcript if appropriate."
+            }
+          ],
+          "steps": [
+            "Draft an opening expectation, a practical demo, three clear checkpoints and a closing answer.",
+            "Write chat boundaries and arrange moderation if you have willing help.",
+            "Run a private rehearsal, note timing, and adjust the agenda before considering a public stream."
+          ]
+        }
+      ],
+      "compare": {
+        "simple": {
+          "best": "New live creators with a clear topic and limited equipment",
+          "tradeoff": "Mobile and account eligibility conditions vary. Live content is harder to correct after broadcast.",
+          "access": "Free native guides; Internet/device requirements apply."
+        },
+        "encoder": {
+          "best": "Tutorials, workshops and interactive software demonstrations",
+          "tradeoff": "Requires a compatible computer and stable network; never reveal private tabs or stream keys.",
+          "access": "OBS is free open-source; live-platform terms and hardware still apply."
+        }
+      }
+    }
+  }
+}

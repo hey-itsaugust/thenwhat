@@ -1,0 +1,1240 @@
+[
+  {
+    "file": "previews/cr_creatorpartners.jpg",
+    "source": null,
+    "resource_ids": [],
+    "rights": "Not cleared for public redistribution; excluded",
+    "private_beta_only": true
+  },
+  {
+    "file": "previews/cr_fundvideo.jpg",
+    "source": null,
+    "resource_ids": [],
+    "rights": "Not cleared for public redistribution; excluded",
+    "private_beta_only": true
+  },
+  {
+    "file": "previews/cr_pitchtemplate.jpg",
+    "source": "https://aloisio7.gumroad.com/l/ugc-pitch-starter-pack",
+    "resource_ids": [
+      "cr_pitchtemplate"
+    ],
+    "rights": "Not cleared for public redistribution; excluded",
+    "private_beta_only": true
+  },
+  {
+    "file": "previews/cr_podplanner.jpg",
+    "source": "https://knurtt.gumroad.com/l/notion-podcast-planner",
+    "resource_ids": [
+      "cr_podplanner"
+    ],
+    "rights": "Not cleared for public redistribution; excluded",
+    "private_beta_only": true
+  },
+  {
+    "file": "previews/cr_stewart.jpg",
+    "source": "https://stewartgauld.gumroad.com/l/Social-media-planner",
+    "resource_ids": [
+      "cr_stewart"
+    ],
+    "rights": "Not cleared for public redistribution; excluded",
+    "private_beta_only": true
+  },
+  {
+    "file": "previews/fashionfilm.jpg",
+    "source": null,
+    "resource_ids": [],
+    "rights": "Not cleared for public redistribution; excluded",
+    "private_beta_only": true
+  },
+  {
+    "file": "previews/fashionstyle.jpg",
+    "source": null,
+    "resource_ids": [],
+    "rights": "Not cleared for public redistribution; excluded",
+    "private_beta_only": true
+  },
+  {
+    "file": "previews/fr_gd_canva.jpg",
+    "source": "https://www.canva.com/templates/EAG3_j3iDkY-red-dynamic-graphic-designer-portfolio-presentation/",
+    "resource_ids": [
+      "fr_gd_canva"
+    ],
+    "rights": "Not cleared for public redistribution; excluded",
+    "private_beta_only": true
+  },
+  {
+    "file": "previews/fr_gd_canva_collection.jpg",
+    "source": "https://www.canva.com/presentations/templates/portfolio/",
+    "resource_ids": [
+      "fr_gd_canva_collection"
+    ],
+    "rights": "Not cleared for public redistribution; excluded",
+    "private_beta_only": true
+  },
+  {
+    "file": "previews/fr_gd_format.jpg",
+    "source": "https://bryntaylor.gumroad.com/l/format-framer-template",
+    "resource_ids": [
+      "fr_gd_format"
+    ],
+    "rights": "Not cleared for public redistribution; excluded",
+    "private_beta_only": true
+  },
+  {
+    "file": "previews/fr_gd_mix.jpg",
+    "source": "https://designbymix.gumroad.com/l/Ultimate-Portfolio-Template",
+    "resource_ids": [
+      "fr_gd_mix"
+    ],
+    "rights": "Not cleared for public redistribution; excluded",
+    "private_beta_only": true
+  },
+  {
+    "file": "previews/fr_gd_offset.jpg",
+    "source": "https://bryntaylor.gumroad.com/l/offset-framer-template",
+    "resource_ids": [
+      "fr_gd_offset"
+    ],
+    "rights": "Not cleared for public redistribution; excluded",
+    "private_beta_only": true
+  },
+  {
+    "file": "previews/fr_market_canva.jpg",
+    "source": "https://www.canva.com/templates/EAGl_Hr633g-black-and-grey-minimalist-digital-marketing-portfolio-presentation/",
+    "resource_ids": [
+      "fr_market_canva"
+    ],
+    "rights": "Not cleared for public redistribution; excluded",
+    "private_beta_only": true
+  },
+  {
+    "file": "previews/fr_market_framer.jpg",
+    "source": "https://www.framer.com/marketplace/templates/freelancefolio/",
+    "resource_ids": [
+      "fr_market_framer"
+    ],
+    "rights": "Not cleared for public redistribution; excluded",
+    "private_beta_only": true
+  },
+  {
+    "file": "previews/fr_photo_canva.jpg",
+    "source": "https://www.canva.com/templates/EAG4Fr-k3mo-white-minimalist-photography-portfolio-presentation/",
+    "resource_ids": [
+      "fr_photo_canva"
+    ],
+    "rights": "Not cleared for public redistribution; excluded",
+    "private_beta_only": true
+  },
+  {
+    "file": "previews/fr_photo_carme.jpg",
+    "source": "https://www.framer.com/marketplace/templates/carme/",
+    "resource_ids": [
+      "fr_photo_carme"
+    ],
+    "rights": "Not cleared for public redistribution; excluded",
+    "private_beta_only": true
+  },
+  {
+    "file": "previews/fr_photo_parallel.jpg",
+    "source": "https://html5up.net/parallelism",
+    "resource_ids": [
+      "fr_photo_parallel"
+    ],
+    "rights": "Not cleared for public redistribution; excluded",
+    "private_beta_only": true
+  },
+  {
+    "file": "previews/fr_ux_ali.jpg",
+    "source": "https://teamuxd.gumroad.com/l/attbm",
+    "resource_ids": [
+      "fr_ux_ali"
+    ],
+    "rights": "Not cleared for public redistribution; excluded",
+    "private_beta_only": true
+  },
+  {
+    "file": "previews/fr_ux_velia.jpg",
+    "source": "https://www.framer.com/marketplace/templates/velia/",
+    "resource_ids": [
+      "fr_ux_velia"
+    ],
+    "rights": "Not cleared for public redistribution; excluded",
+    "private_beta_only": true
+  },
+  {
+    "file": "previews/fr_video_frayme.jpg",
+    "source": "https://www.framer.com/marketplace/templates/frayme/",
+    "resource_ids": [
+      "fr_video_frayme"
+    ],
+    "rights": "Not cleared for public redistribution; excluded",
+    "private_beta_only": true
+  },
+  {
+    "file": "previews/fr_video_picture.jpg",
+    "source": "https://www.framer.com/marketplace/templates/picturelock/",
+    "resource_ids": [
+      "fr_video_picture"
+    ],
+    "rights": "Not cleared for public redistribution; excluded",
+    "private_beta_only": true
+  },
+  {
+    "file": "previews/fr_web_prologue.jpg",
+    "source": "https://html5up.net/prologue",
+    "resource_ids": [
+      "fr_web_prologue"
+    ],
+    "rights": "Not cleared for public redistribution; excluded",
+    "private_beta_only": true
+  },
+  {
+    "file": "previews/fr_web_repo.jpg",
+    "source": "https://github.com/RyanFitzgerald/devportfolio",
+    "resource_ids": [
+      "fr_web_repo"
+    ],
+    "rights": "Not cleared for public redistribution; excluded",
+    "private_beta_only": true
+  },
+  {
+    "file": "previews/fr_write_clara.jpg",
+    "source": "https://www.framer.com/marketplace/templates/clara-penn/",
+    "resource_ids": [
+      "fr_write_clara"
+    ],
+    "rights": "Not cleared for public redistribution; excluded",
+    "private_beta_only": true
+  },
+  {
+    "file": "previews/fr_write_notion.jpg",
+    "source": "https://sittalkdesign.gumroad.com/l/thenotionfolio01",
+    "resource_ids": [
+      "fr_write_notion"
+    ],
+    "rights": "Not cleared for public redistribution; excluded",
+    "private_beta_only": true
+  },
+  {
+    "file": "previews/site-ed6_excel.webp",
+    "source": "https://support.microsoft.com/en-us/excel/",
+    "resource_ids": [
+      "ed6_excel",
+      "sec6_ms_hacked",
+      "sec6_ms_recovery",
+      "sec6_ms_mfa",
+      "sec6_windows_update",
+      "sec6_windows_security",
+      "sec6_windows_encryption",
+      "sec6_windows_backup",
+      "sec6_office_meta"
+    ],
+    "rights": "Not cleared for public redistribution; excluded",
+    "private_beta_only": true
+  },
+  {
+    "file": "previews/site-fr_client_scams.webp",
+    "source": "https://consumer.ftc.gov/consumer-alerts/2026/02/how-avoid-side-hustle-scam",
+    "resource_ids": [
+      "ftc",
+      "ftc_phish",
+      "ftc_scam",
+      "cr_endorse",
+      "fr_client_scams",
+      "fr_client_ftc",
+      "ed6_ftc",
+      "sec6_ftc_social",
+      "sec6_ftc_pw",
+      "sec6_ftc_2fa",
+      "sec6_ftc_phish",
+      "sec6_ftc_scams",
+      "sec6_ftc_scammed",
+      "sec6_ftc_idtheft",
+      "sec6_ftc_calls",
+      "sec6_ftc_people",
+      "sec6_ftc_homewifi",
+      "sec6_ftc_publicwifi",
+      "sec6_ftc_cameras",
+      "sec6_ftc_iot"
+    ],
+    "rights": "Not cleared for public redistribution; excluded",
+    "private_beta_only": true
+  },
+  {
+    "file": "previews/site-fr_web_mdn.webp",
+    "source": "https://developer.mozilla.org/en-US/docs/Learn_web_development",
+    "resource_ids": [
+      "mdn",
+      "fr_web_mdn",
+      "fr_web_access",
+      "ed6_mdn",
+      "ed6_html",
+      "ed6_css",
+      "ed6_js",
+      "ed6_a11y"
+    ],
+    "rights": "Not cleared for public redistribution; excluded",
+    "private_beta_only": true
+  },
+  {
+    "file": "previews/site-gha.webp",
+    "source": "https://docs.github.com/en/actions/get-started/quickstart",
+    "resource_ids": [
+      "gha",
+      "ghflows",
+      "ai6_github-quick",
+      "ai6_github-node",
+      "ai6_github-python",
+      "ai6_github-artifacts",
+      "ai6_github-sec",
+      "fr_web_pages",
+      "ed6_github",
+      "ed6_githubhello",
+      "ed6_pagesportfolio",
+      "sec6_github_push",
+      "sec6_github_remove",
+      "sec6_github_prevent"
+    ],
+    "rights": "Not cleared for public redistribution; excluded",
+    "private_beta_only": true
+  },
+  {
+    "file": "previews/site-hf_tasks.webp",
+    "source": "https://huggingface.co/tasks",
+    "resource_ids": [
+      "hf",
+      "hf_tasks",
+      "hf_eval",
+      "ai6_hf-llm",
+      "ai6_hf-model-cards",
+      "ai6_hf-model-license",
+      "ai6_hf-dataset-start",
+      "ai6_hf-dataset-create",
+      "ai6_hf-dataset-card",
+      "ai6_hf-load",
+      "ai6_hf-process",
+      "ai6_hf-eval",
+      "ai6_hf-smolagents",
+      "ai6_hf-spaces",
+      "ai6_hf-gradio"
+    ],
+    "rights": "Not cleared for public redistribution; excluded",
+    "private_beta_only": true
+  },
+  {
+    "file": "previews/site-ml.webp",
+    "source": "https://developers.google.com/machine-learning/crash-course",
+    "resource_ids": [
+      "ml",
+      "ml_problem",
+      "ai6_google-intro",
+      "ai6_google-llm",
+      "ai6_google-fairness"
+    ],
+    "rights": "Not cleared for public redistribution; excluded",
+    "private_beta_only": true
+  },
+  {
+    "file": "previews/site-sec6_apple_hacked.webp",
+    "source": "https://support.apple.com/en-ie/102560",
+    "resource_ids": [
+      "sec6_apple_hacked",
+      "sec6_apple_forgot",
+      "sec6_apple_passkeys",
+      "sec6_apple_passwords",
+      "sec6_apple_theft",
+      "sec6_apple_permissions",
+      "sec6_apple_backup",
+      "sec6_mac_filevault",
+      "sec6_mac_tm",
+      "sec6_photo_meta",
+      "sec6_photo_info",
+      "sec6_apple_safety"
+    ],
+    "rights": "Not cleared for public redistribution; excluded",
+    "private_beta_only": true
+  },
+  {
+    "file": "previews/site-try-0.webp",
+    "source": "https://www.canva.com/create/portfolios/",
+    "resource_ids": [
+      "cr_canvaig",
+      "cr_canvaintro",
+      "cr_canvapins",
+      "cr_canvapodcast",
+      "cr_canvaquote",
+      "cr_canvathumb",
+      "cr_mediakit",
+      "cr_mediakitguide",
+      "fr_gd_color",
+      "try-0"
+    ],
+    "rights": "Not cleared for public redistribution; excluded",
+    "private_beta_only": true
+  },
+  {
+    "file": "previews/site-try-1.webp",
+    "source": "https://www.adobe.com/express/create/post/social-media",
+    "resource_ids": [
+      "try-1"
+    ],
+    "rights": "Not cleared for public redistribution; excluded",
+    "private_beta_only": true
+  },
+  {
+    "file": "previews/site-try-10.webp",
+    "source": "https://workspace.google.com/products/sheets/",
+    "resource_ids": [
+      "try-10"
+    ],
+    "rights": "Not cleared for public redistribution; excluded",
+    "private_beta_only": true
+  },
+  {
+    "file": "previews/site-try-11.webp",
+    "source": "https://workspace.google.com/products/docs/",
+    "resource_ids": [
+      "try-11"
+    ],
+    "rights": "Not cleared for public redistribution; excluded",
+    "private_beta_only": true
+  },
+  {
+    "file": "previews/site-try-12.webp",
+    "source": "https://trends.google.com/trends/",
+    "resource_ids": [
+      "try-12"
+    ],
+    "rights": "Not cleared for public redistribution; excluded",
+    "private_beta_only": true
+  },
+  {
+    "file": "previews/site-try-13.webp",
+    "source": "https://zapier.com/",
+    "resource_ids": [
+      "try-13"
+    ],
+    "rights": "Not cleared for public redistribution; excluded",
+    "private_beta_only": true
+  },
+  {
+    "file": "previews/site-try-14.webp",
+    "source": "https://www.make.com/",
+    "resource_ids": [
+      "try-14"
+    ],
+    "rights": "Not cleared for public redistribution; excluded",
+    "private_beta_only": true
+  },
+  {
+    "file": "previews/site-try-15.webp",
+    "source": "https://appinventor.mit.edu/get-started",
+    "resource_ids": [
+      "ai6_mit-hello",
+      "ai6_mit-tutorials",
+      "try-15"
+    ],
+    "rights": "Not cleared for public redistribution; excluded",
+    "private_beta_only": true
+  },
+  {
+    "file": "previews/site-try-16.webp",
+    "source": "https://teachablemachine.withgoogle.com/train/",
+    "resource_ids": [
+      "teachable",
+      "try-16"
+    ],
+    "rights": "Not cleared for public redistribution; excluded",
+    "private_beta_only": true
+  },
+  {
+    "file": "previews/site-try-17.webp",
+    "source": "https://www.kaggle.com/learn/intro-to-programming/course",
+    "resource_ids": [
+      "try-17"
+    ],
+    "rights": "Not cleared for public redistribution; excluded",
+    "private_beta_only": true
+  },
+  {
+    "file": "previews/site-try-18.webp",
+    "source": "https://www.kaggle.com/learn/python/",
+    "resource_ids": [
+      "try-18"
+    ],
+    "rights": "Not cleared for public redistribution; excluded",
+    "private_beta_only": true
+  },
+  {
+    "file": "previews/site-try-19.webp",
+    "source": "https://www.freecodecamp.org/learn/html-css-javascript/",
+    "resource_ids": [
+      "fcc",
+      "try-19"
+    ],
+    "rights": "Not cleared for public redistribution; excluded",
+    "private_beta_only": true
+  },
+  {
+    "file": "previews/site-try-2.webp",
+    "source": "https://www.adobe.com/express/create/video",
+    "resource_ids": [
+      "try-2"
+    ],
+    "rights": "Not cleared for public redistribution; excluded",
+    "private_beta_only": true
+  },
+  {
+    "file": "previews/site-try-20.webp",
+    "source": "https://sqlbolt.com/lesson/1",
+    "resource_ids": [
+      "try-20"
+    ],
+    "rights": "Not cleared for public redistribution; excluded",
+    "private_beta_only": true
+  },
+  {
+    "file": "previews/site-try-21.webp",
+    "source": "https://europass.europa.eu/en/create-europass-cv",
+    "resource_ids": [
+      "try-21"
+    ],
+    "rights": "Not cleared for public redistribution; excluded",
+    "private_beta_only": true
+  },
+  {
+    "file": "previews/site-try-22.webp",
+    "source": "https://safety.google/intl/en/settings/security-settings/",
+    "resource_ids": [
+      "googlecheck",
+      "try-22"
+    ],
+    "rights": "Not cleared for public redistribution; excluded",
+    "private_beta_only": true
+  },
+  {
+    "file": "previews/site-try-23.webp",
+    "source": "https://haveibeenpwned.com/",
+    "resource_ids": [
+      "try-23"
+    ],
+    "rights": "Not cleared for public redistribution; excluded",
+    "private_beta_only": true
+  },
+  {
+    "file": "previews/site-try-24.webp",
+    "source": "https://bitwarden.com/password-generator/",
+    "resource_ids": [
+      "sec6_bw_getstarted",
+      "sec6_bw_plans",
+      "try-24"
+    ],
+    "rights": "Not cleared for public redistribution; excluded",
+    "private_beta_only": true
+  },
+  {
+    "file": "previews/site-try-25.webp",
+    "source": "https://proton.me/drive/file-sharing",
+    "resource_ids": [
+      "try-25"
+    ],
+    "rights": "Not cleared for public redistribution; excluded",
+    "private_beta_only": true
+  },
+  {
+    "file": "previews/site-try-26.webp",
+    "source": "https://coveryourtracks.eff.org/",
+    "resource_ids": [
+      "try-26"
+    ],
+    "rights": "Not cleared for public redistribution; excluded",
+    "private_beta_only": true
+  },
+  {
+    "file": "previews/site-try-27.webp",
+    "source": "https://safety.google/settings/privacy-settings/",
+    "resource_ids": [
+      "google_priv",
+      "try-27"
+    ],
+    "rights": "Not cleared for public redistribution; excluded",
+    "private_beta_only": true
+  },
+  {
+    "file": "previews/site-try-28.webp",
+    "source": "https://learn.microsoft.com/en-us/training/paths/describe-basic-concepts-of-cybersecurity/",
+    "resource_ids": [
+      "ai6_ms-genai",
+      "ai6_power-msa",
+      "ai6_power-flow",
+      "ed6_mslearn",
+      "sec6_ms_course",
+      "sec6_ms_crypto",
+      "sec6_ms_methods",
+      "try-28"
+    ],
+    "rights": "Not cleared for public redistribution; excluded",
+    "private_beta_only": true
+  },
+  {
+    "file": "previews/site-try-29.webp",
+    "source": "https://www.adobe.com/express/create/thumbnail/youtube",
+    "resource_ids": [
+      "try-29"
+    ],
+    "rights": "Not cleared for public redistribution; excluded",
+    "private_beta_only": true
+  },
+  {
+    "file": "previews/site-try-3.webp",
+    "source": "https://clipchamp.com/en/video-editor/",
+    "resource_ids": [
+      "try-3"
+    ],
+    "rights": "Not cleared for public redistribution; excluded",
+    "private_beta_only": true
+  },
+  {
+    "file": "previews/site-try-30.webp",
+    "source": "https://creators.spotify.com/audio",
+    "resource_ids": [
+      "try-30"
+    ],
+    "rights": "Not cleared for public redistribution; excluded",
+    "private_beta_only": true
+  },
+  {
+    "file": "previews/site-try-31.webp",
+    "source": "https://support.substack.com/hc/en-us/articles/360037825111-How-do-I-create-a-publication-on-Substack",
+    "resource_ids": [
+      "cr_substack_cost",
+      "cr_substack_geo",
+      "try-31"
+    ],
+    "rights": "Not cleared for public redistribution; excluded",
+    "private_beta_only": true
+  },
+  {
+    "file": "previews/site-try-32.webp",
+    "source": "https://codepen.io/pen",
+    "resource_ids": [
+      "try-32"
+    ],
+    "rights": "Not cleared for public redistribution; excluded",
+    "private_beta_only": true
+  },
+  {
+    "file": "previews/site-try-33.webp",
+    "source": "https://www.datawrapper.de/",
+    "resource_ids": [
+      "try-33"
+    ],
+    "rights": "Not cleared for public redistribution; excluded",
+    "private_beta_only": true
+  },
+  {
+    "file": "previews/site-try-34.webp",
+    "source": "https://pagespeed.web.dev/",
+    "resource_ids": [
+      "try-34"
+    ],
+    "rights": "Not cleared for public redistribution; excluded",
+    "private_beta_only": true
+  },
+  {
+    "file": "previews/site-try-35.webp",
+    "source": "https://www.youtube.com/creators/get-started/",
+    "resource_ids": [
+      "try-35"
+    ],
+    "rights": "Not cleared for public redistribution; excluded",
+    "private_beta_only": true
+  },
+  {
+    "file": "previews/site-try-36.webp",
+    "source": "https://colab.research.google.com/notebooks/intro.ipynb",
+    "resource_ids": [
+      "try-36"
+    ],
+    "rights": "Not cleared for public redistribution; excluded",
+    "private_beta_only": true
+  },
+  {
+    "file": "previews/site-try-37.webp",
+    "source": "https://aistudio.google.com/welcome",
+    "resource_ids": [
+      "ai6_google-prompt",
+      "ai6_google-safety",
+      "try-37"
+    ],
+    "rights": "Not cleared for public redistribution; excluded",
+    "private_beta_only": true
+  },
+  {
+    "file": "previews/site-try-38.webp",
+    "source": "https://www.canva.com/create/resumes/",
+    "resource_ids": [
+      "try-38"
+    ],
+    "rights": "Not cleared for public redistribution; excluded",
+    "private_beta_only": true
+  },
+  {
+    "file": "previews/site-try-39.webp",
+    "source": "https://www.khanacademy.org/math",
+    "resource_ids": [
+      "khan",
+      "try-39"
+    ],
+    "rights": "Not cleared for public redistribution; excluded",
+    "private_beta_only": true
+  },
+  {
+    "file": "previews/site-try-4.webp",
+    "source": "https://www.photopea.com/",
+    "resource_ids": [
+      "photopea",
+      "try-4"
+    ],
+    "rights": "Not cleared for public redistribution; excluded",
+    "private_beta_only": true
+  },
+  {
+    "file": "previews/site-try-40.webp",
+    "source": "https://learnenglish.britishcouncil.org/free-resources",
+    "resource_ids": [
+      "ed6_bclos",
+      "ed6_bcsp",
+      "ed6_bclis",
+      "ed6_bcgram",
+      "ed6_bcb1",
+      "ed6_bcwrite",
+      "ed6_bcwork",
+      "ed6_bctalk",
+      "try-40"
+    ],
+    "rights": "Not cleared for public redistribution; excluded",
+    "private_beta_only": true
+  },
+  {
+    "file": "previews/site-try-41.webp",
+    "source": "https://www.theforage.com/",
+    "resource_ids": [
+      "ed6_forage",
+      "try-41"
+    ],
+    "rights": "Not cleared for public redistribution; excluded",
+    "private_beta_only": true
+  },
+  {
+    "file": "previews/site-try-5.webp",
+    "source": "https://www.figma.com/ui-design-tool/",
+    "resource_ids": [
+      "try-5"
+    ],
+    "rights": "Not cleared for public redistribution; excluded",
+    "private_beta_only": true
+  },
+  {
+    "file": "previews/site-try-6.webp",
+    "source": "https://www.figma.com/figjam/online-whiteboard/",
+    "resource_ids": [
+      "try-6"
+    ],
+    "rights": "Not cleared for public redistribution; excluded",
+    "private_beta_only": true
+  },
+  {
+    "file": "previews/site-try-7.webp",
+    "source": "https://buffer.com/publish",
+    "resource_ids": [
+      "cr_buffer_editorial",
+      "cr_buffer_templates",
+      "cr_calendar",
+      "cr_pillars",
+      "try-7"
+    ],
+    "rights": "Not cleared for public redistribution; excluded",
+    "private_beta_only": true
+  },
+  {
+    "file": "previews/site-try-8.webp",
+    "source": "https://www.notion.com/product",
+    "resource_ids": [
+      "cr_brainy",
+      "cr_nobegin",
+      "cr_nocreator",
+      "cr_notioncross",
+      "fr_va_crm",
+      "fr_va_book",
+      "fr_va_lite",
+      "fr_client_ledger",
+      "fr_client_zen",
+      "try-8"
+    ],
+    "rights": "Not cleared for public redistribution; excluded",
+    "private_beta_only": true
+  },
+  {
+    "file": "previews/site-try-9.webp",
+    "source": "https://help.behance.net/hc/en-us/articles/204483684-Guide-Create-Publish-A-Project",
+    "resource_ids": [
+      "fr_gd_behance",
+      "try-9"
+    ],
+    "rights": "Not cleared for public redistribution; excluded",
+    "private_beta_only": true
+  },
+  {
+    "file": "previews/site-yt_upload.webp",
+    "source": "https://support.google.com/youtube/answer/12779649?hl=en",
+    "resource_ids": [
+      "ytcreate",
+      "ytregions",
+      "yt_thumbs",
+      "yt_upload",
+      "yt_earn",
+      "yt_early",
+      "yt_trends",
+      "cr_yt_ab",
+      "cr_yt_brand",
+      "cr_yt_chapters",
+      "cr_yt_eligible",
+      "cr_yt_encoder",
+      "cr_yt_ideas",
+      "cr_yt_live",
+      "cr_yt_livetips",
+      "cr_yt_modules",
+      "cr_yt_perf",
+      "cr_yt_research",
+      "cr_yt_retention",
+      "cr_yt_uploadlong"
+    ],
+    "rights": "Not cleared for public redistribution; excluded",
+    "private_beta_only": true
+  },
+  {
+    "file": "previews/yt-0N3a-sr1Cjs.jpg",
+    "source": "https://www.youtube.com/watch?v=0N3a-sr1Cjs",
+    "resource_ids": [
+      "watch-0N3a-sr1Cjs"
+    ],
+    "rights": "Not cleared for public redistribution; excluded",
+    "private_beta_only": true
+  },
+  {
+    "file": "previews/yt-1WrogLzTK1k.jpg",
+    "source": "https://www.youtube.com/watch?v=1WrogLzTK1k",
+    "resource_ids": [
+      "watch-1WrogLzTK1k"
+    ],
+    "rights": "Not cleared for public redistribution; excluded",
+    "private_beta_only": true
+  },
+  {
+    "file": "previews/yt-28BdoPcQ6QM.jpg",
+    "source": "https://www.youtube.com/watch?v=28BdoPcQ6QM",
+    "resource_ids": [
+      "watch-28BdoPcQ6QM"
+    ],
+    "rights": "Not cleared for public redistribution; excluded",
+    "private_beta_only": true
+  },
+  {
+    "file": "previews/yt-3tdt4QovI_M.jpg",
+    "source": "https://www.youtube.com/watch?v=3tdt4QovI_M",
+    "resource_ids": [
+      "watch-3tdt4QovI_M"
+    ],
+    "rights": "Not cleared for public redistribution; excluded",
+    "private_beta_only": true
+  },
+  {
+    "file": "previews/yt-6R6UO_a34FM.jpg",
+    "source": "https://www.youtube.com/watch?v=6R6UO_a34FM",
+    "resource_ids": [
+      "cr_fundvideo"
+    ],
+    "rights": "Not cleared for public redistribution; excluded",
+    "private_beta_only": true
+  },
+  {
+    "file": "previews/yt-70AMDCJSthY.jpg",
+    "source": "https://www.youtube.com/watch?v=70AMDCJSthY",
+    "resource_ids": [
+      "watch-70AMDCJSthY"
+    ],
+    "rights": "Not cleared for public redistribution; excluded",
+    "private_beta_only": true
+  },
+  {
+    "file": "previews/yt-7XDMvL1Yj20.jpg",
+    "source": "https://www.youtube.com/watch?v=7XDMvL1Yj20",
+    "resource_ids": [
+      "watch-7XDMvL1Yj20"
+    ],
+    "rights": "Not cleared for public redistribution; excluded",
+    "private_beta_only": true
+  },
+  {
+    "file": "previews/yt-7gpZ-E2dSdM.jpg",
+    "source": "https://www.youtube.com/watch?v=7gpZ-E2dSdM",
+    "resource_ids": [
+      "watch-7gpZ-E2dSdM"
+    ],
+    "rights": "Not cleared for public redistribution; excluded",
+    "private_beta_only": true
+  },
+  {
+    "file": "previews/yt-AGSz0wxH5CU.jpg",
+    "source": "https://www.youtube.com/watch?v=AGSz0wxH5CU",
+    "resource_ids": [
+      "fashionstyle"
+    ],
+    "rights": "Not cleared for public redistribution; excluded",
+    "private_beta_only": true
+  },
+  {
+    "file": "previews/yt-DFXOInBrq60.jpg",
+    "source": "https://www.youtube.com/watch?v=DFXOInBrq60",
+    "resource_ids": [
+      "watch-DFXOInBrq60"
+    ],
+    "rights": "Not cleared for public redistribution; excluded",
+    "private_beta_only": true
+  },
+  {
+    "file": "previews/yt-DwGtVdllKRo.jpg",
+    "source": "https://www.youtube.com/watch?v=DwGtVdllKRo",
+    "resource_ids": [
+      "watch-DwGtVdllKRo"
+    ],
+    "rights": "Not cleared for public redistribution; excluded",
+    "private_beta_only": true
+  },
+  {
+    "file": "previews/yt-EHcxEA90454.jpg",
+    "source": "https://www.youtube.com/watch?v=EHcxEA90454",
+    "resource_ids": [
+      "fashionfilm"
+    ],
+    "rights": "Not cleared for public redistribution; excluded",
+    "private_beta_only": true
+  },
+  {
+    "file": "previews/yt-EgAQTRAyJkA.jpg",
+    "source": "https://www.youtube.com/watch?v=EgAQTRAyJkA",
+    "resource_ids": [
+      "watch-EgAQTRAyJkA"
+    ],
+    "rights": "Not cleared for public redistribution; excluded",
+    "private_beta_only": true
+  },
+  {
+    "file": "previews/yt-IRafnET5S5Q.jpg",
+    "source": "https://www.youtube.com/watch?v=IRafnET5S5Q",
+    "resource_ids": [
+      "watch-IRafnET5S5Q"
+    ],
+    "rights": "Not cleared for public redistribution; excluded",
+    "private_beta_only": true
+  },
+  {
+    "file": "previews/yt-IXycPq7MnwE.jpg",
+    "source": "https://www.youtube.com/watch?v=IXycPq7MnwE",
+    "resource_ids": [
+      "watch-IXycPq7MnwE"
+    ],
+    "rights": "Not cleared for public redistribution; excluded",
+    "private_beta_only": true
+  },
+  {
+    "file": "previews/yt-KiXznp_Z1fU.jpg",
+    "source": "https://www.youtube.com/watch?v=KiXznp_Z1fU",
+    "resource_ids": [
+      "watch-KiXznp_Z1fU"
+    ],
+    "rights": "Not cleared for public redistribution; excluded",
+    "private_beta_only": true
+  },
+  {
+    "file": "previews/yt-L7_MTvB-1hw.jpg",
+    "source": "https://www.youtube.com/watch?v=L7_MTvB-1hw",
+    "resource_ids": [
+      "watch-L7_MTvB-1hw"
+    ],
+    "rights": "Not cleared for public redistribution; excluded",
+    "private_beta_only": true
+  },
+  {
+    "file": "previews/yt-O9ZjvFcP1XQ.jpg",
+    "source": "https://www.youtube.com/watch?v=O9ZjvFcP1XQ",
+    "resource_ids": [
+      "watch-O9ZjvFcP1XQ"
+    ],
+    "rights": "Not cleared for public redistribution; excluded",
+    "private_beta_only": true
+  },
+  {
+    "file": "previews/yt-QWwaidg3AtY.jpg",
+    "source": "https://www.youtube.com/watch?v=QWwaidg3AtY",
+    "resource_ids": [
+      "watch-QWwaidg3AtY"
+    ],
+    "rights": "Not cleared for public redistribution; excluded",
+    "private_beta_only": true
+  },
+  {
+    "file": "previews/yt-QwPSMWSkOeA.jpg",
+    "source": "https://www.youtube.com/watch?v=QwPSMWSkOeA",
+    "resource_ids": [
+      "watch-QwPSMWSkOeA"
+    ],
+    "rights": "Not cleared for public redistribution; excluded",
+    "private_beta_only": true
+  },
+  {
+    "file": "previews/yt-T4ECnVpCQjE.jpg",
+    "source": "https://www.youtube.com/watch?v=T4ECnVpCQjE",
+    "resource_ids": [
+      "watch-T4ECnVpCQjE"
+    ],
+    "rights": "Not cleared for public redistribution; excluded",
+    "private_beta_only": true
+  },
+  {
+    "file": "previews/yt-TENAbUa-R-w.jpg",
+    "source": "https://www.youtube.com/watch?v=TENAbUa-R-w",
+    "resource_ids": [
+      "watch-TENAbUa-R-w"
+    ],
+    "rights": "Not cleared for public redistribution; excluded",
+    "private_beta_only": true
+  },
+  {
+    "file": "previews/yt-UvCANQhqsSw.jpg",
+    "source": "https://www.youtube.com/watch?v=UvCANQhqsSw",
+    "resource_ids": [
+      "watch-UvCANQhqsSw"
+    ],
+    "rights": "Not cleared for public redistribution; excluded",
+    "private_beta_only": true
+  },
+  {
+    "file": "previews/yt-V7RXyqFUR98.jpg",
+    "source": "https://www.youtube.com/watch?v=V7RXyqFUR98",
+    "resource_ids": [
+      "watch-V7RXyqFUR98"
+    ],
+    "rights": "Not cleared for public redistribution; excluded",
+    "private_beta_only": true
+  },
+  {
+    "file": "previews/yt-WTXrn6y2cFU.jpg",
+    "source": "https://www.youtube.com/watch?v=WTXrn6y2cFU",
+    "resource_ids": [
+      "watch-WTXrn6y2cFU"
+    ],
+    "rights": "Not cleared for public redistribution; excluded",
+    "private_beta_only": true
+  },
+  {
+    "file": "previews/yt-XXrbut5xRbE.jpg",
+    "source": "https://www.youtube.com/watch?v=XXrbut5xRbE",
+    "resource_ids": [
+      "watch-XXrbut5xRbE"
+    ],
+    "rights": "Not cleared for public redistribution; excluded",
+    "private_beta_only": true
+  },
+  {
+    "file": "previews/yt-YMSx_TuCuKk.jpg",
+    "source": "https://www.youtube.com/watch?v=YMSx_TuCuKk",
+    "resource_ids": [
+      "watch-YMSx_TuCuKk"
+    ],
+    "rights": "Not cleared for public redistribution; excluded",
+    "private_beta_only": true
+  },
+  {
+    "file": "previews/yt-_1ZIgz9FOno.jpg",
+    "source": "https://www.youtube.com/watch?v=_1ZIgz9FOno",
+    "resource_ids": [
+      "watch-_1ZIgz9FOno"
+    ],
+    "rights": "Not cleared for public redistribution; excluded",
+    "private_beta_only": true
+  },
+  {
+    "file": "previews/yt-_a4k3ssyY5E.jpg",
+    "source": "https://www.youtube.com/watch?v=_a4k3ssyY5E",
+    "resource_ids": [
+      "watch-_a4k3ssyY5E"
+    ],
+    "rights": "Not cleared for public redistribution; excluded",
+    "private_beta_only": true
+  },
+  {
+    "file": "previews/yt-bYdyNEvr7ks.jpg",
+    "source": "https://www.youtube.com/watch?v=bYdyNEvr7ks",
+    "resource_ids": [
+      "watch-bYdyNEvr7ks"
+    ],
+    "rights": "Not cleared for public redistribution; excluded",
+    "private_beta_only": true
+  },
+  {
+    "file": "previews/yt-bknUn7yMwNI.jpg",
+    "source": "https://www.youtube.com/watch?v=bknUn7yMwNI",
+    "resource_ids": [
+      "watch-bknUn7yMwNI"
+    ],
+    "rights": "Not cleared for public redistribution; excluded",
+    "private_beta_only": true
+  },
+  {
+    "file": "previews/yt-cwnwMO6WOCM.jpg",
+    "source": "https://www.youtube.com/watch?v=cwnwMO6WOCM",
+    "resource_ids": [
+      "watch-cwnwMO6WOCM"
+    ],
+    "rights": "Not cleared for public redistribution; excluded",
+    "private_beta_only": true
+  },
+  {
+    "file": "previews/yt-eSvtXWpZ6os.jpg",
+    "source": "https://www.youtube.com/watch?v=eSvtXWpZ6os",
+    "resource_ids": [
+      "watch-eSvtXWpZ6os"
+    ],
+    "rights": "Not cleared for public redistribution; excluded",
+    "private_beta_only": true
+  },
+  {
+    "file": "previews/yt-f9cJCK4CxIw.jpg",
+    "source": "https://www.youtube.com/watch?v=f9cJCK4CxIw",
+    "resource_ids": [
+      "watch-f9cJCK4CxIw"
+    ],
+    "rights": "Not cleared for public redistribution; excluded",
+    "private_beta_only": true
+  },
+  {
+    "file": "previews/yt-inN8seMm7UI.jpg",
+    "source": "https://www.youtube.com/watch?v=inN8seMm7UI",
+    "resource_ids": [
+      "watch-inN8seMm7UI"
+    ],
+    "rights": "Not cleared for public redistribution; excluded",
+    "private_beta_only": true
+  },
+  {
+    "file": "previews/yt-mx0xFpVjxHE.jpg",
+    "source": "https://www.youtube.com/watch?v=mx0xFpVjxHE",
+    "resource_ids": [
+      "watch-mx0xFpVjxHE"
+    ],
+    "rights": "Not cleared for public redistribution; excluded",
+    "private_beta_only": true
+  },
+  {
+    "file": "previews/yt-obBsXjiyJ08.jpg",
+    "source": "https://www.youtube.com/watch?v=obBsXjiyJ08",
+    "resource_ids": [
+      "watch-obBsXjiyJ08"
+    ],
+    "rights": "Not cleared for public redistribution; excluded",
+    "private_beta_only": true
+  },
+  {
+    "file": "previews/yt-p7SLWJzdIj8.jpg",
+    "source": "https://www.youtube.com/watch?v=p7SLWJzdIj8",
+    "resource_ids": [
+      "watch-p7SLWJzdIj8"
+    ],
+    "rights": "Not cleared for public redistribution; excluded",
+    "private_beta_only": true
+  },
+  {
+    "file": "previews/yt-qSDQ3U6Qyaw.jpg",
+    "source": "https://www.youtube.com/watch?v=qSDQ3U6Qyaw",
+    "resource_ids": [
+      "watch-qSDQ3U6Qyaw"
+    ],
+    "rights": "Not cleared for public redistribution; excluded",
+    "private_beta_only": true
+  },
+  {
+    "file": "previews/yt-qrVhV-oRKVA.jpg",
+    "source": "https://www.youtube.com/watch?v=qrVhV-oRKVA",
+    "resource_ids": [
+      "cr_creatorpartners"
+    ],
+    "rights": "Not cleared for public redistribution; excluded",
+    "private_beta_only": true
+  },
+  {
+    "file": "previews/yt-r8jQ9hVA2qs.jpg",
+    "source": "https://www.youtube.com/watch?v=r8jQ9hVA2qs",
+    "resource_ids": [
+      "watch-r8jQ9hVA2qs"
+    ],
+    "rights": "Not cleared for public redistribution; excluded",
+    "private_beta_only": true
+  },
+  {
+    "file": "previews/yt-sg0kQYvTlnc.jpg",
+    "source": "https://www.youtube.com/watch?v=sg0kQYvTlnc",
+    "resource_ids": [
+      "watch-sg0kQYvTlnc"
+    ],
+    "rights": "Not cleared for public redistribution; excluded",
+    "private_beta_only": true
+  },
+  {
+    "file": "previews/yt-sgtIjsRwRWs.jpg",
+    "source": "https://www.youtube.com/watch?v=sgtIjsRwRWs",
+    "resource_ids": [
+      "watch-sgtIjsRwRWs"
+    ],
+    "rights": "Not cleared for public redistribution; excluded",
+    "private_beta_only": true
+  },
+  {
+    "file": "previews/yt-tmeOOL58KLM.jpg",
+    "source": "https://www.youtube.com/watch?v=tmeOOL58KLM",
+    "resource_ids": [
+      "watch-tmeOOL58KLM"
+    ],
+    "rights": "Not cleared for public redistribution; excluded",
+    "private_beta_only": true
+  },
+  {
+    "file": "previews/yt-tta0EOeEm0k.jpg",
+    "source": "https://www.youtube.com/watch?v=tta0EOeEm0k",
+    "resource_ids": [
+      "watch-tta0EOeEm0k"
+    ],
+    "rights": "Not cleared for public redistribution; excluded",
+    "private_beta_only": true
+  },
+  {
+    "file": "previews/yt-uVWmh3ikMnA.jpg",
+    "source": "https://www.youtube.com/watch?v=uVWmh3ikMnA",
+    "resource_ids": [
+      "watch-uVWmh3ikMnA"
+    ],
+    "rights": "Not cleared for public redistribution; excluded",
+    "private_beta_only": true
+  },
+  {
+    "file": "previews/yt-zzhSFobLkYw.jpg",
+    "source": "https://www.youtube.com/watch?v=zzhSFobLkYw",
+    "resource_ids": [
+      "watch-zzhSFobLkYw"
+    ],
+    "rights": "Not cleared for public redistribution; excluded",
+    "private_beta_only": true
+  }
+]

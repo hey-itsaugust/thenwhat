@@ -1,0 +1,2787 @@
+{
+  "resources": {
+    "fr_gd_gcf": {
+      "name": "LearnFree",
+      "title": "Beginning Graphic Design",
+      "url": "https://www.learnfree.org/series/beginning-graphic-design",
+      "type": "Free course",
+      "cost": "Free to read and watch.",
+      "caveat": "Use exercises as practice, not paid-client endorsements.",
+      "checked": "2026-12-30",
+      "verification": "Official page reachable",
+      "domain": "www.learnfree.org"
+    },
+    "fr_gd_color": {
+      "name": "Canva",
+      "title": "Color wheel",
+      "url": "https://www.canva.com/colors/color-wheel/",
+      "type": "Browser tool",
+      "cost": "Free to use.",
+      "caveat": "Check contrast separately and replace paid elements.",
+      "checked": "2026-12-30",
+      "verification": "Official page reachable",
+      "domain": "www.canva.com"
+    },
+    "fr_gd_fonts": {
+      "name": "Google Fonts",
+      "title": "Google Fonts FAQ",
+      "url": "https://fonts.google.com/faq",
+      "type": "License guide",
+      "cost": "Free documentation and open font collection.",
+      "caveat": "Check each font's license and preserve notices where required.",
+      "checked": "2026-12-30",
+      "verification": "Official page reachable",
+      "domain": "fonts.google.com"
+    },
+    "fr_gd_ink": {
+      "name": "Inkscape",
+      "title": "Tutorials",
+      "url": "https://inkscape.org/learn/tutorials/",
+      "type": "Free vector tools & lessons",
+      "cost": "Free open-source desktop tool and tutorials.",
+      "caveat": "Desktop installation; use original artwork and retain editable SVG.",
+      "checked": "2026-12-30",
+      "verification": "Official page reachable",
+      "domain": "inkscape.org"
+    },
+    "fr_gd_gimp": {
+      "name": "GIMP",
+      "title": "Tutorials",
+      "url": "https://www.gimp.org/tutorials/",
+      "type": "Free raster lessons",
+      "cost": "Free official tutorials; GIMP is open source.",
+      "caveat": "Desktop tool; use only images you may edit.",
+      "checked": "2026-12-30",
+      "verification": "Official page reachable",
+      "domain": "www.gimp.org"
+    },
+    "fr_gd_canva": {
+      "name": "Canva",
+      "title": "Red Dynamic Graphic Designer Portfolio Presentation",
+      "url": "https://www.canva.com/templates/EAG3_j3iDkY-red-dynamic-graphic-designer-portfolio-presentation/",
+      "type": "Portfolio presentation template",
+      "cost": "Free template — the exact listing offers Customize free template.",
+      "caveat": "Canva account may be required for editing; use only free assets and confirm export/publishing options. Added premium elements can cost.",
+      "checked": "2026-12-30",
+      "verification": "Official page reachable",
+      "domain": "www.canva.com",
+      "previewLocal": "previews/fr_gd_canva.jpg",
+      "previewSource": "Publisher Open Graph preview, verified exact template listing."
+    },
+    "fr_gd_canva_collection": {
+      "name": "Canva",
+      "title": "Portfolio presentation templates",
+      "url": "https://www.canva.com/presentations/templates/portfolio/",
+      "type": "Template library",
+      "cost": "Free templates available.",
+      "caveat": "Use Free filter and avoid crown/paid assets; publishing/export limits vary.",
+      "checked": "2026-12-30",
+      "verification": "Official page reachable",
+      "domain": "www.canva.com",
+      "previewImage": "https://static.canva.com/static/images/canva_templates_array.jpg",
+      "previewLocal": "previews/fr_gd_canva_collection.jpg"
+    },
+    "fr_gd_mix": {
+      "name": "DESIGNBYMIX",
+      "title": "Ultimate Portfolio Template Pro Edition",
+      "url": "https://designbymix.gumroad.com/l/Ultimate-Portfolio-Template",
+      "type": "Free-at-zero Figma template",
+      "cost": "$0+ listed; enter zero if still offered.",
+      "caveat": "Requires Figma access; confirm template rights and price before using; no redistribution.",
+      "checked": "2026-12-30",
+      "verification": "Creator listing located",
+      "domain": "designbymix.gumroad.com",
+      "previewImage": "https://public-files.gumroad.com/4e7qy7wx9wsp6uj6iwnif84jjz8a",
+      "previewLocal": "previews/fr_gd_mix.jpg"
+    },
+    "fr_gd_offset": {
+      "name": "Bryn Taylor",
+      "title": "Offset Portfolio Framer template",
+      "url": "https://bryntaylor.gumroad.com/l/offset-framer-template",
+      "type": "Free-at-zero website template",
+      "cost": "$0+ listed; enter zero if still offered.",
+      "caveat": "Framer account needed; free subdomain may suffice; custom domains and some features can cost.",
+      "checked": "2026-12-30",
+      "verification": "Creator listing located",
+      "domain": "bryntaylor.gumroad.com",
+      "previewImage": "https://public-files.gumroad.com/ynlh4iktrn34xaqyjnwsa325si4z",
+      "previewLocal": "previews/fr_gd_offset.jpg"
+    },
+    "fr_gd_format": {
+      "name": "Bryn Taylor",
+      "title": "Format Portfolio Framer template",
+      "url": "https://bryntaylor.gumroad.com/l/format-framer-template",
+      "type": "Free-at-zero portfolio website",
+      "cost": "$0+ listed; enter zero if still offered.",
+      "caveat": "Framer account needed; custom domain/features may cost. Verify template and hosting terms.",
+      "checked": "2026-12-30",
+      "verification": "Creator listing located",
+      "domain": "bryntaylor.gumroad.com",
+      "previewImage": "https://public-files.gumroad.com/qyjfyl79byy3qpt59t7vtn48ywa3",
+      "previewLocal": "previews/fr_gd_format.jpg"
+    },
+    "fr_gd_behance": {
+      "name": "Behance",
+      "title": "Guide: Create & Publish A Project",
+      "url": "https://help.behance.net/hc/en-us/articles/204483684-Guide-Create-Publish-A-Project",
+      "type": "Portfolio publishing guide",
+      "cost": "Free documentation; publishing may require an account.",
+      "caveat": "Do not publish confidential work; check media and account rules.",
+      "checked": "2026-12-30",
+      "verification": "Official source located",
+      "domain": "help.behance.net"
+    },
+    "fr_ux_penpot": {
+      "name": "Penpot",
+      "title": "User guide",
+      "url": "https://help.penpot.app/user-guide/",
+      "type": "Open-source design guide",
+      "cost": "Free official documentation.",
+      "caveat": "Hosted service terms may vary; local/self-hosted setup is optional.",
+      "checked": "2026-12-30",
+      "verification": "Official page reachable",
+      "domain": "help.penpot.app"
+    },
+    "fr_ux_gov": {
+      "name": "GOV.UK Service Manual",
+      "title": "Plan user research for your service",
+      "url": "https://www.gov.uk/service-manual/user-research/plan-user-research-for-your-service",
+      "type": "Research guide",
+      "cost": "Free public guidance.",
+      "caveat": "Adapt general methods to your project; never collect participant data without consent.",
+      "checked": "2026-12-30",
+      "verification": "Official page reachable",
+      "domain": "www.gov.uk"
+    },
+    "fr_ux_w3": {
+      "name": "W3C",
+      "title": "WAI Easy Checks",
+      "url": "https://www.w3.org/WAI/test-evaluate/preliminary/",
+      "type": "Accessibility checklist",
+      "cost": "Free public guidance.",
+      "caveat": "A first review is not a complete accessibility audit.",
+      "checked": "2026-12-30",
+      "verification": "Official source located",
+      "domain": "www.w3.org"
+    },
+    "fr_ux_ali": {
+      "name": "Malik Ali",
+      "title": "Free UX/UI Design Portfolio",
+      "url": "https://teamuxd.gumroad.com/l/attbm",
+      "type": "Figma portfolio template",
+      "cost": "$0+ listed; enter zero if still offered.",
+      "caveat": "Review usage rights; Figma account or an appropriate editor required.",
+      "checked": "2026-12-30",
+      "verification": "Creator listing located",
+      "domain": "teamuxd.gumroad.com",
+      "previewImage": "https://public-files.gumroad.com/dtyh42lqc3zsug24fkugedkws89m",
+      "previewLocal": "previews/fr_ux_ali.jpg"
+    },
+    "fr_ux_velia": {
+      "name": "Framer Marketplace",
+      "title": "Velia designer portfolio",
+      "url": "https://www.framer.com/marketplace/templates/velia/",
+      "type": "Free portfolio website template",
+      "cost": "Free remix; publish on a free Framer subdomain.",
+      "caveat": "Custom domain/site features can need paid hosting; replace demo work.",
+      "checked": "2026-12-30",
+      "verification": "Creator listing located",
+      "domain": "www.framer.com",
+      "previewImage": "https://y4pdgnepgswqffpt.public.blob.vercel-storage.com/media/16d21852-c42a-46a9-9795-1c1c3809753e/01a1c03f-08ce-754a-afbf-c4d405942fe1.jpg",
+      "previewLocal": "previews/fr_ux_velia.jpg"
+    },
+    "fr_ux_figma": {
+      "name": "Figma",
+      "title": "Guide to prototyping in Figma",
+      "url": "https://help.figma.com/hc/en-us/articles/360040314193-Guide-to-prototyping-in-Figma",
+      "type": "Prototype guide",
+      "cost": "Free official documentation.",
+      "caveat": "Figma Starter usage limits apply.",
+      "checked": "2026-12-30",
+      "verification": "Official page reachable",
+      "domain": "help.figma.com"
+    },
+    "fr_ux_contrast": {
+      "name": "WebAIM",
+      "title": "Color Contrast Checker",
+      "url": "https://webaim.org/resources/contrastchecker/",
+      "type": "Browser accessibility tool",
+      "cost": "Free.",
+      "caveat": "Contrast is just one part of accessible design; test keyboard use too.",
+      "checked": "2026-12-30",
+      "verification": "Official page reachable",
+      "domain": "webaim.org"
+    },
+    "fr_write_plain": {
+      "name": "Digital.gov",
+      "title": "Plain language guide series",
+      "url": "https://digital.gov/guides/plain-language",
+      "type": "Writing guide",
+      "cost": "Free public education.",
+      "caveat": "Adapt general writing principles to the intended audience.",
+      "checked": "2026-12-30",
+      "verification": "Official page reachable",
+      "domain": "digital.gov"
+    },
+    "fr_write_google": {
+      "name": "Google Technical Writing",
+      "title": "Technical Writing One",
+      "url": "https://developers.google.com/tech-writing/one",
+      "type": "Free course",
+      "cost": "Free lessons and practice.",
+      "caveat": "Software-documentation focused; external instruction isn't required for exercises.",
+      "checked": "2026-12-30",
+      "verification": "Official page reachable",
+      "domain": "developers.google.com"
+    },
+    "fr_write_purdue": {
+      "name": "Purdue OWL",
+      "title": "Organizing your argument",
+      "url": "https://owl.purdue.edu/owl/general_writing/academic_writing/establishing_arguments/organizing_your_argument.html",
+      "type": "Writing guide",
+      "cost": "Free academic writing guidance.",
+      "caveat": "Adapt to client context; cite sources and do not copy sample writing.",
+      "checked": "2026-12-30",
+      "verification": "Official page reachable",
+      "domain": "owl.purdue.edu"
+    },
+    "fr_write_googlewords": {
+      "name": "Google Technical Writing",
+      "title": "Words",
+      "url": "https://developers.google.com/tech-writing/one/words",
+      "type": "Writing exercise",
+      "cost": "Free lesson.",
+      "caveat": "Use on your own text.",
+      "checked": "2026-12-30",
+      "verification": "Official page reachable",
+      "domain": "developers.google.com"
+    },
+    "fr_write_mail": {
+      "name": "Mailchimp",
+      "title": "Voice and tone",
+      "url": "https://styleguide.mailchimp.com/voice-and-tone/",
+      "type": "Editorial style guide",
+      "cost": "Free public guide.",
+      "caveat": "Use as a reference; develop your own client-specific voice.",
+      "checked": "2026-12-30",
+      "verification": "Official page reachable",
+      "domain": "styleguide.mailchimp.com"
+    },
+    "fr_write_hub": {
+      "name": "HubSpot Academy",
+      "title": "Content Marketing Certification Course",
+      "url": "https://academy.hubspot.com/courses/content-marketing",
+      "type": "Free course",
+      "cost": "Free course; an account is generally needed.",
+      "caveat": "Course is provider-led; certificate and access terms may vary.",
+      "checked": "2026-12-30",
+      "verification": "Official page reachable",
+      "domain": "academy.hubspot.com"
+    },
+    "fr_write_clara": {
+      "name": "Framer Marketplace",
+      "title": "Clara Penn copywriter portfolio",
+      "url": "https://www.framer.com/marketplace/templates/clara-penn/",
+      "type": "Free copywriter portfolio website",
+      "cost": "Free template remix.",
+      "caveat": "Framer account needed; paid custom domains and features optional; mark speculative samples.",
+      "checked": "2026-12-30",
+      "verification": "Creator listing located",
+      "domain": "www.framer.com",
+      "previewImage": "https://y4pdgnepgswqffpt.public.blob.vercel-storage.com/media/98c2b14e-9e6a-43b8-bf28-cec696c22e3e/01a2ac6f-dc55-71f7-9377-550800b5e900.jpg",
+      "previewLocal": "previews/fr_write_clara.jpg"
+    },
+    "fr_write_notion": {
+      "name": "sit talk design",
+      "title": "Free Personal Portfolio",
+      "url": "https://sittalkdesign.gumroad.com/l/thenotionfolio01",
+      "type": "Free-at-zero Notion portfolio",
+      "cost": "Free/$0+ listed; verify checkout.",
+      "caveat": "Notion account needed to duplicate. Remove placeholder examples and private information.",
+      "checked": "2026-12-30",
+      "verification": "Creator listing located",
+      "domain": "sittalkdesign.gumroad.com",
+      "previewImage": "https://public-files.gumroad.com/7fj671k4f10h76iuqb1hh0k2q9ex",
+      "previewLocal": "previews/fr_write_notion.jpg"
+    },
+    "fr_write_story": {
+      "name": "HTML5 UP",
+      "title": "Story one-page website",
+      "url": "https://html5up.net/story",
+      "type": "Free HTML portfolio template",
+      "cost": "Free under CC BY 3.0.",
+      "caveat": "Keep attribution; replace all demo assets; hosting/custom domain can cost.",
+      "checked": "2026-12-30",
+      "verification": "Official page reachable",
+      "domain": "html5up.net"
+    },
+    "fr_write_hem": {
+      "name": "Hemingway Editor",
+      "title": "Hemingway Editor",
+      "url": "https://hemingwayapp.com/",
+      "type": "Writing tool",
+      "cost": "Free web readability editor; paid features optional.",
+      "caveat": "Use non-confidential text; readability scores are not truth or style guarantees.",
+      "checked": "2026-12-30",
+      "verification": "Official page reachable",
+      "domain": "hemingwayapp.com"
+    },
+    "fr_video_bm": {
+      "name": "Blackmagic Design",
+      "title": "DaVinci Resolve training",
+      "url": "https://www.blackmagicdesign.com/products/davinciresolve/training",
+      "type": "Training with project files",
+      "cost": "Free official videos and downloadable training materials.",
+      "caveat": "Resolve has a free edition; Studio-only features and hardware requirements may differ.",
+      "checked": "2026-12-30",
+      "verification": "Official page reachable",
+      "domain": "www.blackmagicdesign.com"
+    },
+    "fr_video_kden": {
+      "name": "Kdenlive",
+      "title": "User manual",
+      "url": "https://docs.kdenlive.org/en/",
+      "type": "Open-source editor guide",
+      "cost": "Free official docs and open-source desktop editor.",
+      "caveat": "Install the editor; performance depends on device and codec.",
+      "checked": "2026-12-30",
+      "verification": "Official page reachable",
+      "domain": "docs.kdenlive.org"
+    },
+    "fr_video_shot": {
+      "name": "Shotcut",
+      "title": "Video tutorials",
+      "url": "https://shotcut.org/tutorials/",
+      "type": "Free tutorials",
+      "cost": "Free open-source editor and tutorials.",
+      "caveat": "Desktop; check codec and hardware support.",
+      "checked": "2026-12-30",
+      "verification": "Official page reachable",
+      "domain": "shotcut.org"
+    },
+    "fr_video_obs": {
+      "name": "OBS Studio",
+      "title": "Quick Start Guide",
+      "url": "https://obsproject.com/kb/quick-start-guide",
+      "type": "Recording guide",
+      "cost": "Free documentation and recorder.",
+      "caveat": "Record content you control; desktop setup.",
+      "checked": "2026-12-30",
+      "verification": "Official page reachable",
+      "domain": "obsproject.com"
+    },
+    "fr_video_picture": {
+      "name": "Framer Marketplace",
+      "title": "Picturelock video editor portfolio",
+      "url": "https://www.framer.com/marketplace/templates/picturelock/",
+      "type": "Free video portfolio template",
+      "cost": "Free template for personal and client use.",
+      "caveat": "Framer free subdomain may suffice; custom domain and some media features can cost.",
+      "checked": "2026-12-30",
+      "verification": "Creator listing located",
+      "domain": "www.framer.com",
+      "previewImage": "https://y4pdgnepgswqffpt.public.blob.vercel-storage.com/media/98c2b14e-9e6a-43b8-bf28-cec696c22e3e/01a2abbe-bb25-700f-a1d8-0320d749fef0.jpg",
+      "previewLocal": "previews/fr_video_picture.jpg"
+    },
+    "fr_video_frayme": {
+      "name": "Framer Marketplace",
+      "title": "Frayme film portfolio",
+      "url": "https://www.framer.com/marketplace/templates/frayme/",
+      "type": "Free film portfolio template",
+      "cost": "Free template remix.",
+      "caveat": "Publishing features depend on plan; show only clips you have permission to display.",
+      "checked": "2026-12-30",
+      "verification": "Creator listing located",
+      "domain": "www.framer.com",
+      "previewImage": "https://y4pdgnepgswqffpt.public.blob.vercel-storage.com/media/f58ad3ab-82e2-41dd-958e-94a329e53007/01a1a68d-bf95-751a-9e35-f22fcbf8faf1.jpg",
+      "previewLocal": "previews/fr_video_frayme.jpg"
+    },
+    "fr_video_pex": {
+      "name": "Pexels",
+      "title": "License",
+      "url": "https://www.pexels.com/license/",
+      "type": "Stock media license",
+      "cost": "Free stock photos/videos subject to license.",
+      "caveat": "Restrictions on resale, endorsement, recognizable people and redistribution; inspect license.",
+      "checked": "2026-12-30",
+      "verification": "Official source located",
+      "domain": "www.pexels.com"
+    },
+    "fr_video_captions": {
+      "name": "W3C",
+      "title": "Understanding Success Criterion 1.2.2: Captions (Prerecorded)",
+      "url": "https://www.w3.org/WAI/WCAG22/Understanding/captions-prerecorded",
+      "type": "Accessibility guide",
+      "cost": "Free public documentation.",
+      "caveat": "Review caption accuracy manually; do not copy protected media.",
+      "checked": "2026-12-30",
+      "verification": "Official source located",
+      "domain": "www.w3.org"
+    },
+    "fr_web_mdn": {
+      "name": "MDN",
+      "title": "Learn web development",
+      "url": "https://developer.mozilla.org/en-US/docs/Learn_web_development",
+      "type": "Free curriculum",
+      "cost": "Free official documentation.",
+      "caveat": "Local browser and editor useful; requires practice.",
+      "checked": "2026-12-30",
+      "verification": "Official page reachable",
+      "domain": "developer.mozilla.org"
+    },
+    "fr_web_pages": {
+      "name": "GitHub",
+      "title": "GitHub Pages quickstart",
+      "url": "https://docs.github.com/en/pages/quickstart",
+      "type": "Hosting guide",
+      "cost": "Free for supported public repositories.",
+      "caveat": "Usage rules and limits apply; never publish client secrets.",
+      "checked": "2026-12-30",
+      "verification": "Official page reachable",
+      "domain": "docs.github.com"
+    },
+    "fr_web_repo": {
+      "name": "Ryan Fitzgerald",
+      "title": "Devportfolio Astro template",
+      "url": "https://github.com/RyanFitzgerald/devportfolio",
+      "type": "Open-source developer portfolio",
+      "cost": "Free MIT-licensed template.",
+      "caveat": "Retain license notices; requires Node/Astro setup; replace sample claims.",
+      "checked": "2026-12-30",
+      "verification": "Creator listing located",
+      "domain": "github.com",
+      "previewImage": "https://opengraph.githubassets.com/5d4fbb736c7719065ed94e9851533e96906c32c7169032ff954a65c707bce878/RyanFitzgerald/devportfolio",
+      "previewLocal": "previews/fr_web_repo.jpg"
+    },
+    "fr_web_prologue": {
+      "name": "HTML5 UP",
+      "title": "Prologue HTML portfolio",
+      "url": "https://html5up.net/prologue",
+      "type": "Free HTML template",
+      "cost": "Free CC BY 3.0 template.",
+      "caveat": "Retain credit; use own images; hosting and domain separate.",
+      "checked": "2026-12-30",
+      "verification": "Official page reachable",
+      "domain": "html5up.net",
+      "previewImage": "https://html5up.net/uploads/cards/prologue.jpg",
+      "previewLocal": "previews/fr_web_prologue.jpg"
+    },
+    "fr_web_license": {
+      "name": "HTML5 UP",
+      "title": "Template license",
+      "url": "https://html5up.net/license",
+      "type": "License terms",
+      "cost": "Free for personal and commercial use under attribution.",
+      "caveat": "Retain required credit; separate photo/font licenses may apply.",
+      "checked": "2026-12-30",
+      "verification": "Official page reachable",
+      "domain": "html5up.net"
+    },
+    "fr_web_w3": {
+      "name": "W3C",
+      "title": "HTML validator",
+      "url": "https://validator.w3.org/",
+      "type": "Quality tool",
+      "cost": "Free web validator.",
+      "caveat": "Not a full accessibility or security test.",
+      "checked": "2026-12-30",
+      "verification": "Official source located",
+      "domain": "validator.w3.org"
+    },
+    "fr_web_lighthouse": {
+      "name": "Chrome Developers",
+      "title": "Lighthouse overview",
+      "url": "https://developer.chrome.com/docs/lighthouse/overview",
+      "type": "Performance & quality guide",
+      "cost": "Free Chrome DevTools tool/docs.",
+      "caveat": "Results vary with environment; inspect real pages and changes.",
+      "checked": "2026-12-30",
+      "verification": "Official page reachable",
+      "domain": "developer.chrome.com"
+    },
+    "fr_web_netlify": {
+      "name": "Netlify",
+      "title": "Create deploys",
+      "url": "https://docs.netlify.com/deploy/create-deploys/",
+      "type": "Hosting guide",
+      "cost": "Free docs; a free hosting plan may be available.",
+      "caveat": "Check current usage/plan limits; don't promise production hosting free forever.",
+      "checked": "2026-12-30",
+      "verification": "Official page reachable",
+      "domain": "docs.netlify.com"
+    },
+    "fr_web_access": {
+      "name": "MDN",
+      "title": "Accessibility fundamentals",
+      "url": "https://developer.mozilla.org/en-US/docs/Learn_web_development/Core/Accessibility",
+      "type": "Accessibility learning",
+      "cost": "Free documentation.",
+      "caveat": "Practice with keyboard and screen reader; automated tests alone insufficient.",
+      "checked": "2026-12-30",
+      "verification": "Official page reachable",
+      "domain": "developer.mozilla.org"
+    },
+    "fr_market_google": {
+      "name": "Google",
+      "title": "SEO Starter Guide",
+      "url": "https://developers.google.com/search/docs/fundamentals/seo-starter-guide",
+      "type": "Marketing guide",
+      "cost": "Free documentation.",
+      "caveat": "No ranking guarantee; avoid deceptive link schemes and spam.",
+      "checked": "2026-12-30",
+      "verification": "Official page reachable",
+      "domain": "developers.google.com"
+    },
+    "fr_market_analytics": {
+      "name": "Google",
+      "title": "Google Analytics demo account",
+      "url": "https://support.google.com/analytics/answer/6367342",
+      "type": "Practice dataset",
+      "cost": "Free demo access with a Google account.",
+      "caveat": "Demo metrics do not prove your own results; avoid copying personal data.",
+      "checked": "2026-12-30",
+      "verification": "Official page reachable",
+      "domain": "support.google.com"
+    },
+    "fr_market_hub": {
+      "name": "HubSpot Academy",
+      "title": "Digital Marketing Certification",
+      "url": "https://academy.hubspot.com/courses/digital-marketing",
+      "type": "Free marketing course",
+      "cost": "Free course; account needed.",
+      "caveat": "Provider-led; certificate terms may change.",
+      "checked": "2026-12-30",
+      "verification": "Official page reachable",
+      "domain": "academy.hubspot.com"
+    },
+    "fr_market_social": {
+      "name": "HubSpot Academy",
+      "title": "Social Media Marketing Certification",
+      "url": "https://academy.hubspot.com/courses/social-media",
+      "type": "Free marketing course",
+      "cost": "Free course; account needed.",
+      "caveat": "Use concepts across channels; no earning/reach guarantee.",
+      "checked": "2026-12-30",
+      "verification": "Official page reachable",
+      "domain": "academy.hubspot.com"
+    },
+    "fr_market_search": {
+      "name": "Google",
+      "title": "Search Console getting started",
+      "url": "https://support.google.com/webmasters/answer/9128668",
+      "type": "SEO reporting guide",
+      "cost": "Free service and documentation.",
+      "caveat": "Verify property ownership before using real data; permissions required.",
+      "checked": "2026-12-30",
+      "verification": "Official page reachable",
+      "domain": "support.google.com"
+    },
+    "fr_market_canva": {
+      "name": "Canva",
+      "title": "Black and Grey Minimalist Digital Marketing Portfolio Presentation",
+      "url": "https://www.canva.com/templates/EAGl_Hr633g-black-and-grey-minimalist-digital-marketing-portfolio-presentation/",
+      "type": "Marketing portfolio presentation",
+      "cost": "Free template — the exact listing offers Customize free template.",
+      "caveat": "Canva account may be required for editing; use only free assets and confirm export/publishing options. Added premium elements can cost.",
+      "checked": "2026-12-30",
+      "verification": "Official page reachable",
+      "domain": "www.canva.com",
+      "previewLocal": "previews/fr_market_canva.jpg",
+      "previewSource": "Publisher-provided Open Graph preview, exact source listing."
+    },
+    "fr_market_ads": {
+      "name": "Google Skillshop",
+      "title": "Google tools online training",
+      "url": "https://skillshop.withgoogle.com/",
+      "type": "Free training",
+      "cost": "Free training; account may be needed.",
+      "caveat": "Running campaigns costs money; use learning materials and simulations first.",
+      "checked": "2026-12-30",
+      "verification": "Official source located",
+      "domain": "skillshop.withgoogle.com"
+    },
+    "fr_market_trends": {
+      "name": "Google Trends",
+      "title": "Compare Trends search terms",
+      "url": "https://support.google.com/trends/answer/4359550",
+      "type": "Market research guide",
+      "cost": "Free public research tool and guide.",
+      "caveat": "Relative interest, not actual volume or guaranteed demand.",
+      "checked": "2026-12-30",
+      "verification": "Official page reachable",
+      "domain": "support.google.com"
+    },
+    "fr_market_framer": {
+      "name": "Framer Marketplace",
+      "title": "Freelancefolio portfolio",
+      "url": "https://www.framer.com/marketplace/templates/freelancefolio/",
+      "type": "Free website portfolio",
+      "cost": "Free template remix.",
+      "caveat": "Publishing on a custom domain can cost; replace fictional demo clients with honest work.",
+      "checked": "2026-12-30",
+      "verification": "Creator listing located",
+      "domain": "www.framer.com",
+      "previewImage": "https://y4pdgnepgswqffpt.public.blob.vercel-storage.com/media/5455d8ff-947f-4b55-81e7-6ef0d748241f/01a0e9b7-6921-777d-981e-93aaab2bb76c.png",
+      "previewLocal": "previews/fr_market_framer.jpg"
+    },
+    "fr_va_sheets": {
+      "name": "Google Workspace",
+      "title": "Sheets training and help",
+      "url": "https://support.google.com/a/users/answer/9282959",
+      "type": "Spreadsheet guide",
+      "cost": "Free training; Sheets available to personal Google accounts.",
+      "caveat": "Use dummy data during practice; client data permissions and storage matter.",
+      "checked": "2026-12-30",
+      "verification": "Official page reachable",
+      "domain": "support.google.com"
+    },
+    "fr_va_docs": {
+      "name": "Google Workspace",
+      "title": "Docs training and help",
+      "url": "https://support.google.com/a/users/answer/9282664",
+      "type": "Documentation guide",
+      "cost": "Free training.",
+      "caveat": "Google account required for editing; don't expose client access.",
+      "checked": "2026-12-30",
+      "verification": "Official page reachable",
+      "domain": "support.google.com"
+    },
+    "fr_va_calendar": {
+      "name": "Google Workspace",
+      "title": "Calendar training and help",
+      "url": "https://support.google.com/a/users/answer/9247501",
+      "type": "Organization guide",
+      "cost": "Free training.",
+      "caveat": "Google account needed for live calendars; use dummy calendar for practice.",
+      "checked": "2026-12-30",
+      "verification": "Official page reachable",
+      "domain": "support.google.com"
+    },
+    "fr_va_trello": {
+      "name": "Atlassian",
+      "title": "Trello guide",
+      "url": "https://trello.com/guide",
+      "type": "Project organization guide",
+      "cost": "Free public guide; free entry plan may suffice for practice.",
+      "caveat": "Plan limits vary; don't upload client data without permission.",
+      "checked": "2026-12-30",
+      "verification": "Official page reachable",
+      "domain": "trello.com"
+    },
+    "fr_va_crm": {
+      "name": "Notion Marketplace",
+      "title": "Freelancer CRM — Clients, Projects & Invoices",
+      "url": "https://www.notion.com/templates/solo-freelancer-crm",
+      "type": "Free client workspace template",
+      "cost": "Free template; works on Notion free tier as listed.",
+      "caveat": "Use dummy data first; duplicate to own account. Do not add sensitive client data without authorization.",
+      "checked": "2026-12-30",
+      "verification": "Creator listing located",
+      "domain": "www.notion.com"
+    },
+    "fr_va_book": {
+      "name": "Notion Marketplace",
+      "title": "Freelancer Client Book",
+      "url": "https://www.notion.com/templates/freelancer-client-book",
+      "type": "Free client project tracker",
+      "cost": "Free template listing.",
+      "caveat": "Requires Notion account; verify only necessary fields and permissions.",
+      "checked": "2026-12-30",
+      "verification": "Official page reachable",
+      "domain": "www.notion.com"
+    },
+    "fr_va_lite": {
+      "name": "Notion Marketplace",
+      "title": "Freelancer CRM Lite",
+      "url": "https://www.notion.com/templates/freelancer-crm-lite",
+      "type": "Free client and task CRM",
+      "cost": "Free basic template per listing.",
+      "caveat": "Extras may be paid; use free version, not upsell. Test with dummy data.",
+      "checked": "2026-12-30",
+      "verification": "Official page reachable",
+      "domain": "www.notion.com"
+    },
+    "fr_va_sops": {
+      "name": "Atlassian",
+      "title": "Project plan template",
+      "url": "https://www.atlassian.com/software/confluence/templates/project-plan",
+      "type": "Free project planning guide/template",
+      "cost": "Free public template description; account/plan for use may vary.",
+      "caveat": "You can reproduce an original plan locally rather than purchasing anything.",
+      "checked": "2026-12-30",
+      "verification": "Official page reachable",
+      "domain": "www.atlassian.com"
+    },
+    "fr_photo_dark": {
+      "name": "Darktable",
+      "title": "Darktable user manual",
+      "url": "https://docs.darktable.org/usermanual/development/en/",
+      "type": "Free photo editor lessons",
+      "cost": "Free docs and open-source desktop editor.",
+      "caveat": "Use a supported camera format and non-sensitive sample images.",
+      "checked": "2026-12-30",
+      "verification": "Official page reachable",
+      "domain": "docs.darktable.org"
+    },
+    "fr_photo_krita": {
+      "name": "Krita",
+      "title": "User manual",
+      "url": "https://docs.krita.org/en/user_manual.html",
+      "type": "Illustration lessons",
+      "cost": "Free documentation and open-source desktop tool.",
+      "caveat": "Plan work in layers; rights for brushes/assets may differ.",
+      "checked": "2026-12-30",
+      "verification": "Official page reachable",
+      "domain": "docs.krita.org"
+    },
+    "fr_photo_canva": {
+      "name": "Canva",
+      "title": "White Minimalist Photography Portfolio Presentation",
+      "url": "https://www.canva.com/templates/EAG4Fr-k3mo-white-minimalist-photography-portfolio-presentation/",
+      "type": "Photography portfolio presentation",
+      "cost": "Free template — the exact listing offers Customize free template.",
+      "caveat": "Canva account may be required for editing; use only free assets and confirm export/publishing options. Added premium elements can cost.",
+      "checked": "2026-12-30",
+      "verification": "Official page reachable",
+      "domain": "www.canva.com",
+      "previewLocal": "previews/fr_photo_canva.jpg",
+      "previewSource": "Publisher-provided Open Graph preview, exact source listing."
+    },
+    "fr_photo_parallel": {
+      "name": "HTML5 UP",
+      "title": "Parallelism photo gallery template",
+      "url": "https://html5up.net/parallelism",
+      "type": "Free responsive photo portfolio",
+      "cost": "Free CC BY 3.0 template.",
+      "caveat": "Retain attribution, replace demo images, hosting not included.",
+      "checked": "2026-12-30",
+      "verification": "Official page reachable",
+      "domain": "html5up.net",
+      "previewImage": "https://html5up.net/uploads/cards/parallelism.jpg",
+      "previewLocal": "previews/fr_photo_parallel.jpg"
+    },
+    "fr_photo_carme": {
+      "name": "Framer Marketplace",
+      "title": "Carme photography portfolio",
+      "url": "https://www.framer.com/marketplace/templates/carme/",
+      "type": "Free website portfolio",
+      "cost": "Free template remix.",
+      "caveat": "Framer account required; custom domains and premium features can cost.",
+      "checked": "2026-12-30",
+      "verification": "Creator listing located",
+      "domain": "www.framer.com",
+      "previewImage": "https://y4pdgnepgswqffpt.public.blob.vercel-storage.com/media/e65fcf18-f12c-4041-a61f-39aeaf84f11e/01a0e286-a441-748d-b312-ce34876e1a4b.png",
+      "previewLocal": "previews/fr_photo_carme.jpg"
+    },
+    "fr_photo_unsplash": {
+      "name": "Unsplash",
+      "title": "License",
+      "url": "https://unsplash.com/license",
+      "type": "Stock photography license",
+      "cost": "Free images under Unsplash license.",
+      "caveat": "Restrictions on competing services/resale; third-party releases may be needed.",
+      "checked": "2026-12-30",
+      "verification": "Official source located",
+      "domain": "unsplash.com"
+    },
+    "fr_photo_openverse": {
+      "name": "Openverse",
+      "title": "About Openverse",
+      "url": "https://openverse.org/about",
+      "type": "Open media search",
+      "cost": "Free search.",
+      "caveat": "Inspect original license, attribution and release rights; search result isn't itself permission.",
+      "checked": "2026-12-30",
+      "verification": "Official source located",
+      "domain": "openverse.org"
+    },
+    "fr_photo_cc": {
+      "name": "Creative Commons",
+      "title": "Sharing Openly, Sharing Globally — CC licenses",
+      "url": "https://creativecommons.org/cc-licenses/",
+      "type": "License guide",
+      "cost": "Free public guidance.",
+      "caveat": "Verify commercial-use and attribution terms per asset.",
+      "checked": "2026-12-30",
+      "verification": "Official page reachable",
+      "domain": "creativecommons.org"
+    },
+    "fr_client_upwork": {
+      "name": "Upwork",
+      "title": "How to get clients as a freelancer",
+      "url": "https://www.upwork.com/resources/how-to-get-clients-as-a-freelancer",
+      "type": "Client acquisition guide",
+      "cost": "Free reading.",
+      "caveat": "Provider-led marketing; proposals and fees may incur costs; no earnings guarantee.",
+      "checked": "2026-12-30",
+      "verification": "Official page reachable",
+      "domain": "www.upwork.com"
+    },
+    "fr_client_proposal": {
+      "name": "Upwork",
+      "title": "How to submit a proposal",
+      "url": "https://support.upwork.com/hc/en-us/articles/211062998-How-to-submit-a-proposal-on-Upwork",
+      "type": "Marketplace help",
+      "cost": "Free public documentation.",
+      "caveat": "Connects can cost, and rules on off-platform contact apply.",
+      "checked": "2026-12-30",
+      "verification": "Official page reachable",
+      "domain": "support.upwork.com"
+    },
+    "fr_client_fiverr": {
+      "name": "Fiverr",
+      "title": "Creating a Gig",
+      "url": "https://help.fiverr.com/hc/en-us/articles/360010451397-Creating-a-Gig",
+      "type": "Marketplace guide",
+      "cost": "Free public documentation.",
+      "caveat": "Eligibility, fee and account rules apply; no work guaranteed.",
+      "checked": "2026-12-30",
+      "verification": "Official page reachable",
+      "domain": "help.fiverr.com"
+    },
+    "fr_client_fiverr_rules": {
+      "name": "Fiverr",
+      "title": "Requirements and guidelines for your Gig",
+      "url": "https://help.fiverr.com/hc/en-us/articles/360011421218-Requirements-and-guidelines-for-your-Gig",
+      "type": "Marketplace guide",
+      "cost": "Free public documentation.",
+      "caveat": "Follow platform communication, identity and listing rules.",
+      "checked": "2026-12-30",
+      "verification": "Official page reachable",
+      "domain": "help.fiverr.com"
+    },
+    "fr_client_scams": {
+      "name": "FTC",
+      "title": "How to avoid a side hustle scam",
+      "url": "https://consumer.ftc.gov/consumer-alerts/2026/02/how-avoid-side-hustle-scam",
+      "type": "Consumer safety guide",
+      "cost": "Free official US consumer education.",
+      "caveat": "General red flags useful elsewhere; use local official reporting channels.",
+      "checked": "2026-12-30",
+      "verification": "Official page reachable",
+      "domain": "consumer.ftc.gov"
+    },
+    "fr_client_price": {
+      "name": "Upwork",
+      "title": "How to estimate fixed-price projects",
+      "url": "https://www.upwork.com/resources/how-to-estimate-fixed-price-projects",
+      "type": "Pricing education",
+      "cost": "Free guide.",
+      "caveat": "No market-rate or income promises; use only as a planning framework.",
+      "checked": "2026-12-30",
+      "verification": "Official page reachable",
+      "domain": "www.upwork.com"
+    },
+    "fr_client_fee": {
+      "name": "Upwork",
+      "title": "Freelancer Service Fee",
+      "url": "https://support.upwork.com/hc/en-us/articles/211062538-Learn-about-the-Freelancer-Service-Fee",
+      "type": "Fee documentation",
+      "cost": "Free reading.",
+      "caveat": "Service fees and terms change; verify before quoting.",
+      "checked": "2026-12-30",
+      "verification": "Official page reachable",
+      "domain": "support.upwork.com"
+    },
+    "fr_client_protect": {
+      "name": "Upwork",
+      "title": "How Upwork protects your payments",
+      "url": "https://support.upwork.com/hc/en-us/articles/211062568-How-Upwork-protects-your-payments",
+      "type": "Payment protection guide",
+      "cost": "Free reading; platform fees apply to actual contracts.",
+      "caveat": "Coverage is conditional; follow funded milestone and time-tracking rules.",
+      "checked": "2026-12-30",
+      "verification": "Official page reachable",
+      "domain": "support.upwork.com"
+    },
+    "fr_client_order": {
+      "name": "Fiverr",
+      "title": "A freelancer's guide to the Fiverr order process",
+      "url": "https://help.fiverr.com/hc/en-us/articles/360010639617-A-freelancer-s-guide-to-the-Fiverr-order-process",
+      "type": "Order delivery guide",
+      "cost": "Free public documentation.",
+      "caveat": "Current platform terms, review windows and fees apply.",
+      "checked": "2026-12-30",
+      "verification": "Official page reachable",
+      "domain": "help.fiverr.com"
+    },
+    "fr_client_rate": {
+      "name": "Upwork",
+      "title": "Hourly rates by skill and experience",
+      "url": "https://www.upwork.com/resources/upwork-hourly-rates/",
+      "type": "Rate education",
+      "cost": "Free reading.",
+      "caveat": "Broad examples are not a guaranteed rate or income; make your own estimates.",
+      "checked": "2026-12-30",
+      "verification": "Official page reachable",
+      "domain": "www.upwork.com"
+    },
+    "fr_client_ftc": {
+      "name": "FTC",
+      "title": "How to spot and avoid task scams",
+      "url": "https://consumer.ftc.gov/consumer-alerts/2025/08/how-spot-avoid-task-scams",
+      "type": "Scam education",
+      "cost": "Free official resource.",
+      "caveat": "US resource; do not pay upfront to unlock fictitious earnings.",
+      "checked": "2026-12-30",
+      "verification": "Official page reachable",
+      "domain": "consumer.ftc.gov"
+    },
+    "fr_client_ledger": {
+      "name": "Notion Marketplace",
+      "title": "Freelancer Client & Invoice Ledger",
+      "url": "https://www.notion.com/templates/freelancer-client-invoice-ledger",
+      "type": "Invoice/CRM template",
+      "cost": "Works on free Notion plan according to listing.",
+      "caveat": "Confirm listed price before duplication; free plan does not prove template is free. Personal or single-business license.",
+      "checked": "2026-12-30",
+      "verification": "Creator listing located",
+      "domain": "www.notion.com"
+    },
+    "fr_client_zen": {
+      "name": "Notion Marketplace",
+      "title": "Freelance CRM & Invoice Tracker",
+      "url": "https://www.notion.com/templates/freelance-crm-invoice-tracker",
+      "type": "Free-at-zero invoice tracker",
+      "cost": "Marketplace listing says type $0 for free download.",
+      "caveat": "No billing or payment processing by itself; keep personal data minimal.",
+      "checked": "2026-12-30",
+      "verification": "Official page reachable",
+      "domain": "www.notion.com"
+    },
+    "fr_client_wave": {
+      "name": "Wave",
+      "title": "Free invoice templates",
+      "url": "https://www.waveapps.com/invoice-templates",
+      "type": "Invoice template library",
+      "cost": "Free downloadable invoice templates.",
+      "caveat": "Do not confuse templates with paid accounting/payment features; local legal invoice rules vary.",
+      "checked": "2026-12-30",
+      "verification": "Official page reachable",
+      "domain": "www.waveapps.com"
+    },
+    "fr_client_contract": {
+      "name": "NYC Consumer and Worker Protection",
+      "title": "Freelance Isn't Free Act",
+      "url": "https://www.nyc.gov/site/dca/workers/workersrights/freelancer-workers.page",
+      "type": "Official rights and education",
+      "cost": "Free official legal education.",
+      "caveat": "NYC-specific only; use a qualified local professional for actual contracts elsewhere.",
+      "checked": "2026-12-30",
+      "verification": "Official page reachable",
+      "domain": "www.nyc.gov"
+    },
+    "fr_client_docs": {
+      "name": "Google Drive Help",
+      "title": "Share and manage access to files and folders in Google Drive",
+      "url": "https://support.google.com/drive/answer/7166529",
+      "type": "Delivery permissions guide",
+      "cost": "Free documentation.",
+      "caveat": "Do not share with unnecessary recipients; restrict edit access and verify client approval.",
+      "checked": "2026-12-30",
+      "verification": "Official page reachable",
+      "domain": "support.google.com"
+    }
+  },
+  "goals": [
+    {
+      "id": "fr-graphic-designer",
+      "label": "Become a freelance graphic designer",
+      "detail": "Learn visual fundamentals, create an identity or campaign, and prove a client-ready service.",
+      "group": "Design & media freelancing",
+      "keywords": [
+        "graphic design freelancer",
+        "brand identity designer",
+        "logo portfolio",
+        "design poster",
+        "creative portfolio",
+        "Canva design freelance",
+        "visual designer"
+      ],
+      "question": "What type of design will you offer?",
+      "choices": [
+        {
+          "id": "branding",
+          "label": "Brand and logo systems",
+          "detail": "Make a coherent identity rather than a single decorative logo.",
+          "why": "Original vector work and a reusable style guide are a strong fit for brand identity.",
+          "items": [
+            {
+              "id": "fr_gd_ink",
+              "action": "Run the basic shapes and paths exercises and save an editable SVG."
+            },
+            {
+              "id": "fr_gd_color",
+              "action": "Choose one primary color and two supporting colors for a fictional brand."
+            },
+            {
+              "id": "fr_gd_fonts",
+              "action": "Read the font license and identify a suitable display/body pair."
+            },
+            {
+              "id": "fr_ux_contrast",
+              "action": "Check the primary text and background colors for contrast."
+            }
+          ],
+          "steps": [
+            "Invent a fictional business and write a one-paragraph brief naming audience, promise, and deliverables.",
+            "Sketch six distinct marks, choose one and make a vector master with an editable source.",
+            "Create a one-page type/color/spacing style guide and one realistic application such as packaging.",
+            "Prepare SVG, PDF and PNG exports; include font and asset license notes."
+          ]
+        },
+        {
+          "id": "campaign",
+          "label": "Social and campaign graphics",
+          "detail": "Create a small marketing visual system across multiple sizes.",
+          "why": "A clear visual system shows clients how your design solves a communication problem.",
+          "items": [
+            {
+              "id": "fr_gd_gimp",
+              "action": "Practice crop, layer masks and compositing with your own images."
+            },
+            {
+              "id": "fr_gd_fonts",
+              "action": "Choose typography with a verified license."
+            },
+            {
+              "id": "fr_gd_color",
+              "action": "Create a color palette for the campaign concept."
+            },
+            {
+              "id": "fr_photo_openverse",
+              "action": "Find correctly licensed references or assets, then verify each original license."
+            }
+          ],
+          "steps": [
+            "Pick a fictional campaign with a real communication goal, audience, and call to action.",
+            "Create one 1080×1350 post and adapt it into a story and a simple banner without duplicating text.",
+            "Make sure each layout is readable at phone size and works without relying solely on color.",
+            "Export three organized variants and a short process note explaining what changed between formats."
+          ]
+        }
+      ],
+      "notice": "Do not use logos, stock media, images, music, typefaces or templates outside their actual license. Label speculative work and do not claim fictional clients."
+    },
+    {
+      "id": "fr-ux-designer",
+      "label": "Become a freelance UI/UX designer",
+      "detail": "Build a prototype that shows a real user problem, decisions, accessibility and a credible case study.",
+      "group": "Design & media freelancing",
+      "keywords": [
+        "ux designer freelancer",
+        "ui designer",
+        "product design",
+        "app prototype",
+        "website design portfolio",
+        "UX case study"
+      ],
+      "question": "What evidence can you produce?",
+      "choices": [
+        {
+          "id": "interface",
+          "label": "Interface design",
+          "detail": "Make an accessible screen system for one realistic workflow.",
+          "why": "Interface design samples are credible when they include edge states and responsive behavior.",
+          "items": [
+            {
+              "id": "fr_ux_penpot",
+              "action": "Draw two screens with shared components in Penpot."
+            },
+            {
+              "id": "fr_ux_figma",
+              "action": "Connect the main flow and create a keyboard-testable interaction model."
+            },
+            {
+              "id": "fr_ux_contrast",
+              "action": "Check all text and interactive element colors."
+            }
+          ],
+          "steps": [
+            "Pick a narrow fictional problem such as reserving a library seat or tracking household tasks.",
+            "Map the happy path, empty state, error state and success state.",
+            "Build a low-fidelity flow, then a small reusable component set with labels, visible focus and sufficient contrast.",
+            "Create a clickable demo and write what you would validate with users next."
+          ]
+        },
+        {
+          "id": "research",
+          "label": "UX research and redesign",
+          "detail": "Observe problems and propose a task-oriented redesign.",
+          "why": "Evidence of observed friction is more useful than gratuitous aesthetic makeovers.",
+          "items": [
+            {
+              "id": "fr_ux_gov",
+              "action": "Write a research question, task and consent-aware session plan."
+            },
+            {
+              "id": "fr_ux_w3",
+              "action": "Use preliminary accessibility checks to identify issues in a public test page."
+            },
+            {
+              "id": "fr_ux_penpot",
+              "action": "Rebuild the problematic section as a prototype."
+            }
+          ],
+          "steps": [
+            "Choose a public service or a deliberately fictional app and state that you are not affiliated with it.",
+            "Write three tasks and ask only willing participants to test the prototype; avoid sensitive data and obtain consent.",
+            "Record anonymized observations, avoid broad claims based on a handful of users, and prioritize one friction point.",
+            "Prototype the change and test the same task again; report observations instead of fabricated metrics."
+          ]
+        }
+      ],
+      "notice": "Use fictional/demo content or work you may disclose. Never imply endorsement or publish participant data."
+    },
+    {
+      "id": "fr-copywriter",
+      "label": "Become a freelance writer or copywriter",
+      "detail": "Create useful writing samples, publish them in a structured portfolio, and offer a defined writing service.",
+      "group": "Writing, web & marketing freelancing",
+      "keywords": [
+        "writer freelance",
+        "copywriter",
+        "content writer",
+        "technical writer",
+        "copywriting beginners",
+        "blog writer",
+        "email copywriter",
+        "writing portfolio"
+      ],
+      "question": "Which deliverables do you want to sell?",
+      "choices": [
+        {
+          "id": "conversion",
+          "label": "Web, product and email copy",
+          "detail": "Write an honest landing-page section or email series for a fictional brief.",
+          "why": "Clear audience fit and factual copy are more transferable than a list of generic headlines.",
+          "items": [
+            {
+              "id": "fr_write_plain",
+              "action": "Use the guidelines to put the reader’s key information first."
+            },
+            {
+              "id": "fr_write_mail",
+              "action": "Read voice/tone examples and define a one-sentence voice rule."
+            },
+            {
+              "id": "fr_write_hem",
+              "action": "Test non-confidential sample copy for avoidable complexity."
+            }
+          ],
+          "steps": [
+            "Choose a fictional product, define audience pains and list only benefits you can reasonably substantiate.",
+            "Draft a headline, short value proposition, one proof section and a clear next action.",
+            "Write two alternatives for different audience objections and avoid artificial urgency or false promises.",
+            "Document why you chose the final words, add a claim-check note and label the sample speculative."
+          ]
+        },
+        {
+          "id": "educational",
+          "label": "Articles and technical writing",
+          "detail": "Produce a well-sourced how-to, article or documentation sample.",
+          "why": "Useful instruction and verified steps demonstrate more than fluent prose.",
+          "items": [
+            {
+              "id": "fr_write_google",
+              "action": "Work through the short course on technical writing fundamentals."
+            },
+            {
+              "id": "fr_write_googlewords",
+              "action": "Use the words lesson to replace unhelpful abstractions and jargon."
+            },
+            {
+              "id": "fr_write_purdue",
+              "action": "Organize the argument before drafting the piece."
+            }
+          ],
+          "steps": [
+            "Select a topic you can independently verify and define one practical reader question.",
+            "Collect three reliable sources and create an outline with an example, steps and caveats.",
+            "Write 500–800 words, verify each claim and test any technical instructions on a safe sample.",
+            "Edit for clarity, cite references, and save a clean markdown or PDF sample."
+          ]
+        }
+      ],
+      "notice": "Quote accurately, fact-check claims and respect source copyright. Never copy another writer’s sample as your own."
+    },
+    {
+      "id": "fr-video-editor",
+      "label": "Become a freelance video editor",
+      "detail": "Create original edits, demonstrate pacing, caption accuracy, delivery formats and a truthful showreel.",
+      "group": "Design & media freelancing",
+      "keywords": [
+        "video editor freelancer",
+        "editing freelance",
+        "DaVinci resolve",
+        "shorts editor",
+        "reels editing",
+        "showreel",
+        "motion video portfolio",
+        "youtube editor"
+      ],
+      "question": "Which service are you learning?",
+      "choices": [
+        {
+          "id": "short",
+          "label": "Short-form editing",
+          "detail": "Edit an original sample to a clear 20–45 second story.",
+          "why": "A tight clip proves editing decisions, pacing, subtitles and correct export dimensions.",
+          "items": [
+            {
+              "id": "fr_video_bm",
+              "action": "Choose beginner editing training and practice trim tools using training footage under its terms."
+            },
+            {
+              "id": "fr_video_shot",
+              "action": "Try the basic editing workflow if your computer cannot run Resolve comfortably."
+            },
+            {
+              "id": "fr_video_captions",
+              "action": "Learn caption readability and synchronization."
+            }
+          ],
+          "steps": [
+            "Record 30–60 seconds of harmless original footage or use explicitly licensed stock.",
+            "Find the core story, remove redundant sections, and assemble a 20–45 second vertical version.",
+            "Create accurate captions, check framing and audio levels; use your own voice or silent captioned footage if desired.",
+            "Export a review copy and a final version; record exact resolution, aspect ratio, source permissions and edit notes."
+          ]
+        },
+        {
+          "id": "long",
+          "label": "Explainer and client video editing",
+          "detail": "Produce a structured 1–2 minute clip based on a brief.",
+          "why": "Longer edits show organization, story clarity and clean revisions rather than effects alone.",
+          "items": [
+            {
+              "id": "fr_video_kden",
+              "action": "Use the timeline, cuts, project saves and export guidance."
+            },
+            {
+              "id": "fr_video_obs",
+              "action": "Try recording original screen footage for an explainer sample."
+            },
+            {
+              "id": "fr_video_pex",
+              "action": "Confirm permission for any stock video to use."
+            }
+          ],
+          "steps": [
+            "Write a simple brief with objective, audience, target length, assets and an approved script or original text.",
+            "Organize material into footage, graphics, project and export folders; make a 60–120 second rough cut.",
+            "Review continuity, captions, clean audio and visual legibility without unauthorized music.",
+            "Save a version log and final export; keep project files and licensed assets organized."
+          ]
+        }
+      ],
+      "notice": "Do not reuse unlicensed music, hooks, movie clips or other protected audio/video. Keep client assets confidential."
+    },
+    {
+      "id": "fr-web-developer",
+      "label": "Become a freelance web developer",
+      "detail": "Build responsive, accessible static sites or small tools, then publish real working demos.",
+      "group": "Writing, web & marketing freelancing",
+      "keywords": [
+        "developer freelancer",
+        "web developer freelance",
+        "frontend developer",
+        "HTML portfolio",
+        "build website for clients",
+        "freelance web design",
+        "website developer",
+        "first website client"
+      ],
+      "question": "What can you deliver?",
+      "choices": [
+        {
+          "id": "static",
+          "label": "Landing page or small website",
+          "detail": "Build an accessible responsive site based on a narrow brief.",
+          "why": "A small functioning page with evidence of quality is better than an enormous unfinished app.",
+          "items": [
+            {
+              "id": "fr_web_mdn",
+              "action": "Complete core HTML, CSS and JavaScript lessons; practice on a fictional business page."
+            },
+            {
+              "id": "fr_web_access",
+              "action": "Apply semantics, input labeling and keyboard focus."
+            },
+            {
+              "id": "fr_web_w3",
+              "action": "Validate the page markup; fix meaningful errors."
+            }
+          ],
+          "steps": [
+            "Pick a fictional small organization, define audience, page purpose, three main sections and the deliverable.",
+            "Build semantic HTML and mobile-first CSS; add only JavaScript required for usability.",
+            "Ensure the site is keyboard-friendly, responsive and has readable contrast and correct metadata.",
+            "Test at narrow and wide widths, record limitations and publish only demo data you own."
+          ]
+        },
+        {
+          "id": "app",
+          "label": "Simple client-side web tool",
+          "detail": "Solve one workflow with deterministic input/output and no unnecessary backend.",
+          "why": "A browser-local tool can show reliability, usability and privacy with a small scope.",
+          "items": [
+            {
+              "id": "fr_web_mdn",
+              "action": "Learn client-side state, event handling and forms."
+            },
+            {
+              "id": "fr_web_lighthouse",
+              "action": "Run performance, accessibility and SEO checks in a development browser."
+            },
+            {
+              "id": "fr_web_pages",
+              "action": "Publish a static demonstration in an eligible public repository."
+            }
+          ],
+          "steps": [
+            "Choose a safe workflow such as a quote worksheet, simple unit converter or checklist. Define correct examples.",
+            "Build a responsive form with sensible validation, empty states and readable results.",
+            "Add tests for known inputs, invalid inputs and keyboard interactions. Do not collect personal information.",
+            "Deploy a demo, verify the main flow and write docs covering usage, limitations and data location."
+          ]
+        }
+      ],
+      "notice": "Never commit credentials or confidential client data. Hosting and domain terms may change; check applicable restrictions."
+    },
+    {
+      "id": "fr-marketer",
+      "label": "Become a freelance digital marketer",
+      "detail": "Build a credible SEO or social campaign case study with a defined hypothesis, measurement and honest reporting.",
+      "group": "Writing, web & marketing freelancing",
+      "keywords": [
+        "digital marketer freelancer",
+        "social media manager",
+        "SEO freelancer",
+        "marketing portfolio",
+        "content marketing",
+        "freelance marketer",
+        "social analytics",
+        "digital marketing service"
+      ],
+      "question": "Which deliverables do you plan to offer?",
+      "choices": [
+        {
+          "id": "seo",
+          "label": "Search and content strategy",
+          "detail": "Create an SEO audit or content plan for a fictional or authorized site.",
+          "why": "Search documentation and a clear baseline help distinguish useful recommendations from arbitrary SEO scores.",
+          "items": [
+            {
+              "id": "fr_market_google",
+              "action": "Learn crawl, indexing, useful content and descriptive metadata fundamentals."
+            },
+            {
+              "id": "fr_market_search",
+              "action": "Learn Search Console reports and ownership requirements; use only sites you control."
+            },
+            {
+              "id": "fr_market_trends",
+              "action": "Compare relevant terms in your audience’s market; interpret relative demand carefully."
+            }
+          ],
+          "steps": [
+            "Choose an authorized/test website and list five realistic search intents.",
+            "Inspect titles, descriptions, headings, internal links, mobile usability and crawlability with public data.",
+            "Prepare a prioritized list of five actionable changes and state why each matters.",
+            "Record the actual baseline and define a future measurement period; do not claim ranking improvements without evidence."
+          ]
+        },
+        {
+          "id": "social",
+          "label": "Social media campaign strategy",
+          "detail": "Create an original one-week strategy with measurable objectives.",
+          "why": "A plan with audience, creative tests and honest metrics is more useful than random posting ideas.",
+          "items": [
+            {
+              "id": "fr_market_social",
+              "action": "Complete the basic strategy sections and identify audience/channel fit."
+            },
+            {
+              "id": "fr_market_analytics",
+              "action": "Explore the demo account to learn how to read general performance metrics."
+            },
+            {
+              "id": "fr_market_ads",
+              "action": "Use the free training to learn campaign structure; do not run paid ads during practice."
+            }
+          ],
+          "steps": [
+            "Select a fictional brand and define one measurable audience objective, not follower guarantees.",
+            "Plan five posts with target audience, channel, format, creative hypothesis and a useful next action.",
+            "Create two genuinely original draft variants, with a consistent visual language and no copied scripts.",
+            "Make a sample reporting sheet and label any demo or hypothetical metrics."
+          ]
+        }
+      ],
+      "notice": "Respect audience privacy, consent and platform terms. No fake metrics or marketing/income guarantees."
+    },
+    {
+      "id": "fr-virtual-assistant",
+      "label": "Become a freelance virtual assistant",
+      "detail": "Learn organized, secure admin work and show sample operations workflows without exposing client data.",
+      "group": "Writing, web & marketing freelancing",
+      "keywords": [
+        "virtual assistant",
+        "VA freelance",
+        "data entry freelance",
+        "admin assistant",
+        "freelance admin",
+        "client CRM",
+        "calendar management",
+        "administrative portfolio"
+      ],
+      "question": "Which workflow do you want to offer?",
+      "choices": [
+        {
+          "id": "admin",
+          "label": "Calendar and administrative coordination",
+          "detail": "Build a clean weekly plan, meeting notes and task handoff.",
+          "why": "A predictable workflow with clear approval boundaries demonstrates reliability.",
+          "items": [
+            {
+              "id": "fr_va_calendar",
+              "action": "Practice recurring events and time-zone handling on a dummy calendar."
+            },
+            {
+              "id": "fr_va_docs",
+              "action": "Write meeting notes and standard operating procedure examples."
+            },
+            {
+              "id": "fr_va_trello",
+              "action": "Build a sample board of tasks and approvals."
+            }
+          ],
+          "steps": [
+            "Make a fictional week of tasks and meeting requests using dummy participants and time zones.",
+            "Create a triage table for due dates, approvals needed and conflicts; do not schedule anything outside the sample.",
+            "Create a meeting-note and follow-up template with owner, deadline and question.",
+            "Document the workflow and the point where you escalate or ask for approval."
+          ]
+        },
+        {
+          "id": "operations",
+          "label": "Spreadsheets and project operations",
+          "detail": "Make a clear tracker with formulas, status and data validation.",
+          "why": "Organized outputs show accuracy and good workflow boundaries more directly than a vague skills list.",
+          "items": [
+            {
+              "id": "fr_va_sheets",
+              "action": "Practice formula totals, filters, data validation and date formats using mock records."
+            },
+            {
+              "id": "fr_va_crm",
+              "action": "Duplicate a free CRM into a practice workspace and use fake client records."
+            },
+            {
+              "id": "fr_va_sops",
+              "action": "Read the project planning template and adapt a local checklist."
+            }
+          ],
+          "steps": [
+            "Build a fictional five-client tracker with status, next action, date, assigned owner and a simple workload total.",
+            "Validate totals against hand calculations and check blank/duplicate inputs.",
+            "Create an operating procedure for updating and reviewing rows.",
+            "Separate sample data from actual client data; never upload confidential records without permission."
+          ]
+        }
+      ],
+      "notice": "Never promise illegal scraping, reshipping, payment handling or credential sharing. Use dummy records and explicit client permission."
+    },
+    {
+      "id": "fr-photographer-illustrator",
+      "label": "Create a freelance photography or illustration portfolio",
+      "detail": "Make original images, demonstrate edit decisions, and publish a rights-cleared gallery.",
+      "group": "Design & media freelancing",
+      "keywords": [
+        "photographer freelance",
+        "illustrator freelance",
+        "photography portfolio",
+        "digital illustration portfolio",
+        "photo editing freelance",
+        "creative artist",
+        "portrait portfolio"
+      ],
+      "question": "What visual work will you showcase?",
+      "choices": [
+        {
+          "id": "photo",
+          "label": "Photography and photo editing",
+          "detail": "Create a consistent small photo series.",
+          "why": "A curated photo set and edit example shows taste and control of image quality.",
+          "items": [
+            {
+              "id": "fr_photo_dark",
+              "action": "Learn crop, exposure and color adjustment using a harmless original photo."
+            },
+            {
+              "id": "fr_gd_gimp",
+              "action": "Practice simple non-destructive layer workflow on your own photo."
+            },
+            {
+              "id": "fr_photo_cc",
+              "action": "Review permitted image reuse and attribution terms."
+            }
+          ],
+          "steps": [
+            "Choose one original subject series (objects, architecture where allowed, or consenting subjects).",
+            "Create six candidate images and narrow to three using consistency, light and composition.",
+            "Edit them consistently; retain originals and export appropriate JPEGs. Avoid exposing unnecessary location metadata.",
+            "Prepare one before/after comparison and record decisions, permissions and deliverable sizes."
+          ]
+        },
+        {
+          "id": "illustration",
+          "label": "Digital illustration",
+          "detail": "Develop a small original illustration series or visual narrative.",
+          "why": "A coherent theme and clear layer-based process help define your visual service.",
+          "items": [
+            {
+              "id": "fr_photo_krita",
+              "action": "Practice brushes, layers and export options in the free desktop editor."
+            },
+            {
+              "id": "fr_gd_ink",
+              "action": "Make a scalable vector variation where useful."
+            },
+            {
+              "id": "fr_photo_openverse",
+              "action": "Find licensed references and verify the original rights terms."
+            }
+          ],
+          "steps": [
+            "Create a fictional visual brief and sketch three ideas without copying a recognizable existing character or artwork.",
+            "Choose one direction and produce three related illustrations with a coherent palette and composition.",
+            "Keep layer/source files and export a small preview plus final versions.",
+            "Write a brief process annotation and state what style, dimensions and source files you can deliver."
+          ]
+        }
+      ],
+      "notice": "Only publish images you have permission to share. Copyright, releases and usage rights vary by jurisdiction."
+    },
+    {
+      "id": "fr-find-clients",
+      "label": "Find your first freelance clients",
+      "detail": "Choose a responsible acquisition channel and prepare relevant pitches without spam or false promises.",
+      "group": "Freelance business",
+      "keywords": [
+        "find clients",
+        "first freelance client",
+        "client acquisition",
+        "Upwork proposal",
+        "Fiverr gig",
+        "cold outreach freelance",
+        "freelancer leads",
+        "freelance jobs"
+      ],
+      "question": "Which route will you test?",
+      "choices": [
+        {
+          "id": "marketplace",
+          "label": "Marketplace proposals and gigs",
+          "detail": "Evaluate one marketplace and match a service to a relevant brief.",
+          "why": "Marketplace rules and actual net fees matter more than generic income claims.",
+          "items": [
+            {
+              "id": "fr_client_proposal",
+              "action": "Read the official proposal form instructions and requirements."
+            },
+            {
+              "id": "fr_client_fiverr",
+              "action": "Read how to create a specific listing and define packages."
+            },
+            {
+              "id": "fr_client_fee",
+              "action": "Record current fee terms for the marketplace you are considering."
+            },
+            {
+              "id": "fr_client_protect",
+              "action": "Check conditional payment-protection requirements before accepting work."
+            }
+          ],
+          "steps": [
+            "Write one defined service and find three genuine public briefs you could fulfill, without applying yet.",
+            "Compare scope, budget, required proof, platform fees and your capabilities; reject unsuitable jobs.",
+            "Draft a tailored offer referencing one relevant project, one useful clarification and a concrete next step.",
+            "Check platform communication and payment policies; never pay a client to unlock work and do not send until you choose to."
+          ]
+        },
+        {
+          "id": "direct",
+          "label": "Direct, permission-respecting outreach",
+          "detail": "Prepare targeted, relevant outreach and a small tracking workflow.",
+          "why": "A personalized message to an appropriate prospect can be evaluated without blasting unsolicited lists.",
+          "items": [
+            {
+              "id": "fr_client_upwork",
+              "action": "Review how to connect proof of skill to a customer’s actual need."
+            },
+            {
+              "id": "fr_va_crm",
+              "action": "Duplicate the free basic pipeline with dummy data to plan follow-ups."
+            },
+            {
+              "id": "fr_client_scams",
+              "action": "Check common scam indicators for unexpected work offers."
+            }
+          ],
+          "steps": [
+            "Identify a specific service and three organizations whose publicly visible work actually suggests a relevant need.",
+            "Review each site or business without scraping sensitive data; identify one genuine issue and one small solution.",
+            "Draft a transparent short message mentioning who you are, one relevant project and a permission-based question.",
+            "Track draft status locally; send only with appropriate consent or lawful context, and respect non-response or opt-outs."
+          ]
+        }
+      ],
+      "notice": "No promise of clients or income. Check platform fees, eligibility, terms and scam warning signs; never share passwords or move a marketplace transaction off platform in violation of rules."
+    },
+    {
+      "id": "fr-pricing-scope",
+      "label": "Price and scope freelance work",
+      "detail": "Build a defensible estimate, clarify revision scope, and prepare milestones without guessing market rates.",
+      "group": "Freelance business",
+      "keywords": [
+        "freelance pricing",
+        "freelance rate",
+        "hourly rate",
+        "project quote",
+        "statement of work",
+        "freelancer scope",
+        "contract",
+        "charge clients",
+        "fixed price"
+      ],
+      "question": "Which pricing model suits the deliverable?",
+      "choices": [
+        {
+          "id": "fixed",
+          "label": "Fixed-project estimate",
+          "detail": "Quote an agreed result with explicitly scoped deliverables.",
+          "why": "A fixed estimate is useful when inputs, acceptance criteria and revision boundaries are understood.",
+          "items": [
+            {
+              "id": "fr_client_price",
+              "action": "Read task-based estimating and how to account for uncertainty."
+            },
+            {
+              "id": "fr_client_protect",
+              "action": "Review funded milestones and payment protection conditions."
+            },
+            {
+              "id": "fr_client_fee",
+              "action": "Check fees before computing net proceeds."
+            }
+          ],
+          "steps": [
+            "Write the deliverable, inclusions, exclusions, required inputs and objective acceptance criteria.",
+            "Break the scope into discovery, production, review, revisions and delivery; estimate hours for each.",
+            "Create a worksheet of hours × your chosen internal rate plus clearly disclosed expenses and uncertainty, without claiming a market-rate guarantee.",
+            "Draft milestone timing, payment expectations and change-scope handling for client review."
+          ]
+        },
+        {
+          "id": "hourly",
+          "label": "Hourly or ongoing support",
+          "detail": "Plan time tracking and an estimate range for changing work.",
+          "why": "Hourly work can match changing requirements but needs agreement on hours, limits and billing records.",
+          "items": [
+            {
+              "id": "fr_client_rate",
+              "action": "Review broad examples only to understand context rather than copying a rate."
+            },
+            {
+              "id": "fr_client_fee",
+              "action": "Check the platform fee and payment terms if using one."
+            },
+            {
+              "id": "fr_va_sheets",
+              "action": "Create a dummy time sheet with date, approved task, elapsed time and total."
+            }
+          ],
+          "steps": [
+            "Define the services and the kinds of tasks that are excluded from an ongoing arrangement.",
+            "Compute an internal minimum from chosen compensation goal, expenses, applicable costs and realistic billable time.",
+            "Make a sample weekly time report with descriptions and approval thresholds.",
+            "Draft a review point and time limit for new requests; do not start billable tasks without agreement."
+          ]
+        }
+      ],
+      "notice": "General business education, not personalized legal, financial or tax advice. Verify current fee terms and obtain qualified local advice for agreements or taxes."
+    },
+    {
+      "id": "fr-delivery",
+      "label": "Deliver freelance projects professionally",
+      "detail": "Build a clear revision workflow, quality checks, permission-aware handoff and request truthful feedback.",
+      "group": "Freelance business",
+      "keywords": [
+        "client delivery",
+        "freelance project management",
+        "client handoff",
+        "revision feedback",
+        "freelancer workflow",
+        "client project tracking",
+        "deliver work",
+        "freelance invoice"
+      ],
+      "question": "What part of delivery needs improvement?",
+      "choices": [
+        {
+          "id": "review",
+          "label": "Project review and revisions",
+          "detail": "Organize versioning, feedback and acceptance against the agreed brief.",
+          "why": "Version discipline and precise feedback reduce expensive misunderstanding.",
+          "items": [
+            {
+              "id": "fr_va_trello",
+              "action": "Build a dummy review/approved/delivered board."
+            },
+            {
+              "id": "fr_va_book",
+              "action": "Use the free client tracker to log approved scope and due dates."
+            },
+            {
+              "id": "fr_client_order",
+              "action": "Read the marketplace’s delivery workflow and review windows."
+            }
+          ],
+          "steps": [
+            "Create a mock project with three milestones and name all working and review versions consistently.",
+            "Write a review request with exact feedback deadline, one agreed revision round, and criteria for approval.",
+            "Collect hypothetical feedback in one controlled location, classify scope changes separately and note unresolved issues.",
+            "Create a final QA checklist specific to your service, including file dimensions/format and content validation."
+          ]
+        },
+        {
+          "id": "handoff",
+          "label": "Final handoff and aftercare",
+          "detail": "Prepare organized files and clear communication of the included work.",
+          "why": "A handoff should make the delivered work useful without requiring password sharing or endless support.",
+          "items": [
+            {
+              "id": "fr_client_docs",
+              "action": "Read file-access controls and test viewer and editor permissions with dummy files."
+            },
+            {
+              "id": "fr_client_protect",
+              "action": "Review applicable milestone submission rules if working through Upwork."
+            },
+            {
+              "id": "fr_va_sops",
+              "action": "Adapt a small project plan into a handoff checklist."
+            }
+          ],
+          "steps": [
+            "Assemble mock deliverables with clearly named files, format descriptions and usage/rights notes.",
+            "List included source files, known limitations, setup steps and support duration.",
+            "Test the output and access in another permitted environment and remove unrelated or confidential files.",
+            "Draft a delivery note summarizing the agreed work and asking for acceptance through the correct channel."
+          ]
+        }
+      ],
+      "notice": "Protect client data and intellectual property. Use actual approved deliverables and truthful feedback; no unauthorized publication."
+    },
+    {
+      "id": "fr-portfolio",
+      "label": "Build a freelance portfolio for your service",
+      "detail": "Choose an appropriate format across writing, graphic design, video, marketing, development and admin work.",
+      "group": "Freelance business",
+      "keywords": [
+        "freelance portfolio",
+        "free portfolio templates",
+        "create portfolio",
+        "portfolio website",
+        "Canva portfolio",
+        "Gumroad portfolio",
+        "HTML portfolio template",
+        "showcase work"
+      ],
+      "question": "What kind of portfolio do you need?",
+      "choices": [
+        {
+          "id": "visual",
+          "label": "Visual or PDF portfolio",
+          "detail": "Create a focused identity, photo, illustration or campaign presentation.",
+          "why": "A curated PDF or published deck is simple to review and ideal for visually oriented services.",
+          "items": [
+            {
+              "id": "fr_gd_canva_collection",
+              "action": "Select a template with a confirmed Free badge, using the portfolio-specific collection."
+            },
+            {
+              "id": "fr_gd_mix",
+              "action": "Try the $0+ design layout if available and confirm the creator terms."
+            },
+            {
+              "id": "fr_photo_parallel",
+              "action": "Download the free attributed gallery if you prefer a website."
+            },
+            {
+              "id": "fr_gd_canva",
+              "action": "Preview a specific graphic designer portfolio presentation, verifying actual item cost before editing."
+            }
+          ],
+          "steps": [
+            "Select one target audience and remove irrelevant samples; keep three original examples that match the service.",
+            "For each example, show problem, your contribution, decisions, and finished result.",
+            "Pick and customize a free template, replace placeholders and check image rights and phone readability.",
+            "Export or publish one version you can safely share, with honest contact details and no confidential material."
+          ]
+        },
+        {
+          "id": "website",
+          "label": "Website or documented case studies",
+          "detail": "Build a portfolio site tailored to your actual medium.",
+          "why": "A website can surface working demos and case studies but should not become a separate unfinished design project.",
+          "items": [
+            {
+              "id": "fr_gd_format",
+              "action": "Use the free-at-zero one-page Framer listing if it matches your service."
+            },
+            {
+              "id": "fr_write_clara",
+              "action": "Use this free writer portfolio for text-led deliverables."
+            },
+            {
+              "id": "fr_video_picture",
+              "action": "Use this free video-editor template for clips and cuts if appropriate."
+            },
+            {
+              "id": "fr_web_repo",
+              "action": "Choose the MIT developer portfolio when code demos matter; retain license."
+            }
+          ],
+          "steps": [
+            "Choose the medium your work needs: screenshots and context, live text, working URLs, playable permitted videos or sample artifacts.",
+            "Publish a brief homepage and two case-study pages with exact roles and actual outputs.",
+            "Add a single contact method, test keyboard/mobile access and remove sample personal contact details.",
+            "Confirm hosting and template terms; provide a working link only after review."
+          ]
+        }
+      ],
+      "notice": "Do not publish client work without permission, fabricate experience or reuse unlicensed templates or media. Verify current free terms."
+    }
+  ],
+  "blueprints": {
+    "fr-graphic-designer": {
+      "learn": [
+        {
+          "id": "fr_gd_gcf",
+          "action": "Complete the typography and layout lessons; take notes on hierarchy, proximity and whitespace."
+        },
+        {
+          "id": "fr_gd_ink",
+          "action": "Try the basic tutorial and compare editable vector vs raster output."
+        }
+      ],
+      "outcome": "A small original identity or campaign with clear source files, portfolio documentation, and an honest client pitch.",
+      "question": "What should you prepare next?",
+      "options": [
+        {
+          "id": "portfolio",
+          "label": "Publish a portfolio",
+          "detail": "Pick a genuinely free template format and make the work easy to review.",
+          "items": [
+            {
+              "id": "fr_gd_mix",
+              "action": "Enter zero if the creator listing still allows it; use the matching Behance layout for one original project."
+            },
+            {
+              "id": "fr_gd_offset",
+              "action": "Remix the free portfolio site, replace demo work and inspect plan limits before publishing."
+            },
+            {
+              "id": "fr_gd_canva",
+              "action": "Preview the exact graphic designer deck; if it includes paid assets, choose a verified Free alternative from the gallery."
+            }
+          ],
+          "steps": [
+            "Keep three pieces that demonstrate the same service you actually intend to sell.",
+            "For each piece, state the fictional/real brief, your actual role, constraints, decision rationale, and final output.",
+            "Choose a free template and confirm someone else can view it without an edit invitation; do not invent clients or testimonials."
+          ]
+        },
+        {
+          "id": "service",
+          "label": "Prepare a client-ready service",
+          "detail": "Package deliverables and revision boundaries so prospects know what they get.",
+          "items": [
+            {
+              "id": "fr_client_fiverr",
+              "action": "Read the Gig creation guide for how to describe inclusions and revisions, even if you do not use Fiverr."
+            },
+            {
+              "id": "fr_client_price",
+              "action": "Use fixed-project estimation concepts to calculate an internal estimate based on tasks and revision time."
+            },
+            {
+              "id": "fr_client_protect",
+              "action": "Review conditional payment protection before taking marketplace work."
+            }
+          ],
+          "steps": [
+            "Write a service sheet listing exactly what is delivered (formats, editable source yes/no, quantity, duration and revision rounds).",
+            "Estimate hours for research, drafting, review, exports and communication; add a transparent change-scope policy.",
+            "Draft a one-paragraph proposal for a suitable prospect, attaching the most relevant sample rather than a generic sales message."
+          ]
+        }
+      ],
+      "compare": {
+        "branding": {
+          "best": "Original logos and brand systems",
+          "tradeoff": "Vector practice and careful licensing take time. A logo alone is not a brand.",
+          "access": "Inkscape, free fonts and contrast checks."
+        },
+        "campaign": {
+          "best": "Feed visuals, posters and campaign assets",
+          "tradeoff": "Readable layouts and format-specific adaptation matter. Avoid claiming campaign results you did not measure.",
+          "access": "GIMP and permitted assets."
+        }
+      }
+    },
+    "fr-ux-designer": {
+      "learn": [
+        {
+          "id": "fr_ux_gov",
+          "action": "Learn why a research plan starts with a question rather than a preferred solution."
+        },
+        {
+          "id": "fr_ux_w3",
+          "action": "Run the easy checks on a practice page and distinguish them from a full audit."
+        }
+      ],
+      "outcome": "A compact prototype with one real case-study narrative, accessible design decisions, and clear limitations.",
+      "question": "How will you present the work?",
+      "options": [
+        {
+          "id": "case-study",
+          "label": "Create a UX case-study portfolio",
+          "detail": "Use a verified free template option rather than building a site before the work exists.",
+          "items": [
+            {
+              "id": "fr_ux_ali",
+              "action": "Enter zero if still available for the UX case-study layout; replace placeholder evidence with your own."
+            },
+            {
+              "id": "fr_ux_velia",
+              "action": "Remix the free Framer portfolio and edit one project page."
+            },
+            {
+              "id": "fr_gd_mix",
+              "action": "Choose the UX/UI layout from the $0+ portfolio listing if it remains free-at-zero."
+            }
+          ],
+          "steps": [
+            "Write a short summary of problem, role, scope, research method and constraints.",
+            "Show one key design decision with before/after artifacts and explain the tradeoff.",
+            "Include usability findings with sample size/context, state what is untested and link the prototype."
+          ]
+        },
+        {
+          "id": "handoff",
+          "label": "Create a developer handoff",
+          "detail": "Make the design implementable and reviewable.",
+          "items": [
+            {
+              "id": "fr_ux_penpot",
+              "action": "Inspect shared components and export permitted graphics."
+            },
+            {
+              "id": "fr_web_access",
+              "action": "Read accessible forms, focus, keyboard and semantic structure guidance."
+            },
+            {
+              "id": "fr_ux_contrast",
+              "action": "Test color pairs and record hex values."
+            }
+          ],
+          "steps": [
+            "Prepare desktop and mobile layouts with spacing, color and type tokens.",
+            "Mark component states, input validation, alternative text, keyboard focus and responsive limits.",
+            "Write a short handoff checklist for assets, named components, sample content, and unresolved decisions."
+          ]
+        }
+      ],
+      "compare": {
+        "interface": {
+          "best": "A visual interaction system and clickable workflow",
+          "tradeoff": "A polished screen is not usability evidence.",
+          "access": "Penpot/limited Figma starter and free testing tools."
+        },
+        "research": {
+          "best": "Clients needing problem discovery or redesign",
+          "tradeoff": "Small samples reveal issues but do not statistically establish universal behavior.",
+          "access": "Free public research guides; consenting participants only."
+        }
+      }
+    },
+    "fr-copywriter": {
+      "learn": [
+        {
+          "id": "fr_write_plain",
+          "action": "Learn how to write for the intended reader and structure information by importance."
+        },
+        {
+          "id": "fr_write_google",
+          "action": "Practice editing a sentence, paragraph and step-by-step instruction."
+        }
+      ],
+      "outcome": "Two original written samples, a public portfolio with clear service labels, and a draft proposal.",
+      "question": "What would make the work easier to find and buy?",
+      "options": [
+        {
+          "id": "portfolio",
+          "label": "Build a writing portfolio",
+          "detail": "Show finished words in actual context, with an explanation of your brief and role.",
+          "items": [
+            {
+              "id": "fr_write_clara",
+              "action": "Remix the copywriter-specific Framer site if free; use your own landing page and email samples."
+            },
+            {
+              "id": "fr_write_notion",
+              "action": "Check the free listing, duplicate the portfolio and keep only relevant pages."
+            },
+            {
+              "id": "fr_write_story",
+              "action": "Download the attributed HTML template as an alternate lightweight text-first portfolio."
+            }
+          ],
+          "steps": [
+            "Publish two concise original samples with intended audience, brief, version and final text.",
+            "Include an excerpt first with a link to the longer sample; label fictional/spec work prominently.",
+            "Write a short about section, what you offer, and one contact channel; test on a phone."
+          ]
+        },
+        {
+          "id": "pitch",
+          "label": "Prepare an editorial or copywriting offer",
+          "detail": "Create a narrow deliverable and a relevant client proposal.",
+          "items": [
+            {
+              "id": "fr_write_hub",
+              "action": "Review content marketing lessons to understand how copy connects to reader objectives."
+            },
+            {
+              "id": "fr_client_upwork",
+              "action": "Review what clients evaluate in a portfolio and relevant proposal."
+            },
+            {
+              "id": "fr_client_price",
+              "action": "Estimate drafting, fact checking, review, and revision time."
+            }
+          ],
+          "steps": [
+            "Choose one sellable deliverable (e.g. one 600-word article or a five-email onboarding series).",
+            "List inputs you need, original research included/excluded, maximum revision rounds and handoff file format.",
+            "Prepare a tailored pitch against a real public job brief, without sending until you choose to."
+          ]
+        }
+      ],
+      "compare": {
+        "conversion": {
+          "best": "Landing pages, email sequences and product copy",
+          "tradeoff": "Do not fabricate claims or conversion metrics; research audience and product.",
+          "access": "Free writing guides and browser editor."
+        },
+        "educational": {
+          "best": "Help docs, essays and researched articles",
+          "tradeoff": "Requires reliable sourcing and subject-matter verification.",
+          "access": "Google writing courses, plain language and public academic guidance."
+        }
+      }
+    },
+    "fr-video-editor": {
+      "learn": [
+        {
+          "id": "fr_video_bm",
+          "action": "Start with the introduction to editing and practice cuts in a sample project."
+        },
+        {
+          "id": "fr_video_captions",
+          "action": "Study captions before exporting any public-facing work."
+        }
+      ],
+      "outcome": "Two credible clips, a focused showreel/portfolio and client-ready delivery process.",
+      "question": "What should you assemble next?",
+      "options": [
+        {
+          "id": "showreel",
+          "label": "Build a free video portfolio",
+          "detail": "Let clients review the work in the format they actually need.",
+          "items": [
+            {
+              "id": "fr_video_picture",
+              "action": "Preview and remix the free video-editor Framer template; replace placeholders with your own clips."
+            },
+            {
+              "id": "fr_video_frayme",
+              "action": "Try the free film portfolio if you need separate project pages or longer samples."
+            },
+            {
+              "id": "fr_video_pex",
+              "action": "Track source URLs and permitted use for stock material included in your showreel."
+            }
+          ],
+          "steps": [
+            "Choose two clips that match the service you intend to sell; do not mix unrelated styles just to fill space.",
+            "For each clip, show your actual role, source footage ownership, editing challenge and export style.",
+            "Publish only with permission, remove sensitive assets and verify playback with captions on desktop/mobile."
+          ]
+        },
+        {
+          "id": "delivery",
+          "label": "Prepare a revision and delivery workflow",
+          "detail": "Control versioning, scope, files and client feedback.",
+          "items": [
+            {
+              "id": "fr_client_order",
+              "action": "Read the Fiverr delivery workflow for examples of documenting what is included and revision handling."
+            },
+            {
+              "id": "fr_client_docs",
+              "action": "Learn to set viewer permissions and provide a controlled review link."
+            },
+            {
+              "id": "fr_video_captions",
+              "action": "Add a caption and transcript QA step."
+            }
+          ],
+          "steps": [
+            "Prepare a delivery checklist: final resolution, aspect ratio, duration, frame rate, codec and caption requirements.",
+            "Record revision notes and name project/exports consistently; never promise raw files unless included in scope.",
+            "Test the final output on another device; only share agreed deliverables and preserve rights notes."
+          ]
+        }
+      ],
+      "compare": {
+        "short": {
+          "best": "Shorts, demos and reels with clear pacing",
+          "tradeoff": "Needs original/licensed visuals and rights-cleared audio; avoid copying trends frame-for-frame.",
+          "access": "Free editor choices and your existing camera."
+        },
+        "long": {
+          "best": "Explainers and structured client edits",
+          "tradeoff": "More involved media management, revision and export checks.",
+          "access": "Kdenlive/Resolve free editions and self-recorded footage."
+        }
+      }
+    },
+    "fr-web-developer": {
+      "learn": [
+        {
+          "id": "fr_web_mdn",
+          "action": "Start with web development learning paths and write a minimal HTML page."
+        },
+        {
+          "id": "fr_web_access",
+          "action": "Study accessibility core guidance and test a practice form with a keyboard."
+        }
+      ],
+      "outcome": "One functioning deployed demo, honest project case study and reusable handoff checklist.",
+      "question": "How can you present or deliver it?",
+      "options": [
+        {
+          "id": "portfolio",
+          "label": "Publish a developer portfolio",
+          "detail": "Choose HTML or a reusable modern framework template and keep the real demos prominent.",
+          "items": [
+            {
+              "id": "fr_web_repo",
+              "action": "Clone the MIT developer template; customize config, license, screenshots and project links."
+            },
+            {
+              "id": "fr_web_prologue",
+              "action": "Use the free attributed HTML layout if you prefer no framework."
+            },
+            {
+              "id": "fr_web_pages",
+              "action": "Read Pages quickstart and confirm hosting terms for your public portfolio."
+            }
+          ],
+          "steps": [
+            "Choose three projects with distinct purposes, capabilities and working demo links.",
+            "Describe your own role, whether AI assisted, key constraints, tests and what is still not supported.",
+            "Replace all placeholder projects and run mobile and keyboard checks; retain any attribution required by template licenses."
+          ]
+        },
+        {
+          "id": "handoff",
+          "label": "Prepare a reliable client handoff",
+          "detail": "Make hosting and maintenance responsibilities clear instead of promising indefinite support.",
+          "items": [
+            {
+              "id": "fr_web_lighthouse",
+              "action": "Save a quality audit as a baseline, not a guarantee."
+            },
+            {
+              "id": "fr_web_w3",
+              "action": "Run checks on the public demo without submitting secrets."
+            },
+            {
+              "id": "fr_web_netlify",
+              "action": "Read deployment options and limitations; verify current plan terms."
+            }
+          ],
+          "steps": [
+            "Provide editable source, public demo URL, setup instructions, test commands and known limitations.",
+            "Define domain/hosting ownership and responsibility, optional maintenance and how credentials are transferred securely.",
+            "Test a client-like clean setup using only agreed public/demo data; record release version and rollback instructions."
+          ]
+        }
+      ],
+      "compare": {
+        "static": {
+          "best": "Simple websites and landing pages",
+          "tradeoff": "Hosting, accessibility and asset licensing still require checks.",
+          "access": "MDN and a free static hosting path within current terms."
+        },
+        "app": {
+          "best": "Small tools and interactive browser workflows",
+          "tradeoff": "Validation, test coverage, privacy and maintenance matter more than visual decoration.",
+          "access": "Browser/local editor and static host."
+        }
+      }
+    },
+    "fr-marketer": {
+      "learn": [
+        {
+          "id": "fr_market_hub",
+          "action": "Take the foundational digital marketing lessons and note audience/channel relationships."
+        },
+        {
+          "id": "fr_market_google",
+          "action": "Read search guidance to distinguish sustainable content strategy from deceptive tactics."
+        }
+      ],
+      "outcome": "A sample campaign or audit, measurement plan, client reporting sheet and honest portfolio presentation.",
+      "question": "How will you prove value to potential clients?",
+      "options": [
+        {
+          "id": "portfolio",
+          "label": "Create a marketing case study",
+          "detail": "Use a free portfolio route and evidence rather than invented growth claims.",
+          "items": [
+            {
+              "id": "fr_market_framer",
+              "action": "Remix the free Freelancefolio site; replace fictional demo results with your own sample data."
+            },
+            {
+              "id": "fr_market_canva",
+              "action": "Preview the exact marketing deck and use only free assets or verified Free alternatives."
+            },
+            {
+              "id": "fr_market_analytics",
+              "action": "Use the demo account as a clearly labeled example of reading data."
+            }
+          ],
+          "steps": [
+            "Write the client/test context, objective, audience and baseline.",
+            "Show the work product, explain creative hypotheses and include an actual or demo report labeled accurately.",
+            "State limitations and which measures will be tracked after launch. Do not invent testimonials or ROI."
+          ]
+        },
+        {
+          "id": "service",
+          "label": "Package a recurring marketing service",
+          "detail": "Define deliverables, client inputs, reporting and boundaries.",
+          "items": [
+            {
+              "id": "fr_client_rate",
+              "action": "Use broad market context only; calculate your own time/expenses."
+            },
+            {
+              "id": "fr_client_price",
+              "action": "Estimate campaign research, creative review and reporting tasks."
+            },
+            {
+              "id": "fr_market_social",
+              "action": "Use content planning lessons to build a predictable cadence."
+            }
+          ],
+          "steps": [
+            "Choose one measurable service (e.g. four original posts and a monthly report, or a basic SEO audit).",
+            "Write a scope sheet covering access, approval, publish permission, source assets and revision limits.",
+            "Create a weekly reporting template separating impressions, clicks, outcomes and unknowns."
+          ]
+        }
+      ],
+      "compare": {
+        "seo": {
+          "best": "Search-oriented clients needing audits and useful content",
+          "tradeoff": "Requires authorized property data for accurate results; no ranking promises.",
+          "access": "Free Google documentation and public audit."
+        },
+        "social": {
+          "best": "Social media managers and campaign planners",
+          "tradeoff": "Paid ad spend and results are separate; platform access requires permission.",
+          "access": "Free learning courses and demo analytics."
+        }
+      }
+    },
+    "fr-virtual-assistant": {
+      "learn": [
+        {
+          "id": "fr_va_sheets",
+          "action": "Learn spreadsheet basics and practice sorting and filtering a sample."
+        },
+        {
+          "id": "fr_va_docs",
+          "action": "Learn clean document structure and controlled sharing."
+        }
+      ],
+      "outcome": "A small portfolio of dummy administrative workflows and an explicit service scope.",
+      "question": "How do you demonstrate or deliver the service?",
+      "options": [
+        {
+          "id": "portfolio",
+          "label": "Build an operations portfolio",
+          "detail": "Show practical sample artifacts with dummy data and a clean explanation.",
+          "items": [
+            {
+              "id": "fr_write_notion",
+              "action": "Use the free portfolio structure with sample documents instead of fictional clients."
+            },
+            {
+              "id": "fr_va_book",
+              "action": "Use the free client book listing to demonstrate project tracking."
+            },
+            {
+              "id": "fr_va_lite",
+              "action": "Try the free basic CRM for tasks and contact statuses."
+            }
+          ],
+          "steps": [
+            "Prepare three sample artifacts: a weekly calendar, tracker and SOP; use no real names or emails.",
+            "For each artifact, explain the problem solved, your workflow and quality checks.",
+            "Publish only redacted/sample screenshots with clear specimen labels rather than claiming paid work."
+          ]
+        },
+        {
+          "id": "security",
+          "label": "Prepare a secure client workflow",
+          "detail": "Clarify permissions, handoffs and what you will never do without approval.",
+          "items": [
+            {
+              "id": "fr_client_docs",
+              "action": "Review Drive permissions and test viewer/editor access with sample documents."
+            },
+            {
+              "id": "fr_client_scams",
+              "action": "Read side-hustle scam red flags before applying to data-entry or remote work."
+            },
+            {
+              "id": "fr_va_crm",
+              "action": "Build a task pipeline without collecting unnecessary client identifiers."
+            }
+          ],
+          "steps": [
+            "Write a list of approved tasks and data you actually need, and decide how to escalate sensitive actions.",
+            "Add a handoff checklist for task completion, access revocation and client confirmation.",
+            "Reject jobs that ask for fees, package reshipping, passwords, banking access or unusual payment handling."
+          ]
+        }
+      ],
+      "compare": {
+        "admin": {
+          "best": "Scheduling, document preparation and owner-approved coordination",
+          "tradeoff": "Requires careful time-zone handling and human approval for communications.",
+          "access": "Free workspace guides and dummy templates."
+        },
+        "operations": {
+          "best": "Spreadsheet tasks, tracking and predictable back-office workflow",
+          "tradeoff": "Accuracy and privacy matter; real records require permission.",
+          "access": "Free Sheets and Notion starter templates."
+        }
+      }
+    },
+    "fr-photographer-illustrator": {
+      "learn": [
+        {
+          "id": "fr_photo_cc",
+          "action": "Review license families so you can distinguish commercial use, attribution and adaptation."
+        },
+        {
+          "id": "fr_photo_krita",
+          "action": "Practice an original simple exercise with layers, selection and export."
+        }
+      ],
+      "outcome": "A rights-cleared photo/illustration collection and a portfolio with your actual contribution and contact information.",
+      "question": "How do you want to publish the work?",
+      "options": [
+        {
+          "id": "gallery",
+          "label": "Build a visual gallery",
+          "detail": "Use a verified free photo or artist portfolio template with your own images.",
+          "items": [
+            {
+              "id": "fr_photo_parallel",
+              "action": "Download the free attributed Portfolio HTML template; replace demo images."
+            },
+            {
+              "id": "fr_photo_carme",
+              "action": "Remix the free Framer template for a simple modern gallery."
+            },
+            {
+              "id": "fr_photo_canva",
+              "action": "Preview the exact photo portfolio deck; check free assets and export rights first."
+            }
+          ],
+          "steps": [
+            "Select five to eight original images that represent the same type of client work.",
+            "Add alt text, plain titles, project context and rights/role where relevant.",
+            "Check thumbnails and full-size views on mobile; use a separate downloadable preview if needed."
+          ]
+        },
+        {
+          "id": "licenses",
+          "label": "Prepare an image delivery and usage pack",
+          "detail": "Help clients understand formats and intended uses.",
+          "items": [
+            {
+              "id": "fr_photo_unsplash",
+              "action": "Review stock license restrictions before incorporating external imagery."
+            },
+            {
+              "id": "fr_photo_cc",
+              "action": "Check attribution, adaptation and commercial-use conditions."
+            },
+            {
+              "id": "fr_client_price",
+              "action": "Estimate planning, production, edits and revisions in your service quote."
+            }
+          ],
+          "steps": [
+            "Write an inventory of delivered images, dimensions, original/source file inclusion and usage needs.",
+            "Record the permission status, credits and any required releases per image.",
+            "Discuss intended usage and licensing terms with the client; seek qualified advice for actual agreements."
+          ]
+        }
+      ],
+      "compare": {
+        "photo": {
+          "best": "Original product, landscape, event or portrait images",
+          "tradeoff": "Needs permission and appropriate privacy; hardware and editing time vary.",
+          "access": "Free desktop photo tools, existing camera."
+        },
+        "illustration": {
+          "best": "Original illustration and digital art work",
+          "tradeoff": "Avoid unlicensed fonts/characters and ambiguous usage rights.",
+          "access": "Krita and Inkscape free software."
+        }
+      }
+    },
+    "fr-find-clients": {
+      "learn": [
+        {
+          "id": "fr_client_upwork",
+          "action": "Study how client and skill fit, proof of work, and relevant proposals connect."
+        },
+        {
+          "id": "fr_client_ftc",
+          "action": "Learn red flags such as upfront payments, fake tasks and fictitious payouts."
+        }
+      ],
+      "outcome": "A small list of plausible opportunities, three tailored drafts and an honest proof-of-work link.",
+      "question": "What is blocking the next step?",
+      "options": [
+        {
+          "id": "profile",
+          "label": "Improve your profile credibility",
+          "detail": "Clarify what you do and what evidence you have.",
+          "items": [
+            {
+              "id": "fr_market_framer",
+              "action": "Create a free one-page portfolio with one real deliverable rather than exaggerated claims."
+            },
+            {
+              "id": "fr_client_fiverr_rules",
+              "action": "Read how marketplace listing categories and claims are regulated."
+            },
+            {
+              "id": "fr_client_upwork",
+              "action": "Review profile/portfolio guidance."
+            }
+          ],
+          "steps": [
+            "Write a one-sentence service statement: audience, deliverable and problem solved.",
+            "Choose two relevant specimens with your actual role and scope; label practice work clearly.",
+            "Review your public profile for identity exposure, overclaims and outdated links."
+          ]
+        },
+        {
+          "id": "proposal",
+          "label": "Improve pitch relevance and follow-ups",
+          "detail": "Create a concise proposal and a limited non-spam follow-up workflow.",
+          "items": [
+            {
+              "id": "fr_client_proposal",
+              "action": "Use the platform’s exact term fields and follow its rules on contact."
+            },
+            {
+              "id": "fr_client_price",
+              "action": "Estimate a realistic scope before quoting."
+            },
+            {
+              "id": "fr_va_lite",
+              "action": "Use the free CRM tracker to record opportunity status."
+            }
+          ],
+          "steps": [
+            "Write three tailored openings explaining the actual brief rather than yourself alone.",
+            "Add one relevant example, a practical question and a clear deliverable/price estimate if appropriate.",
+            "Prepare a single respectful follow-up or stop rule; do not automate spam or bypass platform rules."
+          ]
+        }
+      ],
+      "compare": {
+        "marketplace": {
+          "best": "Public jobs or service listings with established workflows",
+          "tradeoff": "Connects, fees, account requirements, competition and conditional protection apply.",
+          "access": "Free platform guides; applying or paid work can cost."
+        },
+        "direct": {
+          "best": "Niche businesses and direct relationships",
+          "tradeoff": "No automatic platform payment protection; lawful contact, scope and permission matter.",
+          "access": "Use public business information and a local tracker."
+        }
+      }
+    },
+    "fr-pricing-scope": {
+      "learn": [
+        {
+          "id": "fr_client_price",
+          "action": "Read how a defined scope supports a fixed estimate."
+        },
+        {
+          "id": "fr_client_rate",
+          "action": "Learn why broad marketplace rates are only contextual and actual net earnings vary."
+        }
+      ],
+      "outcome": "A quote worksheet, draft scope outline and transparent pricing assumptions for client discussion.",
+      "question": "What do you need to make the agreement clearer?",
+      "options": [
+        {
+          "id": "scope",
+          "label": "Prepare a scope and acceptance checklist",
+          "detail": "Write project terms in accessible plain language, without pretending to provide a universally valid contract.",
+          "items": [
+            {
+              "id": "fr_client_fiverr_rules",
+              "action": "Review delivery time, inclusions and revision concepts."
+            },
+            {
+              "id": "fr_client_contract",
+              "action": "Read the NYC-specific rights resource only if applicable as an example of why local laws differ."
+            },
+            {
+              "id": "fr_write_plain",
+              "action": "Use plain-language guidelines to make scope understandable."
+            }
+          ],
+          "steps": [
+            "Write deliverables, formats, deadlines, client inputs, included revisions and what counts as scope change.",
+            "State payment assumptions, acceptance criteria and what rights or source files are intended to be discussed.",
+            "Flag legal and tax questions for a qualified professional in your jurisdiction; never assume one online template is valid everywhere."
+          ]
+        },
+        {
+          "id": "invoice",
+          "label": "Prepare an invoice and payment tracker",
+          "detail": "Separate planning estimates from approved invoices and actual payments.",
+          "items": [
+            {
+              "id": "fr_client_wave",
+              "action": "Download a suitable free invoice template and check local invoice requirements."
+            },
+            {
+              "id": "fr_client_zen",
+              "action": "Choose zero only if the listing still offers a free download; use the tracker for fictional data."
+            },
+            {
+              "id": "fr_client_fee",
+              "action": "Review fee terms before estimating net proceeds."
+            }
+          ],
+          "steps": [
+            "Make a sample invoice with a fictional client, date, unique reference, mutually agreed items and due date.",
+            "Track quoted, approved, invoiced and paid amounts separately; use your own currency and valid local requirements.",
+            "Reconcile sample numbers and draft a polite payment reminder, without requesting payment for any real transaction."
+          ]
+        }
+      ],
+      "compare": {
+        "fixed": {
+          "best": "Well-defined, discrete deliverables",
+          "tradeoff": "Scope creep and revision uncertainty must be agreed; no rate guarantee.",
+          "access": "Free estimating guide and worksheet."
+        },
+        "hourly": {
+          "best": "Changing work or ongoing support",
+          "tradeoff": "Time tracking, approval thresholds and transparent bills are essential.",
+          "access": "Free spreadsheet practice and platform help."
+        }
+      }
+    },
+    "fr-delivery": {
+      "learn": [
+        {
+          "id": "fr_client_order",
+          "action": "Learn the order lifecycle and revision requirements."
+        },
+        {
+          "id": "fr_client_docs",
+          "action": "Practice safe file sharing permissions using nonconfidential test files."
+        }
+      ],
+      "outcome": "A tested handoff pack, version/status tracker and acceptance process for the chosen service.",
+      "question": "How do you close the project responsibly?",
+      "options": [
+        {
+          "id": "feedback",
+          "label": "Request feedback and portfolio permission",
+          "detail": "Ask appropriately and only publish client work with agreement.",
+          "items": [
+            {
+              "id": "fr_client_upwork",
+              "action": "Read portfolio and client relevance guidance."
+            },
+            {
+              "id": "fr_client_fiverr_rules",
+              "action": "Review rules for honest platform profiles and listings."
+            },
+            {
+              "id": "fr_va_crm",
+              "action": "Use the free client tracker to record follow-up status with dummy data."
+            }
+          ],
+          "steps": [
+            "Draft a message asking for specific feedback on agreed objectives rather than a forced positive review.",
+            "Request separate permission to showcase work and quote any feedback; do not assume a contract permits this.",
+            "If permission is denied, create explicitly fictional or anonymized practice samples instead."
+          ]
+        },
+        {
+          "id": "admin",
+          "label": "Close invoices and archive safely",
+          "detail": "Keep records without unnecessarily collecting data.",
+          "items": [
+            {
+              "id": "fr_client_zen",
+              "action": "Set up a free-at-zero tracker if still available."
+            },
+            {
+              "id": "fr_client_wave",
+              "action": "Adapt a free invoice worksheet to local requirements."
+            },
+            {
+              "id": "fr_client_protect",
+              "action": "Check the official conditional payout workflow; do not treat it as unconditional coverage."
+            },
+            {
+              "id": "fr_client_ledger",
+              "action": "Review the invoice ledger setup and verify the template price before duplicating; use a dummy record."
+            }
+          ],
+          "steps": [
+            "Reconcile the mock deliverable, acceptance, invoice and payment fields.",
+            "Archive a version of your own permitted project files and remove unnecessary client identifiers.",
+            "Record lessons learned and one improvement for future scope/review; preserve agreed confidentiality."
+          ]
+        }
+      ],
+      "compare": {
+        "review": {
+          "best": "Projects with frequent revisions or approvals",
+          "tradeoff": "Changes outside scope need explicit approval; review windows vary.",
+          "access": "Free board and client workspace templates."
+        },
+        "handoff": {
+          "best": "Final outputs, source files and documentation",
+          "tradeoff": "Permissions, licensing and support scope must be agreed.",
+          "access": "Free file-sharing docs and local checklist."
+        }
+      }
+    },
+    "fr-portfolio": {
+      "learn": [
+        {
+          "id": "fr_client_upwork",
+          "action": "Learn why a portfolio needs relevance to the client and why specimen projects can be valid."
+        },
+        {
+          "id": "fr_gd_canva_collection",
+          "action": "Browse free presentation options and determine which format serves your intended audience."
+        }
+      ],
+      "outcome": "A truthful, useful, publicly shareable portfolio with relevant examples, exact links and rights verified.",
+      "question": "What else will make it trustworthy?",
+      "options": [
+        {
+          "id": "evidence",
+          "label": "Write better case studies",
+          "detail": "Make your actual contributions and outcomes clear.",
+          "items": [
+            {
+              "id": "fr_ux_velia",
+              "action": "Use the free designer case-study layout as a structural reference if relevant."
+            },
+            {
+              "id": "fr_write_plain",
+              "action": "Use plain language for objective, scope, process and limitations."
+            },
+            {
+              "id": "fr_photo_cc",
+              "action": "Check the usage rights for sample imagery before publication."
+            }
+          ],
+          "steps": [
+            "Write a one-paragraph context for each sample: objective, audience, constraints and actual role.",
+            "Show one key decision and the final result, stating if the project was personal, hypothetical or client work.",
+            "Include real measurable results only when documented and permitted; do not fabricate testimonials."
+          ]
+        },
+        {
+          "id": "publish",
+          "label": "Publish and test the link",
+          "detail": "Share a lightweight page or document that works for a stranger.",
+          "items": [
+            {
+              "id": "fr_web_pages",
+              "action": "Read the static hosting quickstart and verify current free terms."
+            },
+            {
+              "id": "fr_web_license",
+              "action": "Preserve required HTML5 UP credit when you use its templates."
+            },
+            {
+              "id": "fr_gd_behance",
+              "action": "Review project publishing instructions and account requirements, if you prefer a profile."
+            }
+          ],
+          "steps": [
+            "Confirm the source template and asset use terms, replace all placeholders and check metadata.",
+            "Test a view-only link in another session; confirm desktop and phone readability and media playback.",
+            "Write a concise portfolio introduction and keep it updated as you finish actual work."
+          ]
+        }
+      ],
+      "compare": {
+        "visual": {
+          "best": "Graphic designers, illustrators, photographers and marketing decks",
+          "tradeoff": "May include premium elements; audit before export.",
+          "access": "Free Canva collection, zero-price creator template or free HTML gallery."
+        },
+        "website": {
+          "best": "Developers, editors, writers and flexible case studies",
+          "tradeoff": "Custom domain, hosted media and branding can incur costs.",
+          "access": "Direct free template listings; free starter hosting where eligible."
+        }
+      }
+    }
+  }
+}

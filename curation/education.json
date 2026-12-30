@@ -1,0 +1,2765 @@
+{
+  "resources": {
+    "ed6_bclos": {
+      "name": "British Council",
+      "title": "English level test",
+      "url": "https://learnenglish.britishcouncil.org/english-levels/online-english-level-test",
+      "type": "Diagnostic",
+      "cost": "Free online level estimate; registration may be required.",
+      "caveat": "Not an accredited English certificate; use to choose practice level.",
+      "checked": "2026-12-30",
+      "verification": "Official source located",
+      "domain": "learnenglish.britishcouncil.org"
+    },
+    "ed6_bcsp": {
+      "name": "British Council",
+      "title": "A1 speaking practice",
+      "url": "https://learnenglish.britishcouncil.org/free-resources/speaking/a1",
+      "type": "Interactive lessons",
+      "cost": "Free lessons; registration for saved progress may be required.",
+      "caveat": "Practice own speech; course does not certify pronunciation.",
+      "checked": "2026-12-30",
+      "verification": "Official source located",
+      "domain": "learnenglish.britishcouncil.org"
+    },
+    "ed6_bclis": {
+      "name": "British Council",
+      "title": "A1 listening practice",
+      "url": "https://learnenglish.britishcouncil.org/free-resources/listening/a1",
+      "type": "Audio exercises",
+      "cost": "Free lessons.",
+      "caveat": "Use headphones if available; check comprehension before replay.",
+      "checked": "2026-12-30",
+      "verification": "Official source located",
+      "domain": "learnenglish.britishcouncil.org"
+    },
+    "ed6_bcgram": {
+      "name": "British Council",
+      "title": "A1–A2 grammar practice",
+      "url": "https://learnenglish.britishcouncil.org/free-resources/grammar/a1-a2",
+      "type": "Exercises",
+      "cost": "Free lessons.",
+      "caveat": "Lessons ordered by level rather than as a complete single course.",
+      "checked": "2026-12-30",
+      "verification": "Official source located",
+      "domain": "learnenglish.britishcouncil.org"
+    },
+    "ed6_bcb1": {
+      "name": "British Council",
+      "title": "B1 speaking practice",
+      "url": "https://learnenglish.britishcouncil.org/free-resources/speaking/b1",
+      "type": "Interactive lessons",
+      "cost": "Free lessons.",
+      "caveat": "Choose level based on actual comfort.",
+      "checked": "2026-12-30",
+      "verification": "Official source located",
+      "domain": "learnenglish.britishcouncil.org"
+    },
+    "ed6_bcwrite": {
+      "name": "British Council",
+      "title": "B1 writing practice",
+      "url": "https://learnenglish.britishcouncil.org/free-resources/writing/b1",
+      "type": "Writing practice",
+      "cost": "Free lessons.",
+      "caveat": "Model writing is not a personalized assessment.",
+      "checked": "2026-12-30",
+      "verification": "Official source located",
+      "domain": "learnenglish.britishcouncil.org"
+    },
+    "ed6_bcwork": {
+      "name": "British Council",
+      "title": "English for emails",
+      "url": "https://learnenglish.britishcouncil.org/free-resources/business/english-emails",
+      "type": "Business lessons",
+      "cost": "Free reading and exercises.",
+      "caveat": "Adapt to audience; do not copy confidential work emails.",
+      "checked": "2026-12-30",
+      "verification": "Official source located",
+      "domain": "learnenglish.britishcouncil.org"
+    },
+    "ed6_bctalk": {
+      "name": "British Council",
+      "title": "Starting Out video series",
+      "url": "https://learnenglish.britishcouncil.org/free-resources/general/video-series/starting-out",
+      "type": "Video lesson series",
+      "cost": "Free videos and exercises.",
+      "caveat": "No need to purchase paid coaching.",
+      "checked": "2026-12-30",
+      "verification": "Official source located",
+      "domain": "learnenglish.britishcouncil.org"
+    },
+    "ed6_mdn": {
+      "name": "MDN",
+      "title": "Getting started with the web",
+      "url": "https://developer.mozilla.org/en-US/docs/Learn_web_development/Getting_started",
+      "type": "Documentation course",
+      "cost": "Free text lessons.",
+      "caveat": "Desktop browser and text editor recommended.",
+      "checked": "2026-12-30",
+      "verification": "Official page reachable",
+      "domain": "developer.mozilla.org"
+    },
+    "ed6_html": {
+      "name": "MDN",
+      "title": "Structuring content with HTML",
+      "url": "https://developer.mozilla.org/en-US/docs/Learn_web_development/Core/Structuring_content",
+      "type": "Course module",
+      "cost": "Free docs and challenges.",
+      "caveat": "Practice with your own site files.",
+      "checked": "2026-12-30",
+      "verification": "Official page reachable",
+      "domain": "developer.mozilla.org"
+    },
+    "ed6_css": {
+      "name": "MDN",
+      "title": "CSS styling basics",
+      "url": "https://developer.mozilla.org/en-US/docs/Learn_web_development/Core/Styling_basics",
+      "type": "Course module",
+      "cost": "Free docs and examples.",
+      "caveat": "Build a page first.",
+      "checked": "2026-12-30",
+      "verification": "Official page reachable",
+      "domain": "developer.mozilla.org"
+    },
+    "ed6_js": {
+      "name": "MDN",
+      "title": "Dynamic scripting with JavaScript",
+      "url": "https://developer.mozilla.org/en-US/docs/Learn_web_development/Core/Scripting",
+      "type": "Course module",
+      "cost": "Free docs and exercises.",
+      "caveat": "Learn HTML before DOM exercises.",
+      "checked": "2026-12-30",
+      "verification": "Official page reachable",
+      "domain": "developer.mozilla.org"
+    },
+    "ed6_a11y": {
+      "name": "MDN",
+      "title": "Accessibility module",
+      "url": "https://developer.mozilla.org/en-US/docs/Learn_web_development/Core/Accessibility",
+      "type": "Course module",
+      "cost": "Free lessons.",
+      "caveat": "Automated checks alone do not prove accessibility.",
+      "checked": "2026-12-30",
+      "verification": "Official page reachable",
+      "domain": "developer.mozilla.org"
+    },
+    "ed6_odin": {
+      "name": "The Odin Project",
+      "title": "Foundations curriculum",
+      "url": "https://www.theodinproject.com/paths/foundations/courses/foundations",
+      "type": "Project-based course",
+      "cost": "Free learning.",
+      "caveat": "Independent self-study; desktop setup needed.",
+      "checked": "2026-12-30",
+      "verification": "Official page reachable",
+      "domain": "www.theodinproject.com"
+    },
+    "ed6_github": {
+      "name": "GitHub Docs",
+      "title": "Quickstart for GitHub Pages",
+      "url": "https://docs.github.com/en/pages/quickstart",
+      "type": "Publishing guide",
+      "cost": "Free documentation; public repos qualify for Pages on GitHub Free.",
+      "caveat": "Publishing makes page visible; don't upload secrets or personal details.",
+      "checked": "2026-12-30",
+      "verification": "Official page reachable",
+      "domain": "docs.github.com"
+    },
+    "ed6_frontend": {
+      "name": "Frontend Mentor",
+      "title": "Frontend challenge library",
+      "url": "https://www.frontendmentor.io/challenges",
+      "type": "Practice challenges",
+      "cost": "Free challenges available alongside paid ones.",
+      "caveat": "Filter for free and appropriate skill level; account needed for submissions.",
+      "checked": "2026-12-30",
+      "verification": "Official page reachable",
+      "domain": "www.frontendmentor.io"
+    },
+    "ed6_cs50": {
+      "name": "Harvard CS50",
+      "title": "CS50x introduction to computer science",
+      "url": "https://cs50.harvard.edu/x/",
+      "type": "University course",
+      "cost": "Free course materials; optional certificate terms vary.",
+      "caveat": "Check current certificate completion rules; no college credit implied.",
+      "checked": "2026-12-30",
+      "verification": "Official page reachable",
+      "domain": "cs50.harvard.edu"
+    },
+    "ed6_python": {
+      "name": "Harvard CS50",
+      "title": "CS50P introduction to Python",
+      "url": "https://cs50.harvard.edu/python/",
+      "type": "University course",
+      "cost": "Free materials; optional credential terms vary.",
+      "caveat": "Assignments may need external accounts.",
+      "checked": "2026-12-30",
+      "verification": "Official page reachable",
+      "domain": "cs50.harvard.edu"
+    },
+    "ed6_git": {
+      "name": "Git project",
+      "title": "Pro Git book: Git basics",
+      "url": "https://git-scm.com/book/en/v2/Git-Basics-Getting-a-Git-Repository",
+      "type": "Book chapter",
+      "cost": "Free open book.",
+      "caveat": "Learn status and diff before risking real files.",
+      "checked": "2026-12-30",
+      "verification": "Official page reachable",
+      "domain": "git-scm.com"
+    },
+    "ed6_gitbranch": {
+      "name": "Git project",
+      "title": "Basic branching and merging",
+      "url": "https://git-scm.com/book/en/v2/Git-Branching-Basic-Branching-and-Merging",
+      "type": "Book chapter",
+      "cost": "Free open book.",
+      "caveat": "Use a practice repository first.",
+      "checked": "2026-12-30",
+      "verification": "Official page reachable",
+      "domain": "git-scm.com"
+    },
+    "ed6_githubhello": {
+      "name": "GitHub Docs",
+      "title": "Hello World quickstart",
+      "url": "https://docs.github.com/en/get-started/using-github/hello-world",
+      "type": "Tutorial",
+      "cost": "Free guide; account required to practice.",
+      "caveat": "Use a non-sensitive test repo.",
+      "checked": "2026-12-30",
+      "verification": "Official page reachable",
+      "domain": "docs.github.com"
+    },
+    "ed6_githublabs": {
+      "name": "GitHub Skills",
+      "title": "Introduction to GitHub exercise",
+      "url": "https://github.com/skills/introduction-to-github",
+      "type": "Interactive exercise repository",
+      "cost": "Free public lesson; account required.",
+      "caveat": "Practice with a throwaway repo.",
+      "checked": "2026-12-30",
+      "verification": "Official page reachable",
+      "domain": "github.com"
+    },
+    "ed6_pythonbook": {
+      "name": "Python",
+      "title": "Python tutorial",
+      "url": "https://docs.python.org/3/tutorial/index.html",
+      "type": "Official tutorial",
+      "cost": "Free docs.",
+      "caveat": "Prior programming familiarity helps; avoid dependency installs on shared machines.",
+      "checked": "2026-12-30",
+      "verification": "Official page reachable",
+      "domain": "docs.python.org"
+    },
+    "ed6_debug": {
+      "name": "Python",
+      "title": "Errors and exceptions",
+      "url": "https://docs.python.org/3/tutorial/errors.html",
+      "type": "Official lesson",
+      "cost": "Free docs.",
+      "caveat": "Learn to read traceback messages from your own code.",
+      "checked": "2026-12-30",
+      "verification": "Official page reachable",
+      "domain": "docs.python.org"
+    },
+    "ed6_cornell": {
+      "name": "Cornell Learning Strategies Center",
+      "title": "The Cornell note-taking system",
+      "url": "https://lsc.cornell.edu/how-to-study/taking-notes/cornell-note-taking-system/",
+      "type": "Study method",
+      "cost": "Free guide and template.",
+      "caveat": "Adapt format to your subject; no one study style fits all.",
+      "checked": "2026-12-30",
+      "verification": "Official page reachable",
+      "domain": "lsc.cornell.edu"
+    },
+    "ed6_uncsp": {
+      "name": "Cornell Learning Strategies Center",
+      "title": "Effective study strategies: retrieval and spaced practice",
+      "url": "https://lsc.cornell.edu/how-to-study/studying-for-and-taking-exams/effective-study-strategies/",
+      "type": "Study method",
+      "cost": "Free guide.",
+      "caveat": "Works best with frequent retrieval and feedback.",
+      "checked": "2026-12-30",
+      "verification": "Official source located",
+      "domain": "lsc.cornell.edu"
+    },
+    "ed6_uncactive": {
+      "name": "Cornell Learning Strategies Center",
+      "title": "Concept mapping and active learning",
+      "url": "https://lsc.cornell.edu/how-to-study/concept-maps/",
+      "type": "Study guide",
+      "cost": "Free reading.",
+      "caveat": "Try techniques and keep what improves recall.",
+      "checked": "2026-12-30",
+      "verification": "Official source located",
+      "domain": "lsc.cornell.edu"
+    },
+    "ed6_uncplan": {
+      "name": "Cornell Learning Strategies Center",
+      "title": "Semester and weekly calendars",
+      "url": "https://lsc.cornell.edu/managing-time/",
+      "type": "Planning worksheet",
+      "cost": "Free study-planning materials.",
+      "caveat": "Do not fill every waking hour.",
+      "checked": "2026-12-30",
+      "verification": "Official source located",
+      "domain": "lsc.cornell.edu"
+    },
+    "ed6_uncpro": {
+      "name": "Cornell Learning Strategies Center",
+      "title": "Break the cycle of procrastination",
+      "url": "https://lsc.cornell.edu/break-the-cycle-of-procrastination/",
+      "type": "Study skills guide",
+      "cost": "Free reading.",
+      "caveat": "Persistent distress or impairment may warrant professional support.",
+      "checked": "2026-12-30",
+      "verification": "Official source located",
+      "domain": "lsc.cornell.edu"
+    },
+    "ed6_openlearn": {
+      "name": "OpenLearn",
+      "title": "Learning how to learn",
+      "url": "https://www.open.edu/openlearn/education-development/learning-how-learn",
+      "type": "Open course",
+      "cost": "Free learning material; registration may be needed for tracking.",
+      "caveat": "Check course level and any optional statement conditions.",
+      "checked": "2026-12-30",
+      "verification": "Official source located",
+      "domain": "www.open.edu"
+    },
+    "ed6_anki": {
+      "name": "Anki",
+      "title": "Getting started manual",
+      "url": "https://docs.ankiweb.net/manual/getting-started",
+      "type": "Tool documentation",
+      "cost": "Desktop Anki is free; some mobile implementations are paid.",
+      "caveat": "Use cards for short retrieval questions, not copied textbooks.",
+      "checked": "2026-12-30",
+      "verification": "Official page reachable",
+      "domain": "docs.ankiweb.net"
+    },
+    "ed6_gsintro": {
+      "name": "Google Workspace Learning Center",
+      "title": "Google Sheets training and help",
+      "url": "https://support.google.com/a/users/answer/9282959?hl=en",
+      "type": "Course guide",
+      "cost": "Free documentation; consumer Google account may be needed for Sheets.",
+      "caveat": "Do not upload private spreadsheets to cloud without permission.",
+      "checked": "2026-12-30",
+      "verification": "Official page reachable",
+      "domain": "support.google.com"
+    },
+    "ed6_gsch": {
+      "name": "Google Workspace Learning Center",
+      "title": "Sheets cheat sheet",
+      "url": "https://support.google.com/a/users/answer/9300022?hl=en",
+      "type": "Reference guide",
+      "cost": "Free documentation.",
+      "caveat": "Keyboard shortcut differences vary by OS.",
+      "checked": "2026-12-30",
+      "verification": "Official page reachable",
+      "domain": "support.google.com"
+    },
+    "ed6_gsfunc": {
+      "name": "Google Sheets Help",
+      "title": "Google Sheets function list",
+      "url": "https://support.google.com/docs/table/25273?hl=en",
+      "type": "Function reference",
+      "cost": "Free reference.",
+      "caveat": "Check inputs and error cases.",
+      "checked": "2026-12-30",
+      "verification": "Official page reachable",
+      "domain": "support.google.com"
+    },
+    "ed6_gspivot": {
+      "name": "Google Sheets Help",
+      "title": "Create and use pivot tables",
+      "url": "https://support.google.com/docs/answer/1272900?hl=en",
+      "type": "Practice guide",
+      "cost": "Free instructions.",
+      "caveat": "Desktop recommended; remove sensitive fields.",
+      "checked": "2026-12-30",
+      "verification": "Official page reachable",
+      "domain": "support.google.com"
+    },
+    "ed6_gschart": {
+      "name": "Google Sheets Help",
+      "title": "Add and edit a chart",
+      "url": "https://support.google.com/docs/answer/63824?hl=en",
+      "type": "Practice guide",
+      "cost": "Free instructions.",
+      "caveat": "Label axes and source dates; avoid misleading scales.",
+      "checked": "2026-12-30",
+      "verification": "Official page reachable",
+      "domain": "support.google.com"
+    },
+    "ed6_excel": {
+      "name": "Microsoft Support",
+      "title": "Excel help and learning",
+      "url": "https://support.microsoft.com/en-us/excel/",
+      "type": "Reference guide",
+      "cost": "Free guidance; desktop Excel can require a paid license.",
+      "caveat": "Use Google Sheets or LibreOffice if Excel isn't available.",
+      "checked": "2026-12-30",
+      "verification": "Official page reachable",
+      "domain": "support.microsoft.com"
+    },
+    "ed6_libre": {
+      "name": "LibreOffice Docs",
+      "title": "Calc Guide 26.2",
+      "url": "https://books.libreoffice.org/en/CG262/CG262.html",
+      "type": "Reference book",
+      "cost": "Free open-source software and guides.",
+      "caveat": "Download only from official source.",
+      "checked": "2026-12-30",
+      "verification": "Official source located",
+      "domain": "books.libreoffice.org"
+    },
+    "ed6_sql": {
+      "name": "Harvard CS50",
+      "title": "CS50 SQL course",
+      "url": "https://cs50.harvard.edu/sql/",
+      "type": "University course",
+      "cost": "Free materials; credential conditions vary.",
+      "caveat": "Use only training databases.",
+      "checked": "2026-12-30",
+      "verification": "Official page reachable",
+      "domain": "cs50.harvard.edu"
+    },
+    "ed6_sqlite": {
+      "name": "SQLite",
+      "title": "CLI documentation",
+      "url": "https://sqlite.org/cli.html",
+      "type": "Practical reference",
+      "cost": "Free tool and documentation.",
+      "caveat": "Avoid modifying production DBs while learning.",
+      "checked": "2026-12-30",
+      "verification": "Official page reachable",
+      "domain": "sqlite.org"
+    },
+    "ed6_postgres": {
+      "name": "PostgreSQL",
+      "title": "SQL tutorial",
+      "url": "https://www.postgresql.org/docs/current/tutorial-sql.html",
+      "type": "Official tutorial",
+      "cost": "Free documentation and software.",
+      "caveat": "Local install or course sandbox required.",
+      "checked": "2026-12-30",
+      "verification": "Official page reachable",
+      "domain": "www.postgresql.org"
+    },
+    "ed6_sqlselect": {
+      "name": "PostgreSQL",
+      "title": "Queries tutorial",
+      "url": "https://www.postgresql.org/docs/current/tutorial-select.html",
+      "type": "Practice lesson",
+      "cost": "Free docs.",
+      "caveat": "Start with SELECT and no personal data.",
+      "checked": "2026-12-30",
+      "verification": "Official page reachable",
+      "domain": "www.postgresql.org"
+    },
+    "ed6_sqljoin": {
+      "name": "PostgreSQL",
+      "title": "Joins tutorial",
+      "url": "https://www.postgresql.org/docs/current/tutorial-join.html",
+      "type": "Practice lesson",
+      "cost": "Free docs.",
+      "caveat": "Validate row counts after joins.",
+      "checked": "2026-12-30",
+      "verification": "Official page reachable",
+      "domain": "www.postgresql.org"
+    },
+    "ed6_pandas": {
+      "name": "pandas",
+      "title": "Getting started tutorials",
+      "url": "https://pandas.pydata.org/docs/getting_started/intro_tutorials/index.html",
+      "type": "Official tutorials",
+      "cost": "Free open-source library/docs.",
+      "caveat": "Python environment or free notebook service required.",
+      "checked": "2026-12-30",
+      "verification": "Official page reachable",
+      "domain": "pandas.pydata.org"
+    },
+    "ed6_pandasread": {
+      "name": "pandas",
+      "title": "Read and write tabular data",
+      "url": "https://pandas.pydata.org/docs/getting_started/intro_tutorials/02_read_write.html",
+      "type": "Practice lesson",
+      "cost": "Free docs.",
+      "caveat": "Use public sample data.",
+      "checked": "2026-12-30",
+      "verification": "Official page reachable",
+      "domain": "pandas.pydata.org"
+    },
+    "ed6_pandasagg": {
+      "name": "pandas",
+      "title": "Calculate summary statistics",
+      "url": "https://pandas.pydata.org/docs/getting_started/intro_tutorials/06_calculate_statistics.html",
+      "type": "Practice lesson",
+      "cost": "Free docs.",
+      "caveat": "Check group sizes and missing data.",
+      "checked": "2026-12-30",
+      "verification": "Official page reachable",
+      "domain": "pandas.pydata.org"
+    },
+    "ed6_pandasplot": {
+      "name": "pandas",
+      "title": "Create plots",
+      "url": "https://pandas.pydata.org/docs/getting_started/intro_tutorials/04_plotting.html",
+      "type": "Practice lesson",
+      "cost": "Free docs.",
+      "caveat": "Label chart and avoid misrepresenting correlation.",
+      "checked": "2026-12-30",
+      "verification": "Official page reachable",
+      "domain": "pandas.pydata.org"
+    },
+    "ed6_owid": {
+      "name": "Our World in Data",
+      "title": "Data explorer",
+      "url": "https://ourworldindata.org/explorers",
+      "type": "Public datasets",
+      "cost": "Free to explore; check data-specific license.",
+      "caveat": "Cite each original source and timeframe; avoid unsupported claims.",
+      "checked": "2026-12-30",
+      "verification": "Official page reachable",
+      "domain": "ourworldindata.org"
+    },
+    "ed6_careerinterest": {
+      "name": "CareerOneStop",
+      "title": "Interest Assessment",
+      "url": "https://cloudfront.careeronestop.org/ExploreCareers/Assessments/interests.aspx",
+      "type": "Self-assessment",
+      "cost": "Free tool.",
+      "caveat": "US occupational framing; self-reflection not a diagnosis or placement.",
+      "checked": "2026-12-30",
+      "verification": "Official source located",
+      "domain": "cloudfront.careeronestop.org"
+    },
+    "ed6_careerskill": {
+      "name": "CareerOneStop",
+      "title": "Skills Matcher",
+      "url": "https://www.careeronestop.org/Toolkit/Skills/skills-matcher.aspx",
+      "type": "Self-assessment",
+      "cost": "Free tool.",
+      "caveat": "Self-rated skills; results not a hiring decision.",
+      "checked": "2026-12-30",
+      "verification": "Official source located",
+      "domain": "www.careeronestop.org"
+    },
+    "ed6_onet": {
+      "name": "O*NET OnLine",
+      "title": "Occupation search",
+      "url": "https://www.onetonline.org/",
+      "type": "Occupational database",
+      "cost": "Free public US resource.",
+      "caveat": "US occupations and tasks; local job demands vary.",
+      "checked": "2026-12-30",
+      "verification": "Official page reachable",
+      "domain": "www.onetonline.org"
+    },
+    "ed6_bls": {
+      "name": "US Bureau of Labor Statistics",
+      "title": "Occupational Outlook Handbook",
+      "url": "https://www.bls.gov/ooh/",
+      "type": "Career reference",
+      "cost": "Free official US information.",
+      "caveat": "Wages/outlook are US estimates and historical data; no outcome guarantee.",
+      "checked": "2026-12-30",
+      "verification": "Official page reachable",
+      "domain": "www.bls.gov"
+    },
+    "ed6_ncs": {
+      "name": "National Career Service",
+      "title": "NCS career and jobs services",
+      "url": "https://ncs.gov.in/about-us",
+      "type": "Official career portal",
+      "cost": "Free public overview; registration for job services.",
+      "caveat": "India-specific; verify listings independently.",
+      "checked": "2026-12-30",
+      "verification": "Official page reachable",
+      "domain": "ncs.gov.in"
+    },
+    "ed6_ncsfaq": {
+      "name": "National Career Service",
+      "title": "NCS FAQ and jobseeker help",
+      "url": "https://ncs.gov.in/faq",
+      "type": "Official help",
+      "cost": "Free to read.",
+      "caveat": "India-specific; do not pay for unofficial NCS offers.",
+      "checked": "2026-12-30",
+      "verification": "Official page reachable",
+      "domain": "ncs.gov.in"
+    },
+    "ed6_skillindia": {
+      "name": "Skill India Digital Hub",
+      "title": "Free online courses",
+      "url": "https://www.skillindiadigital.gov.in/free-online-courses",
+      "type": "Official course catalog",
+      "cost": "Free courses listed; verify enrollment and credential terms.",
+      "caveat": "Indian programmes and access conditions vary; course listings may change.",
+      "checked": "2026-12-30",
+      "verification": "Official page reachable",
+      "domain": "www.skillindiadigital.gov.in"
+    },
+    "ed6_pmkvy": {
+      "name": "National Career Service",
+      "title": "PMKVY 4.0 scheme",
+      "url": "https://ncs.gov.in/pmKaushalYojna",
+      "type": "Official eligibility overview",
+      "cost": "Programme may provide free eligible training.",
+      "caveat": "India-specific: eligibility and local batch availability govern access.",
+      "checked": "2026-12-30",
+      "verification": "Official page reachable",
+      "domain": "ncs.gov.in"
+    },
+    "ed6_careerresume": {
+      "name": "CareerOneStop",
+      "title": "Resume Guide introduction",
+      "url": "https://cloudfront.careeronestop.org/JobSearch/Resumes/ResumeGuide/introduction.aspx?frd=true",
+      "type": "Career guide",
+      "cost": "Free US public training materials.",
+      "caveat": "Adapt local CV practices; never invent achievements.",
+      "checked": "2026-12-30",
+      "verification": "Official source located",
+      "domain": "cloudfront.careeronestop.org"
+    },
+    "ed6_resumeharvard": {
+      "name": "Harvard Mignone Center for Career Success",
+      "title": "Create a strong resume",
+      "url": "https://careerservices.fas.harvard.edu/resources/create-a-strong-resume/",
+      "type": "Guide and examples",
+      "cost": "Free public resources.",
+      "caveat": "Do not copy example credentials or exaggerate.",
+      "checked": "2026-12-30",
+      "verification": "Official page reachable",
+      "domain": "careerservices.fas.harvard.edu"
+    },
+    "ed6_coverharvard": {
+      "name": "Harvard Mignone Center",
+      "title": "Create a resume/CV or cover letter",
+      "url": "https://careerservices.fas.harvard.edu/channels/create-a-resume-cv-or-cover-letter/",
+      "type": "Examples",
+      "cost": "Free access to guidance and examples.",
+      "caveat": "Templates are starting points; use original details.",
+      "checked": "2026-12-30",
+      "verification": "Official source located",
+      "domain": "careerservices.fas.harvard.edu"
+    },
+    "ed6_interview": {
+      "name": "CareerOneStop",
+      "title": "Get ready to interview",
+      "url": "https://cloudfront.careeronestop.org/JobSearch/Interview/get-ready.aspx?frd=true",
+      "type": "Interview guide",
+      "cost": "Free public guide.",
+      "caveat": "Practice honest answers; wages and hiring law differ by country.",
+      "checked": "2026-12-30",
+      "verification": "Official source located",
+      "domain": "cloudfront.careeronestop.org"
+    },
+    "ed6_purdue": {
+      "name": "Purdue OWL",
+      "title": "Resume design",
+      "url": "https://owl.purdue.edu/owl/job_search_writing/resumes_and_vitas/resume_design.html",
+      "type": "Writing guide",
+      "cost": "Free reading.",
+      "caveat": "Use accessible layout and original facts.",
+      "checked": "2026-12-30",
+      "verification": "Official page reachable",
+      "domain": "owl.purdue.edu"
+    },
+    "ed6_pagesportfolio": {
+      "name": "GitHub Docs",
+      "title": "What is GitHub Pages?",
+      "url": "https://docs.github.com/en/pages/getting-started-with-github-pages/what-is-github-pages",
+      "type": "Project publication guide",
+      "cost": "Free guide; public repository may be required for free hosting.",
+      "caveat": "Do not inadvertently publish private data.",
+      "checked": "2026-12-30",
+      "verification": "Official page reachable",
+      "domain": "docs.github.com"
+    },
+    "ed6_harvardinter": {
+      "name": "Harvard Mignone Center",
+      "title": "Prepare for an Interview",
+      "url": "https://careerservices.fas.harvard.edu/channels/prepare-for-an-interview/",
+      "type": "Public interview resources",
+      "cost": "Free resources; some events/services restricted to students.",
+      "caveat": "Use public advice only; no coaching access guarantee.",
+      "checked": "2026-12-30",
+      "verification": "Official source located",
+      "domain": "careerservices.fas.harvard.edu"
+    },
+    "ed6_usa": {
+      "name": "US Office of Personnel Management",
+      "title": "Students and Recent Graduates pathways",
+      "url": "https://www.opm.gov/policy-data-oversight/hiring-information/students-recent-graduates/",
+      "type": "Official opportunities guide",
+      "cost": "Free public guidance.",
+      "caveat": "US federal roles only; citizenship/status differs per announcement.",
+      "checked": "2026-12-30",
+      "verification": "Official source located",
+      "domain": "www.opm.gov"
+    },
+    "ed6_apprentice": {
+      "name": "Apprenticeship.gov",
+      "title": "Apprenticeship Job Finder",
+      "url": "https://www.apprenticeship.gov/apprenticeship-job-finder",
+      "type": "Official US listings tool",
+      "cost": "Free to search.",
+      "caveat": "Check specific employer requirements, location and wage.",
+      "checked": "2026-12-30",
+      "verification": "Official page reachable",
+      "domain": "www.apprenticeship.gov"
+    },
+    "ed6_nats": {
+      "name": "NATS India",
+      "title": "National Apprenticeship Training Scheme",
+      "url": "https://nats.education.gov.in/",
+      "type": "Official portal",
+      "cost": "Free public information; registration for applications.",
+      "caveat": "India; eligibility and programme details vary.",
+      "checked": "2026-12-30",
+      "verification": "Official page reachable",
+      "domain": "nats.education.gov.in"
+    },
+    "ed6_aicte": {
+      "name": "AICTE",
+      "title": "Browse National Internship Portal listings",
+      "url": "https://internship.aicte-india.org/internships",
+      "type": "Official internship discovery",
+      "cost": "Free public listings; account needed to apply.",
+      "caveat": "Verify employer, cost and work conditions; check applicant eligibility.",
+      "checked": "2026-12-30",
+      "verification": "Official source located",
+      "domain": "internship.aicte-india.org"
+    },
+    "ed6_ftc": {
+      "name": "FTC consumer advice",
+      "title": "Job scams",
+      "url": "https://consumer.ftc.gov/articles/job-scams",
+      "type": "Public safety guide",
+      "cost": "Free government guidance.",
+      "caveat": "US examples; seek relevant local reporting route elsewhere.",
+      "checked": "2026-12-30",
+      "verification": "Official page reachable",
+      "domain": "consumer.ftc.gov"
+    },
+    "ed6_forage": {
+      "name": "The Forage",
+      "title": "Job simulations",
+      "url": "https://www.theforage.com/simulations",
+      "type": "Free practice simulations",
+      "cost": "Free listed simulations; registration needed.",
+      "caveat": "Simulations are educational, not employment or actual internship experience.",
+      "checked": "2026-12-30",
+      "verification": "Official page reachable",
+      "domain": "www.theforage.com"
+    },
+    "ed6_swayam": {
+      "name": "SWAYAM",
+      "title": "About SWAYAM",
+      "url": "https://swayam.gov.in/about",
+      "type": "Official course platform",
+      "cost": "Learning access free; proctored examination/certificate may be paid.",
+      "caveat": "Check enrollment and exam requirements.",
+      "checked": "2026-12-30",
+      "verification": "Official page reachable",
+      "domain": "swayam.gov.in"
+    },
+    "ed6_nptel": {
+      "name": "NPTEL",
+      "title": "Online courses",
+      "url": "https://nptel.ac.in/courses",
+      "type": "Official university course catalog",
+      "cost": "Course reading/video generally free; certification exam can be paid.",
+      "caveat": "Verify current schedule and course fee.",
+      "checked": "2026-12-30",
+      "verification": "Official page reachable",
+      "domain": "nptel.ac.in"
+    },
+    "ed6_mslearn": {
+      "name": "Microsoft Learn",
+      "title": "Browse modules",
+      "url": "https://learn.microsoft.com/en-us/training/browse/",
+      "type": "Learning modules",
+      "cost": "Free learning; certification exams may cost.",
+      "caveat": "Some practice labs or service use can incur charges.",
+      "checked": "2026-12-30",
+      "verification": "Official page reachable",
+      "domain": "learn.microsoft.com"
+    },
+    "ed6_cisco": {
+      "name": "Cisco Networking Academy",
+      "title": "Free online courses",
+      "url": "https://www.netacad.com/courses",
+      "type": "Course catalog",
+      "cost": "Free self-paced courses available; some courses or credentials may be paid.",
+      "caveat": "Verify enrollment and conditions for each course.",
+      "checked": "2026-12-30",
+      "verification": "Official page reachable",
+      "domain": "www.netacad.com"
+    },
+    "ed6_openbadges": {
+      "name": "OpenLearn",
+      "title": "All our free courses",
+      "url": "https://www.open.edu/openlearn/free-courses/full-catalogue?page=29",
+      "type": "Course catalog",
+      "cost": "Free courses; many offer free participation statements or badges.",
+      "caveat": "A statement is not a university degree/certification.",
+      "checked": "2026-12-30",
+      "verification": "Official source located",
+      "domain": "www.open.edu"
+    },
+    "ed6_edx": {
+      "name": "edX Help",
+      "title": "Audit versus verified enrollment",
+      "url": "https://support.edx.org/hc/en-us/articles/360013426573-What-are-the-differences-between-audit-free-and-verified-paid-courses",
+      "type": "Course access policy",
+      "cost": "Audit free on eligible courses; verified certificate usually paid.",
+      "caveat": "Check access window and graded-assessment restrictions.",
+      "checked": "2026-12-30",
+      "verification": "Official page reachable",
+      "domain": "support.edx.org"
+    },
+    "ed6_resumetemplates": {
+      "name": "CareerOneStop",
+      "title": "Sample resumes and downloadable Word templates",
+      "url": "https://cloudfront.careeronestop.org/JobSearch/Resumes/ResumeGuide/sample-resumes.aspx",
+      "type": "Example templates",
+      "cost": "Free downloadable Word documents; use compatible editor.",
+      "caveat": "Use sample structure only and write your own original, accurate experience.",
+      "checked": "2026-12-30",
+      "verification": "Official source located",
+      "domain": "cloudfront.careeronestop.org"
+    }
+  },
+  "goals": [
+    {
+      "id": "ed6-study-plan",
+      "label": "Make a study plan that works",
+      "detail": "Turn classes, exam prep or self-study into a realistic recall-and-practice schedule.",
+      "group": "Student & learning habits",
+      "keywords": [
+        "study",
+        "student",
+        "exam preparation",
+        "revision",
+        "study timetable",
+        "procrastinating",
+        "study skills"
+      ],
+      "question": "Where are you stuck?",
+      "choices": [
+        {
+          "id": "schedule",
+          "label": "I keep missing study sessions",
+          "detail": "Fit small sessions around existing obligations.",
+          "why": "A plan with buffer is easier to restart than a perfect packed calendar.",
+          "items": [
+            {
+              "id": "ed6_uncplan",
+              "action": "Make one realistic week with lessons, work and sleep blocked first."
+            },
+            {
+              "id": "ed6_uncpro",
+              "action": "Identify one trigger that makes you delay your planned study."
+            },
+            {
+              "id": "ed6_uncactive",
+              "action": "Choose one active study technique to use each day."
+            }
+          ],
+          "steps": [
+            "Write down one subject, next deadline and three available study windows.",
+            "Reserve one 15-minute block each day and one longer catch-up slot; leave buffer time.",
+            "Define one small result per block, e.g. solve three practice questions, not “study maths”.",
+            "At week end count completed tasks and move unfinished ones without doubling tomorrow."
+          ]
+        },
+        {
+          "id": "remember",
+          "label": "I study but forget material",
+          "detail": "Move from passive rereading to retrieval.",
+          "why": "Checking memory before restudying shows what is genuinely learned.",
+          "items": [
+            {
+              "id": "ed6_cornell",
+              "action": "Use the cue column for questions and summarize from memory."
+            },
+            {
+              "id": "ed6_uncsp",
+              "action": "Schedule the same retrieval questions on different days."
+            },
+            {
+              "id": "ed6_anki",
+              "action": "Try five short flashcards if a digital tool fits your device."
+            }
+          ],
+          "steps": [
+            "Choose one short topic and write five recall questions without answers showing.",
+            "Answer from memory, then compare with your own notes and correct gaps.",
+            "Review difficult questions tomorrow and again later in the week.",
+            "Keep a tally of correct responses; retire questions when recall is steady."
+          ]
+        }
+      ]
+    },
+    {
+      "id": "ed6-english",
+      "label": "Build useful English confidence",
+      "detail": "Practise speaking, listening and clear messages for study, daily life or work.",
+      "group": "Language & communication",
+      "keywords": [
+        "English",
+        "speak English",
+        "learn English",
+        "spoken English",
+        "communicate",
+        "business English",
+        "English conversation"
+      ],
+      "question": "What kind of practice fits your level?",
+      "choices": [
+        {
+          "id": "begin",
+          "label": "Starting with everyday English",
+          "detail": "Short beginner conversations and useful phrases.",
+          "why": "Practising common real situations grows practical confidence.",
+          "items": [
+            {
+              "id": "ed6_bcsp",
+              "action": "Complete one A1 speaking activity and repeat two phrases aloud."
+            },
+            {
+              "id": "ed6_bclis",
+              "action": "Try one listening lesson before reading the transcript."
+            },
+            {
+              "id": "ed6_bctalk",
+              "action": "Choose one short beginner episode and repeat a dialogue."
+            }
+          ],
+          "steps": [
+            "Choose one real situation you need: introducing yourself, asking for help or making an appointment.",
+            "Listen once for meaning; replay and repeat useful phrases aloud.",
+            "Record a 30-second introduction privately and listen back for understandable speech.",
+            "Learn three expressions and use each in your own sentence."
+          ]
+        },
+        {
+          "id": "work",
+          "label": "I know basics; want work English",
+          "detail": "Move toward meetings, emails and clear explanations.",
+          "why": "Rehearsing job-relevant scenarios is more useful than memorizing isolated advanced vocabulary.",
+          "items": [
+            {
+              "id": "ed6_bcb1",
+              "action": "Practise one intermediate conversation and adapt the responses."
+            },
+            {
+              "id": "ed6_bcwrite",
+              "action": "Choose a model message and write an original version."
+            },
+            {
+              "id": "ed6_bcwork",
+              "action": "Practise a short work email with a clear subject and action."
+            }
+          ],
+          "steps": [
+            "Choose one work scenario such as explaining progress to a colleague.",
+            "Draft five plain sentences, then say them aloud in your own words.",
+            "Rewrite a mock email with one request, a deadline and a polite closing.",
+            "Ask a trusted speaker for feedback, or compare your recording against lesson examples."
+          ]
+        }
+      ]
+    },
+    {
+      "id": "ed6-website",
+      "label": "Build and publish a basic website",
+      "detail": "Learn HTML/CSS, add interaction and publish one small real page.",
+      "group": "Programming & web",
+      "keywords": [
+        "web development",
+        "website",
+        "learn HTML",
+        "CSS",
+        "JavaScript",
+        "frontend",
+        "website project",
+        "build portfolio site"
+      ],
+      "question": "How do you want to learn web development?",
+      "choices": [
+        {
+          "id": "starter",
+          "label": "Never built a website",
+          "detail": "Start with one static, accessible page.",
+          "why": "HTML and CSS provide a reliable base before frameworks.",
+          "items": [
+            {
+              "id": "ed6_mdn",
+              "action": "Follow the beginner setup; create a local folder with index.html."
+            },
+            {
+              "id": "ed6_html",
+              "action": "Write headings, a list, links and an accessible image."
+            },
+            {
+              "id": "ed6_css",
+              "action": "Style typography and layout; test at small widths."
+            }
+          ],
+          "steps": [
+            "Create index.html with one topic and an accessible navigational link.",
+            "Add a stylesheet and make headings, text and images legible at mobile widths.",
+            "Open the page in your browser and check links and image alternative text.",
+            "Save a screenshot and note one thing you learned."
+          ]
+        },
+        {
+          "id": "interactive",
+          "label": "Know basics; want JavaScript",
+          "detail": "Build a small interactive feature, such as a study timer or list.",
+          "why": "Practising DOM scripting before frameworks gives you debugging fundamentals.",
+          "items": [
+            {
+              "id": "ed6_js",
+              "action": "Learn variables, functions and DOM events through examples."
+            },
+            {
+              "id": "ed6_odin",
+              "action": "Work through foundations projects rather than watching only."
+            },
+            {
+              "id": "ed6_frontend",
+              "action": "Choose a free beginner challenge to practise responsive layout."
+            }
+          ],
+          "steps": [
+            "Choose one feature with an observable result, e.g. filter a fixed list of books.",
+            "Write expected behavior for an empty search and a match.",
+            "Implement it with ordinary DOM events, test both cases and check keyboard use.",
+            "Write a short README showing how to run the page."
+          ]
+        }
+      ]
+    },
+    {
+      "id": "ed6-python",
+      "label": "Learn Python by solving real tasks",
+      "detail": "Build a practical script with inputs, output and tests rather than collecting certificates.",
+      "group": "Programming & web",
+      "keywords": [
+        "learn python",
+        "programming beginner",
+        "Python script",
+        "code basics",
+        "python practice",
+        "coding exercises"
+      ],
+      "question": "What do you already know?",
+      "choices": [
+        {
+          "id": "first",
+          "label": "I have never programmed",
+          "detail": "Learn input, branching, loops and functions.",
+          "why": "Small prompts and frequent tests show concrete progress.",
+          "items": [
+            {
+              "id": "ed6_python",
+              "action": "Start the early CS50P lessons and practice problems."
+            },
+            {
+              "id": "ed6_pythonbook",
+              "action": "Use the tutorial to look up syntax when needed."
+            },
+            {
+              "id": "ed6_debug",
+              "action": "Learn how to read a simple traceback."
+            },
+            {
+              "id": "ed6_cs50",
+              "action": "If you want deeper computer science foundations, look at its early lesson sequence after the Python basics."
+            }
+          ],
+          "steps": [
+            "Create a small script that asks for two numbers and prints a total.",
+            "Wrap the calculation into a function; test positive, zero and bad input.",
+            "Handle an error with a clear message rather than suppressing every exception.",
+            "Write down three examples where the script behaves correctly."
+          ]
+        },
+        {
+          "id": "project",
+          "label": "I can write syntax; need a useful project",
+          "detail": "Build a script for organizing a harmless practice dataset.",
+          "why": "A scoped script with tests demonstrates skills you can explain.",
+          "items": [
+            {
+              "id": "ed6_pythonbook",
+              "action": "Review functions, modules and file IO sections relevant to your script."
+            },
+            {
+              "id": "ed6_python",
+              "action": "Choose a CS50P problem set on testing or file IO."
+            },
+            {
+              "id": "ed6_debug",
+              "action": "Investigate exceptions and add appropriate validation."
+            }
+          ],
+          "steps": [
+            "Pick a private toy task such as summarizing a CSV of fictional study sessions.",
+            "List input assumptions and expected totals.",
+            "Write a function with five test examples, including missing or empty values.",
+            "Document how to run and use a sample file instead of real personal data."
+          ]
+        }
+      ]
+    },
+    {
+      "id": "ed6-git",
+      "label": "Learn Git and GitHub collaboration",
+      "detail": "Track your own code changes and practice a safe pull-request workflow.",
+      "group": "Programming & web",
+      "keywords": [
+        "Git",
+        "GitHub",
+        "version control",
+        "pull request",
+        "open source contribution",
+        "merge conflict",
+        "github portfolio"
+      ],
+      "question": "Which version-control task do you need?",
+      "choices": [
+        {
+          "id": "solo",
+          "label": "Save and understand my own changes",
+          "detail": "Learn commits, diffs and undo on a disposable repo.",
+          "why": "A clean record of small changes makes mistakes recoverable.",
+          "items": [
+            {
+              "id": "ed6_git",
+              "action": "Initialize a practice repository; inspect status and diff."
+            },
+            {
+              "id": "ed6_gitbranch",
+              "action": "Try a separate branch for a practice change."
+            },
+            {
+              "id": "ed6_githubhello",
+              "action": "Read vocabulary for repo and commit."
+            }
+          ],
+          "steps": [
+            "Create a new folder containing only a test text file and initialize Git.",
+            "Change one line, inspect the diff and commit with a descriptive message.",
+            "Make a second commit and inspect the history.",
+            "Practice reverting a dummy change after understanding the effect; avoid force operations."
+          ]
+        },
+        {
+          "id": "team",
+          "label": "Collaborate through branches and reviews",
+          "detail": "Practice a non-sensitive pull request, then read feedback.",
+          "why": "Feature branches separate work and a review records why changes were made.",
+          "items": [
+            {
+              "id": "ed6_githubhello",
+              "action": "Complete the branch, commit and pull request quickstart."
+            },
+            {
+              "id": "ed6_githublabs",
+              "action": "Use the introductory GitHub Skills practice repo."
+            },
+            {
+              "id": "ed6_gitbranch",
+              "action": "Understand merging and conflicts."
+            }
+          ],
+          "steps": [
+            "Create a test branch and update one simple document.",
+            "Open a practice pull request showing what changed and how to test it.",
+            "Review your own diff and resolve a harmless simulated conflict.",
+            "Merge only the throwaway exercise after checking the result."
+          ]
+        }
+      ]
+    },
+    {
+      "id": "ed6-spreadsheets",
+      "label": "Make spreadsheets useful for real decisions",
+      "detail": "Learn tables, formulas, filtering, pivot tables and charts on a fictional or public dataset.",
+      "group": "Data & office skills",
+      "keywords": [
+        "Excel",
+        "Google Sheets",
+        "spreadsheets",
+        "pivot tables",
+        "data entry",
+        "office skills",
+        "formulas",
+        "spreadsheet dashboard",
+        "LibreOffice"
+      ],
+      "question": "What do you need to do in a spreadsheet?",
+      "choices": [
+        {
+          "id": "foundation",
+          "label": "Clean and calculate a small table",
+          "detail": "Learn data types, totals, and checking errors.",
+          "why": "A tidy table prevents many later analysis mistakes.",
+          "items": [
+            {
+              "id": "ed6_gsintro",
+              "action": "Follow setup guidance and create a small fictional table."
+            },
+            {
+              "id": "ed6_gsfunc",
+              "action": "Look up SUM, IF and COUNT functions."
+            },
+            {
+              "id": "ed6_libre",
+              "action": "Use the free Calc reference if you work offline."
+            }
+          ],
+          "steps": [
+            "Enter 20 fictional rows with a date, category, quantity and price.",
+            "Calculate total per row, then verify two rows by hand.",
+            "Filter the table to one category and spot a duplicate.",
+            "Save an editable sheet and a short explanation of your formula."
+          ]
+        },
+        {
+          "id": "report",
+          "label": "Summarize and present data",
+          "detail": "Use pivots to produce a clearly labeled view.",
+          "why": "Pivot summaries reveal group totals without manually copying rows.",
+          "items": [
+            {
+              "id": "ed6_gspivot",
+              "action": "Build a pivot table from a clean sample dataset."
+            },
+            {
+              "id": "ed6_gschart",
+              "action": "Add a chart using the correct axis labels."
+            },
+            {
+              "id": "ed6_excel",
+              "action": "Read the relevant Excel help for formulas, tables or charts if your version is available."
+            }
+          ],
+          "steps": [
+            "Choose an example question, e.g. total fictional sales by category.",
+            "Make a pivot with one clear measure and category rows.",
+            "Compare the grand total to the raw table and investigate mismatches.",
+            "Create one chart and note two useful findings without claiming causation."
+          ]
+        }
+      ]
+    },
+    {
+      "id": "ed6-sql",
+      "label": "Learn SQL to answer data questions",
+      "detail": "Practise queries, joins, groups and sanity checks in a training database.",
+      "group": "Data & office skills",
+      "keywords": [
+        "SQL",
+        "database query",
+        "select",
+        "join",
+        "SQL practice",
+        "SQLite",
+        "analyst database",
+        "data analyst"
+      ],
+      "question": "What is your starting point with SQL?",
+      "choices": [
+        {
+          "id": "first",
+          "label": "No database experience",
+          "detail": "Query a small training dataset read-only.",
+          "why": "SELECT/WHERE/GROUP BY are useful before complex changes.",
+          "items": [
+            {
+              "id": "ed6_sql",
+              "action": "Start Harvard’s SQL course with querying."
+            },
+            {
+              "id": "ed6_postgres",
+              "action": "Read the PostgreSQL tutorial for relational concepts."
+            },
+            {
+              "id": "ed6_sqlite",
+              "action": "Use SQLite CLI docs with a disposable database."
+            }
+          ],
+          "steps": [
+            "Write three questions about a small practice dataset, e.g. count items by category.",
+            "Run a SELECT query with a filter; check expected row count.",
+            "Add a GROUP BY and calculate a count or sum.",
+            "Compare one group total with raw rows."
+          ]
+        },
+        {
+          "id": "joins",
+          "label": "I know simple SELECT; joins confuse me",
+          "detail": "Understand one-to-many relationships and avoid doubled totals.",
+          "why": "Row-count checks after joins prevent plausible-looking but wrong reports.",
+          "items": [
+            {
+              "id": "ed6_sqlselect",
+              "action": "Review filtering and result sets."
+            },
+            {
+              "id": "ed6_sqljoin",
+              "action": "Use official join examples."
+            },
+            {
+              "id": "ed6_sql",
+              "action": "Practise relational SQL problems in the course."
+            }
+          ],
+          "steps": [
+            "Draw two fictional tables with shared keys and note which side is unique.",
+            "Run an inner and a left join, then compare row counts and missing matches.",
+            "Intentionally create a duplicate in a test table to see how totals change.",
+            "Write a corrected grouped query and explain the check."
+          ]
+        }
+      ]
+    },
+    {
+      "id": "ed6-data-analysis",
+      "label": "Build a small data analysis project",
+      "detail": "Clean a public dataset, summarize values and make one evidence-based result.",
+      "group": "Data & office skills",
+      "keywords": [
+        "data analysis",
+        "pandas",
+        "data analyst portfolio",
+        "Python data",
+        "analyst project",
+        "data visualization",
+        "CSV analysis"
+      ],
+      "question": "How much coding are you comfortable with?",
+      "choices": [
+        {
+          "id": "guided",
+          "label": "I know basic Python; new to pandas",
+          "detail": "Start with a simple table and an answerable question.",
+          "why": "Data inspection and validation come before visualizations.",
+          "items": [
+            {
+              "id": "ed6_pandas",
+              "action": "Follow introduction tutorials in order until reading a table feels comfortable."
+            },
+            {
+              "id": "ed6_pandasread",
+              "action": "Read a CSV and inspect data types."
+            },
+            {
+              "id": "ed6_pandasagg",
+              "action": "Compute a summary statistic and group totals."
+            }
+          ],
+          "steps": [
+            "Download a small licensed public CSV or create a fictional table.",
+            "Load and inspect column names, types and missing values.",
+            "Write one question and calculate a relevant group summary.",
+            "Verify one result manually from a subset of rows."
+          ]
+        },
+        {
+          "id": "visual",
+          "label": "I can clean data; need a clear analysis story",
+          "detail": "Produce a single result with caveats instead of a gallery of charts.",
+          "why": "Good reports connect all figures to a question and a check.",
+          "items": [
+            {
+              "id": "ed6_owid",
+              "action": "Select one public indicator with metadata and usage terms."
+            },
+            {
+              "id": "ed6_pandasagg",
+              "action": "Calculate a robust summary relevant to the question."
+            },
+            {
+              "id": "ed6_pandasplot",
+              "action": "Make one appropriate plot; label units and dates."
+            }
+          ],
+          "steps": [
+            "Write a specific question about one permitted dataset and time range.",
+            "Inspect missing values and compare group coverage.",
+            "Create one chart with labels, source and two honest limitations.",
+            "Write a short conclusion that does not confuse correlation with causation."
+          ]
+        }
+      ]
+    },
+    {
+      "id": "ed6-career-direction",
+      "label": "Choose a career direction with evidence",
+      "detail": "Identify realistic roles from your skills, interests and training constraints instead of betting on one trend.",
+      "group": "Career & employment",
+      "keywords": [
+        "career change",
+        "career path",
+        "what career",
+        "career direction",
+        "career switch",
+        "choose profession",
+        "skill gap",
+        "career guidance"
+      ],
+      "question": "Which information would help you decide?",
+      "choices": [
+        {
+          "id": "india",
+          "label": "I want to explore roles and training in India",
+          "detail": "Use public Indian careers and skill-service resources.",
+          "why": "Local eligibility and opportunities matter more than foreign salary estimates.",
+          "items": [
+            {
+              "id": "ed6_ncs",
+              "action": "Review the official career-service overview and relevant job/career areas."
+            },
+            {
+              "id": "ed6_ncsfaq",
+              "action": "Read applicable jobseeker questions and account/privacy cautions."
+            },
+            {
+              "id": "ed6_skillindia",
+              "action": "Find two specific courses or pathways tied to a role."
+            }
+          ],
+          "steps": [
+            "List three skills you can actually demonstrate and two work tasks you enjoy.",
+            "Pick two role titles and inspect real legitimate listings linked through public services.",
+            "Record repeating tasks, common skill requirements and education/location constraints.",
+            "Choose one missing skill you can test with a small learning task."
+          ]
+        },
+        {
+          "id": "us",
+          "label": "I want to compare roles and training in the US",
+          "detail": "Use authoritative US occupational information and assessments.",
+          "why": "Role descriptions, training and market evidence help identify options, not guarantee an outcome.",
+          "items": [
+            {
+              "id": "ed6_careerinterest",
+              "action": "Complete a free self-reflection assessment and shortlist roles."
+            },
+            {
+              "id": "ed6_onet",
+              "action": "Read official task and skill details for each candidate role."
+            },
+            {
+              "id": "ed6_bls",
+              "action": "Compare typical entry education and occupation outlook for context."
+            }
+          ],
+          "steps": [
+            "List two tasks you enjoy and two tasks you do not want as daily work.",
+            "Shortlist two occupational profiles and inspect common activities.",
+            "Compare typical training, location constraints and stated source-date context.",
+            "Pick one role and do a short skill-based practice task."
+          ]
+        },
+        {
+          "id": "general",
+          "label": "I am unsure or outside India/US",
+          "detail": "Use job-task exploration with local verification.",
+          "why": "Start with real work activities; local employer and government requirements take precedence.",
+          "items": [
+            {
+              "id": "ed6_careerskill",
+              "action": "List your current skills using assessment prompts."
+            },
+            {
+              "id": "ed6_onet",
+              "action": "Use tasks as role ideas, not local occupational forecasts."
+            },
+            {
+              "id": "ed6_openbadges",
+              "action": "Find a free introductory topic that tests interest."
+            }
+          ],
+          "steps": [
+            "Write down skills from projects, volunteering or everyday responsibilities.",
+            "Choose two possible roles and read examples of day-to-day responsibilities.",
+            "Verify local education/eligibility requirements independently.",
+            "Try a 30-minute sample task and note whether the workflow interests you."
+          ]
+        }
+      ],
+      "notice": "Career guidance is educational only. Verify role requirements, training fees, deadlines, eligibility and local employment conditions with current official sources."
+    },
+    {
+      "id": "ed6-resume",
+      "label": "Write a truthful targeted resume and portfolio",
+      "detail": "Create a clear resume with evidence matched to a role, plus links to work you can legally share.",
+      "group": "Career & employment",
+      "keywords": [
+        "resume",
+        "CV",
+        "ATS",
+        "cover letter",
+        "resume template",
+        "job application",
+        "work portfolio",
+        "career portfolio"
+      ],
+      "question": "Which CV challenge are you facing?",
+      "choices": [
+        {
+          "id": "fresher",
+          "label": "First resume with limited experience",
+          "detail": "Use coursework, volunteering and real projects as evidence.",
+          "why": "Concrete actions and results are stronger than inflated buzzwords.",
+          "items": [
+            {
+              "id": "ed6_resumeharvard",
+              "action": "Read resume examples and the advice for presenting experience."
+            },
+            {
+              "id": "ed6_careerresume",
+              "action": "Choose the relevant resume-building section."
+            },
+            {
+              "id": "ed6_purdue",
+              "action": "Review readable resume formatting."
+            },
+            {
+              "id": "ed6_resumetemplates",
+              "action": "Download a free sample Word template and replace all sample claims with your own evidence."
+            }
+          ],
+          "steps": [
+            "Choose a real target role and list three requirements from the ad.",
+            "Gather two genuine projects or responsibilities matching those requirements.",
+            "Write bullets using what you did, how and what observable result followed; avoid invented numbers.",
+            "Create a simple text-readable layout and check dates, spelling and links."
+          ]
+        },
+        {
+          "id": "switch",
+          "label": "Experienced or career switch",
+          "detail": "Translate relevant achievements without hiding gaps or making up experience.",
+          "why": "Matching actual evidence helps readers understand transferable skills.",
+          "items": [
+            {
+              "id": "ed6_coverharvard",
+              "action": "Use the guide and examples to draft an original resume/letter."
+            },
+            {
+              "id": "ed6_careerresume",
+              "action": "Review skills and experience sections."
+            },
+            {
+              "id": "ed6_resumeharvard",
+              "action": "Compare concise action-oriented bullet examples."
+            }
+          ],
+          "steps": [
+            "Create a list of transferable skills tied to actual past work.",
+            "Select a few bullets for the target role and revise them for clarity.",
+            "Write a brief cover letter explaining interest and honest relevant evidence.",
+            "Review the text copy of the resume for readability before PDF export."
+          ]
+        }
+      ],
+      "notice": "Do not paste private identity documents, customer data or confidential employer materials into public resumes or portfolios. Employment outcomes are not guaranteed."
+    },
+    {
+      "id": "ed6-interview",
+      "label": "Prepare for interviews with genuine examples",
+      "detail": "Practise answers, role questions and realistic mock interviews.",
+      "group": "Career & employment",
+      "keywords": [
+        "interview",
+        "job interview",
+        "behavioral interview",
+        "STAR",
+        "technical interview",
+        "interview practice",
+        "mock interview"
+      ],
+      "question": "Which interview format do you need?",
+      "choices": [
+        {
+          "id": "behavior",
+          "label": "Behavioral and general interviews",
+          "detail": "Use specific situations instead of rehearsed claims.",
+          "why": "Evidence-based stories demonstrate how you think and collaborate.",
+          "items": [
+            {
+              "id": "ed6_interview",
+              "action": "Review preparation and interview guidance."
+            },
+            {
+              "id": "ed6_harvardinter",
+              "action": "Use public interview practice materials."
+            },
+            {
+              "id": "ed6_resumeharvard",
+              "action": "Check your resume wording against the examples you will discuss."
+            }
+          ],
+          "steps": [
+            "List four truthful project, teamwork or learning examples.",
+            "For each, write situation, task, action and actual result in your own words.",
+            "Record a two-minute answer and trim unnecessary context.",
+            "Prepare three honest questions about role expectations and feedback."
+          ]
+        },
+        {
+          "id": "technical",
+          "label": "Technical or practical skills interview",
+          "detail": "Explain a project, solve a small task and check your reasoning.",
+          "why": "Being able to describe what you built is more useful than memorized answers.",
+          "items": [
+            {
+              "id": "ed6_githubhello",
+              "action": "Use a practice project and commit history to explain changes."
+            },
+            {
+              "id": "ed6_python",
+              "action": "Choose an appropriate coding exercise if a coding role."
+            },
+            {
+              "id": "ed6_sql",
+              "action": "Choose a harmless query exercise for data roles."
+            }
+          ],
+          "steps": [
+            "Review one work sample and identify which parts you actually implemented.",
+            "Set one small relevant task with an expected result.",
+            "Solve it independently, explain your thought process and test edge cases.",
+            "Write down one mistake you made and how you checked the fix."
+          ]
+        }
+      ]
+    },
+    {
+      "id": "ed6-internship",
+      "label": "Find a legitimate internship or apprenticeship",
+      "detail": "Explore official pathways, verify requirements and organize applications without falling for scams.",
+      "group": "Career & employment",
+      "keywords": [
+        "internship",
+        "apprenticeship",
+        "college internship",
+        "student jobs",
+        "fresher job",
+        "internship India",
+        "internship US",
+        "graduate programme"
+      ],
+      "question": "Which route are you exploring?",
+      "choices": [
+        {
+          "id": "india",
+          "label": "Indian internships and apprenticeships",
+          "detail": "Compare official NATS/AICTE and career portals before applying.",
+          "why": "Using first-party routes helps verify programme conditions and role details.",
+          "items": [
+            {
+              "id": "ed6_nats",
+              "action": "Review NATS registration, eligibility and official programme information."
+            },
+            {
+              "id": "ed6_aicte",
+              "action": "Use the AICTE internship portal only for verified opportunities."
+            },
+            {
+              "id": "ed6_ncs",
+              "action": "Read NCS job and guidance services."
+            }
+          ],
+          "steps": [
+            "Choose a field and write availability, travel range and skill evidence.",
+            "Check eligibility for two current opportunities via official listings and employer pages.",
+            "Record deadline, duties, compensation/fees, work location and source URL in a simple tracker.",
+            "Never pay an unverified recruiter or send identity scans before checking need and legitimacy."
+          ]
+        },
+        {
+          "id": "us",
+          "label": "US internship or apprenticeship",
+          "detail": "Explore official US roles and apprenticeships.",
+          "why": "Eligibility and location are important; not every path is open to every student.",
+          "items": [
+            {
+              "id": "ed6_usa",
+              "action": "Read federal student/recent graduate pathway requirements."
+            },
+            {
+              "id": "ed6_apprentice",
+              "action": "Look up apprenticeship listings and employer contacts."
+            },
+            {
+              "id": "ed6_ftc",
+              "action": "Check job scam indicators before sharing data."
+            }
+          ],
+          "steps": [
+            "Pick two role types and check status/location eligibility on actual postings.",
+            "Compare start date, duties, hours and compensation using official employer listings.",
+            "Prepare a truthful resume and relevant project links.",
+            "Apply only after reading the instructions on the official destination."
+          ]
+        },
+        {
+          "id": "practice",
+          "label": "Not yet eligible; build work-like practice",
+          "detail": "Complete a simulation and turn it into an honest learning artifact.",
+          "why": "You can develop evidence without claiming fake employment or paying a recruiter.",
+          "items": [
+            {
+              "id": "ed6_forage",
+              "action": "Select a free simulation relevant to your chosen role."
+            },
+            {
+              "id": "ed6_resumeharvard",
+              "action": "Learn how to describe real learning and projects on a resume."
+            }
+          ],
+          "steps": [
+            "Choose a simulation with clear tasks and enough time to finish.",
+            "Complete independently and write a reflection on your own decisions.",
+            "Create an original small follow-on project using only permitted materials.",
+            "Describe the simulation as training or a project, never as employment."
+          ]
+        }
+      ],
+      "notice": "No employer, role or payment has been verified merely by appearing in a directory. Check listing and employer before applying; your privacy matters."
+    },
+    {
+      "id": "ed6-certification",
+      "label": "Choose training and certificates without wasting money",
+      "detail": "Compare free learning, paid examinations and demonstrable projects before enrolling.",
+      "group": "Career & employment",
+      "keywords": [
+        "certification",
+        "free certificate",
+        "courses with certificate",
+        "online course",
+        "skill India",
+        "NPTEL",
+        "SWAYAM",
+        "credential",
+        "upskill"
+      ],
+      "question": "Why do you need training?",
+      "choices": [
+        {
+          "id": "skill",
+          "label": "I want to learn a skill, no paid exam",
+          "detail": "Choose free learning and a practice result.",
+          "why": "An actual project is valuable evidence; a paid exam is not automatically necessary.",
+          "items": [
+            {
+              "id": "ed6_mslearn",
+              "action": "Find a role-specific free module and note practice environment requirements."
+            },
+            {
+              "id": "ed6_openbadges",
+              "action": "Choose a short free course and check whether it provides a statement."
+            },
+            {
+              "id": "ed6_cisco",
+              "action": "Filter for free self-paced courses appropriate to your level."
+            }
+          ],
+          "steps": [
+            "Write down the task you want to learn, not a platform name.",
+            "Choose one course with a concrete objective and two relevant exercises.",
+            "Read cost disclosures, assessment restrictions and practical resource requirements.",
+            "Set a small time budget; produce a project or demonstration before opening another course."
+          ]
+        },
+        {
+          "id": "india",
+          "label": "I need India-specific formal or vocational pathways",
+          "detail": "Compare SWAYAM, NPTEL, Skill India and their current credential conditions.",
+          "why": "Actual access depends on eligibility, dates and exam rules, not an influencer recommendation.",
+          "items": [
+            {
+              "id": "ed6_swayam",
+              "action": "Read how free learning differs from certificate examination."
+            },
+            {
+              "id": "ed6_nptel",
+              "action": "Find a specific course and latest enrollment/exam notices."
+            },
+            {
+              "id": "ed6_skillindia",
+              "action": "Compare official free course listings and requirements."
+            },
+            {
+              "id": "ed6_pmkvy",
+              "action": "Check current official eligibility and local batch availability where relevant."
+            }
+          ],
+          "steps": [
+            "Choose one job skill with a stated need for training or credential.",
+            "Read the official syllabus and enrollment conditions; save the exact notice URL.",
+            "Write separate columns for free study, certificate/exam fees and additional expenses.",
+            "Verify the qualification is relevant to your intended role before paying any fee."
+          ]
+        }
+      ],
+      "notice": "Free learning does not necessarily mean a free recognized credential. Verify provider, exact requirements and professional recognition before paying or applying."
+    }
+  ],
+  "blueprints": {
+    "ed6-study-plan": {
+      "learn": [
+        {
+          "id": "ed6_uncactive",
+          "action": "Read one active-study technique and test it on your next session."
+        },
+        {
+          "id": "ed6_uncsp",
+          "action": "Understand why revisiting a topic over time beats one cram session."
+        }
+      ],
+      "outcome": "A seven-day plan plus ten usable recall questions and a feedback record.",
+      "question": "What's the next practical improvement?",
+      "options": [
+        {
+          "id": "exam",
+          "label": "Prepare for an exam",
+          "detail": "Work backwards from the actual syllabus and date.",
+          "items": [
+            {
+              "id": "ed6_cornell",
+              "action": "Turn each syllabus item into a short set of cue questions."
+            },
+            {
+              "id": "ed6_uncsp",
+              "action": "Place two recall sessions before the next practice test."
+            }
+          ],
+          "steps": [
+            "Copy the official syllabus and mark topics green, amber or red using a short diagnostic.",
+            "Select the weakest topic; solve a practice question under a modest time limit without notes.",
+            "Compare against a legitimate answer key and write what caused each error.",
+            "Retest the errors the next day."
+          ]
+        },
+        {
+          "id": "restart",
+          "label": "Recover from missed sessions",
+          "detail": "Restart with a minimum study commitment rather than a guilt spiral.",
+          "items": [
+            {
+              "id": "ed6_uncpro",
+              "action": "Choose one barrier and one small change to your workspace."
+            },
+            {
+              "id": "ed6_uncplan",
+              "action": "Rewrite only the next three days with buffer."
+            },
+            {
+              "id": "ed6_openlearn",
+              "action": "Study one unit on learning techniques if you need to reset."
+            }
+          ],
+          "steps": [
+            "Set a five-minute starting ritual: open notes, choose one question, begin.",
+            "Stop after 15 focused minutes if needed; note the next small step.",
+            "Record what helped you start and use it again tomorrow."
+          ]
+        }
+      ],
+      "compare": {
+        "schedule": {
+          "best": "Missed study sessions or busy timetable",
+          "tradeoff": "Planning can become avoidance if no task gets done.",
+          "access": "Free guides and your own calendar."
+        },
+        "remember": {
+          "best": "Students rereading but not retaining",
+          "tradeoff": "Requires honest testing before seeing the answer.",
+          "access": "Free paper-based or desktop flashcard practice."
+        }
+      }
+    },
+    "ed6-english": {
+      "learn": [
+        {
+          "id": "ed6_bclos",
+          "action": "Use the approximate placement test to pick an appropriate lesson level."
+        },
+        {
+          "id": "ed6_bcgram",
+          "action": "Review one relevant grammar point; avoid doing the entire library at once."
+        }
+      ],
+      "outcome": "Three short speaking recordings and one clear practical message you can use as a baseline.",
+      "question": "What skill do you want to improve next?",
+      "options": [
+        {
+          "id": "speaking",
+          "label": "Speaking without freezing",
+          "detail": "Build a small bank of flexible conversation starters.",
+          "items": [
+            {
+              "id": "ed6_bcsp",
+              "action": "Repeat short everyday dialogue prompts."
+            },
+            {
+              "id": "ed6_bcb1",
+              "action": "Choose a slightly harder scenario when the basics are steady."
+            }
+          ],
+          "steps": [
+            "Start with a 20-second answer to a question about your day.",
+            "Record a second answer with a follow-up question.",
+            "Compare clarity and pauses against your earlier recording; choose one improvement."
+          ]
+        },
+        {
+          "id": "writing",
+          "label": "Write professional messages",
+          "detail": "Write a clear email, request or short update.",
+          "items": [
+            {
+              "id": "ed6_bcwork",
+              "action": "Choose one email format relevant to you."
+            },
+            {
+              "id": "ed6_bcwrite",
+              "action": "Find an example at your level and create your own."
+            }
+          ],
+          "steps": [
+            "State why you are writing in the subject line and opening sentence.",
+            "Write a specific request and when you need a response.",
+            "Proofread names, dates, attachments and tone; do not share private content with strangers."
+          ]
+        }
+      ],
+      "compare": {
+        "begin": {
+          "best": "A1–A2 beginners needing daily communication",
+          "tradeoff": "Repeating lessons is not the same as real conversation.",
+          "access": "Free videos, audio and practice."
+        },
+        "work": {
+          "best": "Intermediate learners needing clear work communication",
+          "tradeoff": "More writing feedback helps than blind repetition.",
+          "access": "Free intermediate lessons; optional paid classes not required."
+        }
+      }
+    },
+    "ed6-website": {
+      "learn": [
+        {
+          "id": "ed6_mdn",
+          "action": "Follow the setup and your first website lesson."
+        },
+        {
+          "id": "ed6_odin",
+          "action": "Review foundations and choose only the sections matching your current skill."
+        }
+      ],
+      "outcome": "One live-ready small responsive website, source files, and a README explaining what works.",
+      "question": "How do you want to finish the project?",
+      "options": [
+        {
+          "id": "polish",
+          "label": "Accessibility and responsive polish",
+          "detail": "Make the project usable and clear before sharing.",
+          "items": [
+            {
+              "id": "ed6_a11y",
+              "action": "Run the keyboard and text-alternative lessons."
+            },
+            {
+              "id": "ed6_css",
+              "action": "Practise responsive sizing and layout."
+            }
+          ],
+          "steps": [
+            "Navigate your whole page using only Tab/Enter.",
+            "Test at narrow and wide widths; avoid sideways scrolling.",
+            "Check headings and obvious contrast problems, and manually verify every link."
+          ]
+        },
+        {
+          "id": "publish",
+          "label": "Publish a small portfolio project",
+          "detail": "Share the HTML/CSS project on a free public host.",
+          "items": [
+            {
+              "id": "ed6_githubhello",
+              "action": "Understand repo, commit and branches."
+            },
+            {
+              "id": "ed6_github",
+              "action": "Follow the Pages quickstart for a public practice project."
+            },
+            {
+              "id": "ed6_pagesportfolio",
+              "action": "Read GitHub Pages hosting and public repository caveats."
+            }
+          ],
+          "steps": [
+            "Remove secrets, private files and sample personal information.",
+            "Create a repository with source files and an honest README.",
+            "If comfortable publishing publicly, deploy according to GitHub Pages documentation and test the deployed URL on a second device."
+          ]
+        }
+      ],
+      "compare": {
+        "starter": {
+          "best": "True beginners and static pages",
+          "tradeoff": "Less dynamic at first, but useful fundamentals.",
+          "access": "Free docs; local browser/editor."
+        },
+        "interactive": {
+          "best": "People who already know markup",
+          "tradeoff": "Challenges are not all free; choose a modest scope.",
+          "access": "Free docs and free challenge filters."
+        }
+      }
+    },
+    "ed6-python": {
+      "learn": [
+        {
+          "id": "ed6_python",
+          "action": "Choose the first lesson that matches your current comfort."
+        },
+        {
+          "id": "ed6_pythonbook",
+          "action": "Read the tutorial index and identify where you will look up basics."
+        }
+      ],
+      "outcome": "One functioning Python script, readable source, sample inputs and tested edge cases.",
+      "question": "What will make your Python skills useful?",
+      "options": [
+        {
+          "id": "debug",
+          "label": "Get better at debugging",
+          "detail": "Learn to investigate an error systematically.",
+          "items": [
+            {
+              "id": "ed6_debug",
+              "action": "Read about traceback and exceptions."
+            },
+            {
+              "id": "ed6_python",
+              "action": "Find the matching testing/error lesson in CS50P."
+            }
+          ],
+          "steps": [
+            "Copy a small practice script and deliberately create a harmless input error.",
+            "Read the line number and error message; reproduce it in the smallest case.",
+            "Fix the cause and add a test so it is caught again."
+          ]
+        },
+        {
+          "id": "data",
+          "label": "Analyse a small CSV",
+          "detail": "Use a public sample or fictional data rather than confidential spreadsheets.",
+          "items": [
+            {
+              "id": "ed6_pandas",
+              "action": "Choose a relevant introductory pandas exercise."
+            },
+            {
+              "id": "ed6_pandasread",
+              "action": "Read a small example file into a DataFrame."
+            }
+          ],
+          "steps": [
+            "Write a question your data can answer, e.g. study minutes per subject.",
+            "Load the file, inspect column types and missing values.",
+            "Calculate the summary and compare one result manually."
+          ]
+        }
+      ],
+      "compare": {
+        "first": {
+          "best": "People without previous coding",
+          "tradeoff": "Requires active exercises; videos alone are not enough.",
+          "access": "Free public materials; optional credential terms."
+        },
+        "project": {
+          "best": "Learners comfortable with variables and loops",
+          "tradeoff": "More debugging and independent decisions.",
+          "access": "Free docs and open practice assignments."
+        }
+      }
+    },
+    "ed6-git": {
+      "learn": [
+        {
+          "id": "ed6_git",
+          "action": "Read the basics and learn local status/diff/commit concepts."
+        },
+        {
+          "id": "ed6_githubhello",
+          "action": "Learn the remote workflow before using someone else’s repository."
+        }
+      ],
+      "outcome": "A small practice repository containing useful commits, one branch, and understandable review notes.",
+      "question": "What is your next Git milestone?",
+      "options": [
+        {
+          "id": "contribute",
+          "label": "Prepare for a first open-source contribution",
+          "detail": "Select a genuine project task and follow its published contribution rules.",
+          "items": [
+            {
+              "id": "ed6_githublabs",
+              "action": "Practice the mechanics before opening real issues."
+            },
+            {
+              "id": "ed6_gitbranch",
+              "action": "Understand how to isolate changes on a branch."
+            }
+          ],
+          "steps": [
+            "Read the target project’s CONTRIBUTING and code of conduct.",
+            "Choose a task that needs help and reproduce the issue using public instructions.",
+            "Test locally and describe exactly what changed; wait for any required maintainer interaction before contributing."
+          ]
+        },
+        {
+          "id": "showcase",
+          "label": "Turn your own GitHub project into evidence",
+          "detail": "Show a real project and explain its decisions.",
+          "items": [
+            {
+              "id": "ed6_githubhello",
+              "action": "Create a readable README in a practice project."
+            },
+            {
+              "id": "ed6_pagesportfolio",
+              "action": "Consider a safe public project demo if suitable."
+            },
+            {
+              "id": "ed6_github",
+              "action": "Follow publishing docs only when ready."
+            }
+          ],
+          "steps": [
+            "List project goal, setup steps, screenshots and known limitations.",
+            "Check no secrets, keys or confidential files exist in the repo or published history.",
+            "Share only content you have the right to share; explain which parts are yours."
+          ]
+        }
+      ],
+      "compare": {
+        "solo": {
+          "best": "Learners needing reliable project backup/history",
+          "tradeoff": "Git is not a replacement for secure backups.",
+          "access": "Free local Git tooling."
+        },
+        "team": {
+          "best": "Learners preparing for a team workflow",
+          "tradeoff": "An account may be required for online practice; do not post noise to real projects.",
+          "access": "Free public training repos and guides."
+        }
+      }
+    },
+    "ed6-spreadsheets": {
+      "learn": [
+        {
+          "id": "ed6_gsintro",
+          "action": "Try basic Sheets operations on fictional values."
+        },
+        {
+          "id": "ed6_gsch",
+          "action": "Keep the cheat sheet handy rather than memorizing every command."
+        }
+      ],
+      "outcome": "A clean sample spreadsheet with validated formulas, a pivot and one honest chart.",
+      "question": "Which spreadsheet problem is next?",
+      "options": [
+        {
+          "id": "quality",
+          "label": "Check messy or incorrect numbers",
+          "detail": "Find data problems before sharing a report.",
+          "items": [
+            {
+              "id": "ed6_gsfunc",
+              "action": "Use function reference for type/error handling and tests."
+            },
+            {
+              "id": "ed6_libre",
+              "action": "Review Calc sorting and filtering documentation."
+            }
+          ],
+          "steps": [
+            "Freeze a copy of your original table.",
+            "Flag missing values and duplicate identifiers without deleting unknown real data.",
+            "Verify totals and write a short data-quality note."
+          ]
+        },
+        {
+          "id": "communicate",
+          "label": "Make a clear one-page report",
+          "detail": "Prioritize the question and takeaway over decorative charts.",
+          "items": [
+            {
+              "id": "ed6_gspivot",
+              "action": "Use one summary table to support the question."
+            },
+            {
+              "id": "ed6_gschart",
+              "action": "Choose an appropriate chart and edit labels."
+            }
+          ],
+          "steps": [
+            "Name your audience and the decision they need to make.",
+            "Make a single chart with title, units and time period.",
+            "Add two caveats and compare against the original data before sharing."
+          ]
+        }
+      ],
+      "compare": {
+        "foundation": {
+          "best": "People new to spreadsheets",
+          "tradeoff": "Manual checking takes time but prevents errors.",
+          "access": "Free Sheets access or LibreOffice Calc."
+        },
+        "report": {
+          "best": "People comfortable entering data who need reports",
+          "tradeoff": "Pivot tables require clean source columns.",
+          "access": "Free guidance; some Excel versions may cost."
+        }
+      }
+    },
+    "ed6-sql": {
+      "learn": [
+        {
+          "id": "ed6_sql",
+          "action": "Use the course’s first querying lesson and supplied practice databases."
+        },
+        {
+          "id": "ed6_postgres",
+          "action": "Read the official relational SQL tutorial."
+        }
+      ],
+      "outcome": "Five valid queries that answer different questions and a note verifying row counts and totals.",
+      "question": "How do you want to use SQL?",
+      "options": [
+        {
+          "id": "portfolio",
+          "label": "Data project for a portfolio",
+          "detail": "Create a small reproducible analysis with public sample data.",
+          "items": [
+            {
+              "id": "ed6_owid",
+              "action": "Choose a dataset with clear license and source date."
+            },
+            {
+              "id": "ed6_sqlite",
+              "action": "Set up a disposable local database for permitted sample data."
+            },
+            {
+              "id": "ed6_sqljoin",
+              "action": "Refer back when joining dimensions."
+            }
+          ],
+          "steps": [
+            "Choose a small dataset and record source, date and license.",
+            "Import a sample into a sandbox database; write two grouped queries.",
+            "Publish only permitted code/results and document assumptions, missing values and row checks."
+          ]
+        },
+        {
+          "id": "practice",
+          "label": "Strengthen query accuracy",
+          "detail": "Make varied practice questions with expected outputs.",
+          "items": [
+            {
+              "id": "ed6_sql",
+              "action": "Choose an appropriate assignment and solve it independently."
+            },
+            {
+              "id": "ed6_sqlselect",
+              "action": "Read query syntax only when stuck."
+            },
+            {
+              "id": "ed6_sqljoin",
+              "action": "Review join semantics for edge cases."
+            }
+          ],
+          "steps": [
+            "Create three questions and calculate expected results on tiny toy tables.",
+            "Write queries and compare all results to the expected values.",
+            "Document one incorrect approach and why it failed."
+          ]
+        }
+      ],
+      "compare": {
+        "first": {
+          "best": "Beginners who need data access skills",
+          "tradeoff": "Requires a compatible sandbox, not random production data.",
+          "access": "Free public course and local SQLite."
+        },
+        "joins": {
+          "best": "Learners who already know SELECT",
+          "tradeoff": "Requires careful key/row assumptions.",
+          "access": "Free official docs and practice material."
+        }
+      }
+    },
+    "ed6-data-analysis": {
+      "learn": [
+        {
+          "id": "ed6_pandasread",
+          "action": "Run the tabular-data lesson on a harmless sample."
+        },
+        {
+          "id": "ed6_pandas",
+          "action": "Choose relevant beginner tutorials; do not try to master every API at once."
+        }
+      ],
+      "outcome": "One reproducible analysis notebook or script, a validated chart and a README with source/license.",
+      "question": "What outcome will you build next?",
+      "options": [
+        {
+          "id": "quality",
+          "label": "Improve data quality",
+          "detail": "Record decisions on missing values and duplicate records.",
+          "items": [
+            {
+              "id": "ed6_pandasread",
+              "action": "Review selection and file-reading inputs."
+            },
+            {
+              "id": "ed6_pandasagg",
+              "action": "Check summary counts before and after changes."
+            }
+          ],
+          "steps": [
+            "Make an untouched copy of the original dataset.",
+            "Flag missing records and possible duplicates; explain which you retain or remove.",
+            "Compare before and after totals and write a transparent quality note."
+          ]
+        },
+        {
+          "id": "publish",
+          "label": "Publish a data portfolio piece",
+          "detail": "Explain an original result someone else can reproduce.",
+          "items": [
+            {
+              "id": "ed6_owid",
+              "action": "Check source link, licensing and relevant dataset notes."
+            },
+            {
+              "id": "ed6_githubhello",
+              "action": "Package source and a readable README if comfortable sharing publicly."
+            },
+            {
+              "id": "ed6_pandasplot",
+              "action": "Export a chart with labeled axes and date range."
+            }
+          ],
+          "steps": [
+            "Check that the dataset allows your intended publication and remove any personal records.",
+            "Write setup, data source, method, checks, results and limitations.",
+            "Ask someone to reproduce one result from the instructions before publishing."
+          ]
+        }
+      ],
+      "compare": {
+        "guided": {
+          "best": "Learners starting pandas with small datasets",
+          "tradeoff": "Python setup or notebooks may be needed.",
+          "access": "Free open-source docs and library."
+        },
+        "visual": {
+          "best": "Learners ready to interpret and communicate results",
+          "tradeoff": "Requires source metadata and careful verification.",
+          "access": "Free public datasets; licenses vary."
+        }
+      }
+    },
+    "ed6-career-direction": {
+      "learn": [
+        {
+          "id": "ed6_careerskill",
+          "action": "Use the prompts as self-reflection, not a definitive aptitude test."
+        },
+        {
+          "id": "ed6_onet",
+          "action": "Look at a role’s actual tasks before comparing job titles."
+        }
+      ],
+      "outcome": "A comparison of two realistic target roles plus a 30-day test-and-learn plan.",
+      "question": "What should you test first?",
+      "options": [
+        {
+          "id": "gap",
+          "label": "Discover the smallest skill gap",
+          "detail": "Use a single observable skill requirement as your next learning target.",
+          "items": [
+            {
+              "id": "ed6_onet",
+              "action": "Read the relevant tasks and knowledge for a candidate occupation."
+            },
+            {
+              "id": "ed6_openbadges",
+              "action": "Select a short free introductory learning course."
+            }
+          ],
+          "steps": [
+            "Write the exact skill in a target job description.",
+            "Choose a small task that shows this skill instead of signing up for a long course.",
+            "Try it and save the output plus a note on what you need to learn next."
+          ]
+        },
+        {
+          "id": "reality",
+          "label": "Validate real opportunities locally",
+          "detail": "Compare real roles without blindly accepting wages or eligibility claims.",
+          "items": [
+            {
+              "id": "ed6_ncs",
+              "action": "Use official Indian resources if relevant."
+            },
+            {
+              "id": "ed6_bls",
+              "action": "Use US official occupational data only for US context."
+            },
+            {
+              "id": "ed6_ftc",
+              "action": "Read job scam red flags before contacting recruiters."
+            }
+          ],
+          "steps": [
+            "Read five recent genuine listings for one role and location.",
+            "Record recurring task, skill, and education requirements separately.",
+            "Check official employer sites and never pay a suspicious upfront recruitment fee."
+          ]
+        }
+      ],
+      "compare": {
+        "india": {
+          "best": "People exploring careers in India",
+          "tradeoff": "Programme access and local vacancies vary.",
+          "access": "Free official Indian portals; registration may be needed."
+        },
+        "us": {
+          "best": "People comparing occupations in the US",
+          "tradeoff": "Occupational estimates are not personal income or job guarantees.",
+          "access": "Free US labour references and self-assessments."
+        },
+        "general": {
+          "best": "People in another region or unsure of direction",
+          "tradeoff": "US role descriptions are not local labour-market evidence.",
+          "access": "Free general reference and local verification."
+        }
+      }
+    },
+    "ed6-resume": {
+      "learn": [
+        {
+          "id": "ed6_resumeharvard",
+          "action": "Review a model resume and identify what makes the evidence readable."
+        },
+        {
+          "id": "ed6_careerresume",
+          "action": "Understand resume sections and how to tailor the document."
+        }
+      ],
+      "outcome": "A tailored resume and short cover letter with verified achievements and accessible evidence links.",
+      "question": "What should complement your application?",
+      "options": [
+        {
+          "id": "portfolio",
+          "label": "Show your work as evidence",
+          "detail": "Publish a small project page or case study where appropriate.",
+          "items": [
+            {
+              "id": "ed6_pagesportfolio",
+              "action": "Read the Pages overview and public sharing limitations."
+            },
+            {
+              "id": "ed6_github",
+              "action": "Follow a simple publishing guide for your own static page."
+            },
+            {
+              "id": "ed6_resumeharvard",
+              "action": "Use evidence-focused resume guidance when describing work."
+            }
+          ],
+          "steps": [
+            "Select two examples you own or have permission to use.",
+            "For each, write goal, your role, method, outcome and limitations; do not expose client data.",
+            "Check every link and provide a readable summary in case the viewer cannot open it."
+          ]
+        },
+        {
+          "id": "review",
+          "label": "Improve the resume for a real vacancy",
+          "detail": "Tailor only honest evidence and avoid imaginary ATS guarantees.",
+          "items": [
+            {
+              "id": "ed6_purdue",
+              "action": "Review resume hierarchy and readable layout."
+            },
+            {
+              "id": "ed6_coverharvard",
+              "action": "Refer to real cover-letter examples as inspiration."
+            }
+          ],
+          "steps": [
+            "Highlight requirements in the actual job description and match evidence you have.",
+            "Remove unsupported claims, unnecessary personal details and unhelpful decoration.",
+            "Proofread names, dates, file name and attachments; ask a trusted person for clarity feedback."
+          ]
+        }
+      ],
+      "compare": {
+        "fresher": {
+          "best": "Students, first-time applicants, limited experience",
+          "tradeoff": "No need to invent employment history; demonstrate real projects.",
+          "access": "Free examples and writing guides."
+        },
+        "switch": {
+          "best": "Experienced or changing roles",
+          "tradeoff": "Relevant evidence varies by vacancy; no ATS score guarantee.",
+          "access": "Free guidance and your own editor."
+        }
+      }
+    },
+    "ed6-interview": {
+      "learn": [
+        {
+          "id": "ed6_interview",
+          "action": "Read interview preparation and question guidance."
+        },
+        {
+          "id": "ed6_harvardinter",
+          "action": "Find a public practice resource relevant to your format."
+        }
+      ],
+      "outcome": "Four honest interview examples, a rehearsed project explanation and three useful questions for the interviewer.",
+      "question": "What will you practice next?",
+      "options": [
+        {
+          "id": "mock",
+          "label": "Run a short mock interview",
+          "detail": "Practise with a trusted friend and ask for precise feedback.",
+          "items": [
+            {
+              "id": "ed6_harvardinter",
+              "action": "Choose an applicable practice guide."
+            },
+            {
+              "id": "ed6_interview",
+              "action": "Review questions and professional preparation."
+            }
+          ],
+          "steps": [
+            "Set a 20-minute mock covering two behavioral questions and one role question.",
+            "Record feedback separately from any confidential information.",
+            "Repeat the weakest answer with clearer evidence the next day."
+          ]
+        },
+        {
+          "id": "offer",
+          "label": "Prepare questions about the opportunity",
+          "detail": "Understand terms before making decisions, without treating general career guidance as legal advice.",
+          "items": [
+            {
+              "id": "ed6_interview",
+              "action": "Read interview/negotiation guidance and adapt to local context."
+            },
+            {
+              "id": "ed6_ftc",
+              "action": "Review red flags for suspicious recruiters."
+            }
+          ],
+          "steps": [
+            "List questions about duties, location, schedule, supervision and selection process.",
+            "Verify the company and opportunity through official channels.",
+            "Request written details before agreeing to anything; seek appropriate local advice if terms are unclear."
+          ]
+        }
+      ],
+      "compare": {
+        "behavior": {
+          "best": "General or non-technical interviews",
+          "tradeoff": "Practised delivery should stay natural and honest.",
+          "access": "Free career guidance and own recordings."
+        },
+        "technical": {
+          "best": "Applicants to skills-based roles",
+          "tradeoff": "A relevant practice task should vary with your field.",
+          "access": "Free public tutorials and sandboxes; some require accounts."
+        }
+      }
+    },
+    "ed6-internship": {
+      "learn": [
+        {
+          "id": "ed6_ftc",
+          "action": "Read job scam patterns and verify a recruiter through official channels."
+        },
+        {
+          "id": "ed6_resumeharvard",
+          "action": "Prepare evidence-based application materials before searching."
+        }
+      ],
+      "outcome": "A reviewed shortlist of three real opportunities or a completed practice simulation, with a reliable application tracker.",
+      "question": "What is your next application step?",
+      "options": [
+        {
+          "id": "verify",
+          "label": "Screen suspicious or unclear opportunities",
+          "detail": "Verify employer and requirements before sharing information.",
+          "items": [
+            {
+              "id": "ed6_ftc",
+              "action": "Review examples of advance-fee and fake-check job scams."
+            },
+            {
+              "id": "ed6_ncsfaq",
+              "action": "For India, use official career portal guidance to check service claims."
+            }
+          ],
+          "steps": [
+            "Search the official company and confirm the role exists on its careers page or verified public listing.",
+            "Check contact domain, role descriptions and whether there are upfront payments.",
+            "If details conflict, pause rather than sharing identity data or paying."
+          ]
+        },
+        {
+          "id": "ready",
+          "label": "Prepare a high-quality application",
+          "detail": "Target a small set of suitable opportunities.",
+          "items": [
+            {
+              "id": "ed6_resumeharvard",
+              "action": "Prepare a targeted resume and honest academic/project evidence."
+            },
+            {
+              "id": "ed6_careerresume",
+              "action": "Use resume guidance for structure and clarity."
+            },
+            {
+              "id": "ed6_harvardinter",
+              "action": "Prepare for the next conversation using public practice guidance."
+            }
+          ],
+          "steps": [
+            "Compare eligibility and closing dates first.",
+            "Tailor resume bullets to one specific role without fabricating achievements.",
+            "Check attachments, contact details, official destination and retain a submission record."
+          ]
+        }
+      ],
+      "compare": {
+        "india": {
+          "best": "India-specific official programme searches",
+          "tradeoff": "Eligibility, seats and payment terms vary across employers and programmes.",
+          "access": "Free portal information; applications may require registered account."
+        },
+        "us": {
+          "best": "US federal or apprenticeship pathways",
+          "tradeoff": "Federal eligibility and citizenship/status conditions differ by listing.",
+          "access": "Free official searches; verify each employer."
+        },
+        "practice": {
+          "best": "Students not ready to apply or seeking evidence",
+          "tradeoff": "Simulation is not an official internship or job guarantee.",
+          "access": "Free listed job simulations; account may be needed."
+        }
+      }
+    },
+    "ed6-certification": {
+      "learn": [
+        {
+          "id": "ed6_openbadges",
+          "action": "Compare a free introductory course and its outcome."
+        },
+        {
+          "id": "ed6_edx",
+          "action": "Read how audit and verified paths differ; don’t assume a free credential."
+        }
+      ],
+      "outcome": "A side-by-side comparison of two official courses, a verified fee/access note and one completed practice artifact.",
+      "question": "What do you need to decide before enrolling?",
+      "options": [
+        {
+          "id": "cost",
+          "label": "Check the total cost and credential value",
+          "detail": "Avoid surprise fees and ambiguous claims.",
+          "items": [
+            {
+              "id": "ed6_edx",
+              "action": "Read audit versus verified course conditions."
+            },
+            {
+              "id": "ed6_swayam",
+              "action": "Verify free learning and possible examination fee distinction."
+            },
+            {
+              "id": "ed6_mslearn",
+              "action": "Check learning and exam pages separately for Microsoft training."
+            }
+          ],
+          "steps": [
+            "Write the advertised cost, login requirement, exam cost and expiry separately.",
+            "Verify credential issuer, assessment and validity with official sources.",
+            "If unclear, choose a free study path first and postpone purchases."
+          ]
+        },
+        {
+          "id": "finish",
+          "label": "Turn a completed course into useful evidence",
+          "detail": "Demonstrate your actual ability with an original sample.",
+          "items": [
+            {
+              "id": "ed6_openbadges",
+              "action": "Check whether the chosen course offers participation evidence."
+            },
+            {
+              "id": "ed6_resumeharvard",
+              "action": "Learn truthful ways to present study projects on your resume."
+            },
+            {
+              "id": "ed6_githubhello",
+              "action": "Use a private or public practice project depending on data sensitivity."
+            }
+          ],
+          "steps": [
+            "Select one important course objective and build a matching small task.",
+            "Record your own result and any mistakes fixed.",
+            "List course completion accurately without claiming employment eligibility or accreditation."
+          ]
+        }
+      ],
+      "compare": {
+        "skill": {
+          "best": "Learners prioritizing practical ability and low cost",
+          "tradeoff": "Some labs require additional accounts or usage fees.",
+          "access": "Free lessons exist; confirm specific module access."
+        },
+        "india": {
+          "best": "Learners comparing public Indian programmes and credentials",
+          "tradeoff": "Enrollment, exam charges and scheme eligibility change.",
+          "access": "Official portals; check current fees and dates."
+        }
+      }
+    }
+  }
+}

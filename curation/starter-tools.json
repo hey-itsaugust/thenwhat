@@ -1,0 +1,698 @@
+[
+  {
+    "title": "Canva Portfolio Website Maker",
+    "publisher": "Canva",
+    "url": "https://www.canva.com/create/portfolios/",
+    "keywords": [
+      "portfolio",
+      "graphic",
+      "designer",
+      "photographer",
+      "illustrator",
+      "writer",
+      "marketing",
+      "freelancer"
+    ],
+    "caveat": "Free account; choose free templates and assets, avoid Pro items and paid custom domains.",
+    "steps": [
+      "Choose a one-page portfolio template",
+      "Replace examples with 3 of your own projects, each with the task and result",
+      "Publish on the available free link or download a PDF"
+    ],
+    "source": "https://www.canva.com/create/portfolios/",
+    "checked": "2026-12-30"
+  },
+  {
+    "title": "Adobe Express Social Media Post Maker",
+    "publisher": "Adobe",
+    "url": "https://www.adobe.com/express/create/post/social-media",
+    "keywords": [
+      "graphic",
+      "designer",
+      "instagram",
+      "pinterest",
+      "short",
+      "form",
+      "content",
+      "creator",
+      "social",
+      "visuals",
+      "marketer",
+      "influencer",
+      "branding"
+    ],
+    "caveat": "Free plan and browser access; sign in; avoid Premium-marked assets and paid features.",
+    "steps": [
+      "Start from a free template in the target post dimensions",
+      "Replace the headline, photos and text",
+      "Download as PNG and inspect it before posting"
+    ],
+    "source": "https://www.adobe.com/express/pricing",
+    "checked": "2026-12-30"
+  },
+  {
+    "title": "Adobe Express Video Maker",
+    "publisher": "Adobe",
+    "url": "https://www.adobe.com/express/create/video",
+    "keywords": [
+      "short",
+      "form",
+      "youtube",
+      "video",
+      "editing",
+      "faceless",
+      "videos",
+      "UGC",
+      "creator"
+    ],
+    "caveat": "Free basic video editor; sign in; some templates, stock and AI features are paid.",
+    "steps": [
+      "Choose a free vertical video template or upload a clip",
+      "Trim the intro and add captions or text",
+      "Download MP4 and preview on your phone"
+    ],
+    "source": "https://www.adobe.com/express/create/video",
+    "checked": "2026-12-30"
+  },
+  {
+    "title": "Clipchamp Online Video Editor",
+    "publisher": "Microsoft",
+    "url": "https://clipchamp.com/en/video-editor/",
+    "keywords": [
+      "video",
+      "editor",
+      "short",
+      "form",
+      "youtube",
+      "long",
+      "form",
+      "UGC",
+      "social",
+      "video"
+    ],
+    "caveat": "Free up to 1080p with no watermark when only free features/assets used; sign in; desktop Chrome/Edge recommended.",
+    "steps": [
+      "Create a blank project and import your clips",
+      "Trim dead time and add captions",
+      "Export 1080p and check sound and text before uploading"
+    ],
+    "source": "https://clipchamp.com/en/pricing/",
+    "checked": "2026-12-30"
+  },
+  {
+    "title": "Photopea Online Photo Editor",
+    "publisher": "Photopea",
+    "url": "https://www.photopea.com/",
+    "keywords": [
+      "graphic",
+      "designer",
+      "photography",
+      "illustration",
+      "marketing",
+      "thumbnail",
+      "photo",
+      "editing"
+    ],
+    "caveat": "Free with ads; works in browser without installation; some optional paid features; desktop recommended.",
+    "steps": [
+      "Open your own image via File > Open",
+      "Make one crop, text layer or exposure adjustment",
+      "Save editable PSD or choose File > Export As > JPG/PNG"
+    ],
+    "source": "https://www.photopea.com/learn/opening-saving",
+    "checked": "2026-12-30"
+  },
+  {
+    "title": "Figma UI Design",
+    "publisher": "Figma",
+    "url": "https://www.figma.com/ui-design-tool/",
+    "keywords": [
+      "UI",
+      "UX",
+      "designer",
+      "product",
+      "design",
+      "wireframe",
+      "graphic",
+      "design"
+    ],
+    "caveat": "Free Starter account; collaboration/file and AI usage limits apply.",
+    "steps": [
+      "Create a new design file",
+      "Add phone-sized frames for two screens",
+      "Link a button between screens and open prototype preview"
+    ],
+    "source": "https://help.figma.com/hc/en-us/articles/13838684089751-Starter-plan-overview",
+    "checked": "2026-12-30"
+  },
+  {
+    "title": "FigJam Online Whiteboard",
+    "publisher": "Figma",
+    "url": "https://www.figma.com/figjam/online-whiteboard/",
+    "keywords": [
+      "creator",
+      "strategy",
+      "product",
+      "design",
+      "UX",
+      "roadmap",
+      "freelancer",
+      "workflow",
+      "brainstorm"
+    ],
+    "caveat": "Free Starter; 3 editable files and account required for own boards.",
+    "steps": [
+      "Open a blank board",
+      "Add a sticky note for each idea and group them",
+      "Circle one next action and assign yourself a deadline"
+    ],
+    "source": "https://www.figma.com/figjam/online-whiteboard/",
+    "checked": "2026-12-30"
+  },
+  {
+    "title": "Buffer Content Planner",
+    "publisher": "Buffer",
+    "url": "https://buffer.com/publish",
+    "keywords": [
+      "creator",
+      "workflow",
+      "content",
+      "calendar",
+      "instagram",
+      "pinterest",
+      "X",
+      "social",
+      "media",
+      "marketer"
+    ],
+    "caveat": "Free account; 3 channels and 10 scheduled posts per channel; certain formats may require notification publishing.",
+    "steps": [
+      "Connect only your chosen account",
+      "Draft one post and choose its scheduled time",
+      "Check queue and platform publishing method"
+    ],
+    "source": "https://buffer.com/publish",
+    "checked": "2026-12-30"
+  },
+  {
+    "title": "Notion Personal Workspace",
+    "publisher": "Notion",
+    "url": "https://app.notion.com/signup",
+    "keywords": [
+      "study",
+      "plan",
+      "creator",
+      "workflow",
+      "freelance",
+      "delivery",
+      "content",
+      "calendar",
+      "project",
+      "organization",
+      "virtual",
+      "assistant"
+    ],
+    "caveat": "Free personal plan; 5 MB file limit; AI tools not unlimited; sign in.",
+    "steps": [
+      "Start a free personal workspace",
+      "Create a page with a table of tasks, deadline, status",
+      "Add 3 real tasks and mark the next action"
+    ],
+    "source": "https://www.notion.com/en-us/pricing",
+    "checked": "2026-12-30"
+  },
+  {
+    "title": "Behance Project Portfolio",
+    "publisher": "Behance",
+    "url": "https://www.behance.net/",
+    "keywords": [
+      "graphic",
+      "design",
+      "illustration",
+      "photographer",
+      "portfolio",
+      "freelancing"
+    ],
+    "caveat": "Basic portfolio publishing is available with an account; optional Pro features cost extra. Public publication is your choice.",
+    "steps": [
+      "Log in to Behance; choose Share Your Work, then Project.",
+      "Add your own work, explain the brief and result, then select Continue.",
+      "Choose cover, title and creative field; save as draft before reviewing publication and visibility."
+    ],
+    "source": "https://help.behance.net/hc/en-us/articles/204483684-Guide-Create-Publish-A-Project",
+    "checked": "2026-12-30",
+    "verification": "Publisher help links to Behance and documents the publishing workflow; signed-in editor not tested."
+  },
+  {
+    "title": "Google Sheets",
+    "publisher": "Google",
+    "url": "https://sheets.google.com/create",
+    "keywords": [
+      "spreadsheet",
+      "budgets",
+      "freelance",
+      "pricing",
+      "scope",
+      "client",
+      "tracker",
+      "VA",
+      "analytics",
+      "data",
+      "projects"
+    ],
+    "caveat": "Personal Google account; basic spreadsheets available free; account storage and paid Workspace features have limits.",
+    "steps": [
+      "Create a blank spreadsheet",
+      "Add columns for date, project, amount and status",
+      "Enter 3 examples and use SUM for total"
+    ],
+    "source": "https://support.google.com/docs/answer/6000292?hl=en",
+    "checked": "2026-12-30"
+  },
+  {
+    "title": "Google Docs",
+    "publisher": "Google",
+    "url": "https://docs.google.com/document/u/0/",
+    "keywords": [
+      "copywriter",
+      "content",
+      "writing",
+      "resume",
+      "proposal",
+      "scope",
+      "newsletter",
+      "freelance",
+      "writer",
+      "client",
+      "delivery"
+    ],
+    "caveat": "Personal Google account; basic docs free within account storage limits; paid AI features are separate.",
+    "steps": [
+      "Open a blank document",
+      "Add a clear title and write one paragraph answering the audience's need",
+      "Review and download as PDF or share with explicit permissions"
+    ],
+    "source": "https://support.google.com/docs/answer/49114",
+    "checked": "2026-12-30"
+  },
+  {
+    "title": "Google Trends",
+    "publisher": "Google",
+    "url": "https://trends.google.com/trends/",
+    "keywords": [
+      "creator",
+      "ideas",
+      "niche",
+      "strategy",
+      "content",
+      "topics",
+      "marketing",
+      "youtube",
+      "creator",
+      "fashion",
+      "research"
+    ],
+    "caveat": "Public trend exploration; no account needed for browsing; relative search interest is not revenue or absolute volume.",
+    "steps": [
+      "Enter your topic",
+      "Select country and a time range",
+      "Compare with one related phrase and save ideas from rising topics"
+    ],
+    "source": "https://trends.google.com/trends/",
+    "checked": "2026-12-30"
+  },
+  {
+    "title": "Zapier",
+    "publisher": "Zapier",
+    "url": "https://zapier.com/sign-up",
+    "keywords": [
+      "AI",
+      "automation",
+      "workflow",
+      "business",
+      "automation",
+      "office",
+      "automation",
+      "no",
+      "code",
+      "data",
+      "entry"
+    ],
+    "caveat": "Free plan 100 tasks/month, one trigger plus one action for Classic Zaps; sign in; avoid premium apps and paid trials. A trial may be offered; select the ongoing free plan and use no premium features.",
+    "steps": [
+      "Start on the Free plan and create a Zap",
+      "Choose a safe test trigger and one free action, such as logging a sample row",
+      "Test with dummy data before turning it on"
+    ],
+    "source": "https://help.zapier.com/hc/en-us/articles/32337438839565-What-s-included-in-Zapier-s-Free-plan",
+    "checked": "2026-12-30"
+  },
+  {
+    "title": "Make Visual Automation",
+    "publisher": "Make",
+    "url": "https://www.make.com/register",
+    "keywords": [
+      "AI",
+      "workflow",
+      "business",
+      "automation",
+      "office",
+      "automation",
+      "integration",
+      "no",
+      "code"
+    ],
+    "caveat": "Free plan 1000 credits per month; account required; AI modules and paid third-party services have other limits.",
+    "steps": [
+      "Sign up for Free",
+      "Create a scenario using two simple modules",
+      "Run with test data and review each module's result and credit use"
+    ],
+    "source": "https://www.make.com/pricing",
+    "checked": "2026-12-30"
+  },
+  {
+    "title": "MIT App Inventor",
+    "publisher": "MIT",
+    "url": "https://appinventor.mit.edu/explore/get-started.html",
+    "keywords": [
+      "build",
+      "app",
+      "without",
+      "code",
+      "mobile",
+      "app",
+      "no",
+      "code",
+      "programming"
+    ],
+    "caveat": "Free browser builder; Google sign-in or anonymous code available; test in browser or optional phone companion.",
+    "steps": [
+      "Start from the Get Started page",
+      "Open a beginner project and drag a button onto the screen",
+      "Add a block that changes text when clicked and test"
+    ],
+    "source": "https://appinventor.mit.edu/explore/get-started.html",
+    "checked": "2026-12-30"
+  },
+  {
+    "title": "Google Teachable Machine",
+    "publisher": "Google",
+    "url": "https://teachablemachine.withgoogle.com/train/",
+    "keywords": [
+      "AI",
+      "beginner",
+      "machine",
+      "learning",
+      "no",
+      "code",
+      "models",
+      "datasets",
+      "classification",
+      "evaluation"
+    ],
+    "caveat": "Free browser training; no coding; local examples can be used without uploading; avoid sensitive images.",
+    "steps": [
+      "Choose Image Project",
+      "Create 2 classes using objects you own and collect varied examples",
+      "Train then test against new examples, not the training images"
+    ],
+    "source": "https://teachablemachine.withgoogle.com/",
+    "checked": "2026-12-30"
+  },
+  {
+    "title": "Kaggle Intro to Programming",
+    "publisher": "Kaggle",
+    "url": "https://www.kaggle.com/learn/intro-to-programming/course",
+    "keywords": [
+      "python",
+      "beginner",
+      "coding",
+      "data",
+      "education",
+      "AI",
+      "literacy"
+    ],
+    "caveat": "No-cost course; account needed for running and saving exercises; an internet browser and connection required.",
+    "steps": [
+      "Select Begin Course and read lesson one",
+      "Open the exercise notebook",
+      "Write an expression and run the checks before moving on"
+    ],
+    "source": "https://www.kaggle.com/learn/intro-to-programming/course",
+    "checked": "2026-12-30"
+  },
+  {
+    "title": "Kaggle Python",
+    "publisher": "Kaggle",
+    "url": "https://www.kaggle.com/learn/python/",
+    "keywords": [
+      "python",
+      "programming",
+      "career",
+      "skills",
+      "data",
+      "analysis",
+      "model",
+      "practice"
+    ],
+    "caveat": "No-cost course; account to run exercises.",
+    "steps": [
+      "Start Hello Python",
+      "Run examples in the interactive notebook",
+      "Complete one exercise, then change a variable to test understanding"
+    ],
+    "source": "https://www.kaggle.com/learn/python/",
+    "checked": "2026-12-30"
+  },
+  {
+    "title": "freeCodeCamp Web Design",
+    "publisher": "freeCodeCamp",
+    "url": "https://www.freecodecamp.org/learn/html-css-javascript",
+    "keywords": [
+      "website",
+      "programming",
+      "freelance",
+      "developer",
+      "HTML",
+      "CSS",
+      "JavaScript",
+      "frontend"
+    ],
+    "caveat": "Free learning content and browser-based exercises; account for progress; certification requirements can change.",
+    "steps": [
+      "Start the introductory lesson",
+      "Type HTML in the built-in editor and run tests",
+      "Make a simple personal page with heading, paragraph and link"
+    ],
+    "source": "https://www.freecodecamp.org/learn/html-css-javascript",
+    "checked": "2026-12-30"
+  },
+  {
+    "title": "SQLBolt Lesson 1",
+    "publisher": "SQLBolt",
+    "url": "https://sqlbolt.com/lesson/1",
+    "keywords": [
+      "SQL",
+      "databases",
+      "data",
+      "analytics",
+      "career",
+      "software",
+      "developer",
+      "data",
+      "project"
+    ],
+    "caveat": "Free interactive learning in browser; no personal database credentials required.",
+    "steps": [
+      "Read SELECT examples",
+      "Run a query for one column",
+      "Try filtering the sample table to answer the exercise"
+    ],
+    "source": "https://sqlbolt.com/lesson/1",
+    "checked": "2026-12-30"
+  },
+  {
+    "title": "Europass CV Builder",
+    "publisher": "European Union",
+    "url": "https://europass.europa.eu/en/create-europass-cv",
+    "keywords": [
+      "resume",
+      "CV",
+      "career",
+      "job",
+      "application",
+      "internship"
+    ],
+    "caveat": "Free official CV builder, especially relevant to EU applications; account/profile optional for longer-term saving; check local employer norms.",
+    "steps": [
+      "Start a CV with your education and three skills",
+      "Add measurable outcomes from your projects and check spelling",
+      "Export a tailored CV and verify it matches the vacancy"
+    ],
+    "source": "https://europass.europa.eu/en/create-europass-cv",
+    "checked": "2026-12-30"
+  },
+  {
+    "title": "Google Security Checkup",
+    "publisher": "Google",
+    "url": "https://myaccount.google.com/intro/security-checkup",
+    "keywords": [
+      "account",
+      "security",
+      "phishing",
+      "passkeys",
+      "account",
+      "recovery",
+      "device",
+      "security"
+    ],
+    "caveat": "Free Google account settings; sign in only on Google's domain; applies to your Google account.",
+    "steps": [
+      "Review recent sign-ins and devices",
+      "Remove unfamiliar access only after checking it is not your own",
+      "Review recovery options and two-step verification"
+    ],
+    "source": "https://myaccount.google.com/intro/security-checkup",
+    "checked": "2026-12-30"
+  },
+  {
+    "title": "Have I Been Pwned",
+    "publisher": "Have I Been Pwned",
+    "url": "https://haveibeenpwned.com/",
+    "keywords": [
+      "account",
+      "breach",
+      "phishing",
+      "scams",
+      "online",
+      "footprint",
+      "security",
+      "privacy"
+    ],
+    "caveat": "Free individual email breach lookup; entering your email sends it to the service; never submit account passwords; no match does not prove safety.",
+    "steps": [
+      "Enter only your own address on the official site",
+      "Review which known services exposed it",
+      "Change affected reused passwords on their official sites and enable MFA"
+    ],
+    "source": "https://haveibeenpwned.com/",
+    "checked": "2026-12-30"
+  },
+  {
+    "title": "Bitwarden Password Generator",
+    "publisher": "Bitwarden",
+    "url": "https://bitwarden.com/password-generator/",
+    "keywords": [
+      "strong",
+      "passwords",
+      "account",
+      "security",
+      "privacy",
+      "credential",
+      "safety"
+    ],
+    "caveat": "Free generator without login; account needed for vault. Avoid pasting existing passwords anywhere.",
+    "steps": [
+      "Choose Password or Passphrase",
+      "Generate a long unique credential meeting your intended site's rules",
+      "Save securely in a trusted password manager and do not reuse"
+    ],
+    "source": "https://bitwarden.com/password-generator/",
+    "checked": "2026-12-30"
+  },
+  {
+    "title": "Proton Drive Secure File Sharing",
+    "publisher": "Proton",
+    "url": "https://proton.me/drive/file-sharing",
+    "keywords": [
+      "safe",
+      "client",
+      "sharing",
+      "backup",
+      "privacy",
+      "freelance",
+      "delivery",
+      "small",
+      "team",
+      "security"
+    ],
+    "caveat": "Free account includes up to 5 GB cloud storage; links can be accessed by anyone who obtains them unless restricted; use care with confidential files.",
+    "steps": [
+      "Create a free account and upload a harmless test file",
+      "Configure recipient or link access, expiry and password if available",
+      "Open the link using a private window, then revoke when done"
+    ],
+    "source": "https://proton.me/drive/file-sharing",
+    "checked": "2026-12-30"
+  },
+  {
+    "title": "EFF Cover Your Tracks",
+    "publisher": "Electronic Frontier Foundation",
+    "url": "https://coveryourtracks.eff.org/",
+    "keywords": [
+      "online",
+      "privacy",
+      "browser",
+      "security",
+      "fingerprinting",
+      "online",
+      "footprint"
+    ],
+    "caveat": "Free diagnostic; test necessarily sends browser characteristics to test service; only an indicator of tracking resistance.",
+    "steps": [
+      "Open the tool and run a test",
+      "Read results for tracker blocking and fingerprinting",
+      "Review your browser protections, then repeat the test"
+    ],
+    "source": "https://coveryourtracks.eff.org/",
+    "checked": "2026-12-30"
+  },
+  {
+    "title": "Google Privacy Checkup",
+    "publisher": "Google",
+    "url": "https://myaccount.google.com/intro/privacycheckup",
+    "keywords": [
+      "online",
+      "footprint",
+      "privacy",
+      "mobile",
+      "device",
+      "account",
+      "data",
+      "preferences"
+    ],
+    "caveat": "Free Google account settings; sign in; check only your own account.",
+    "steps": [
+      "Review activity controls and public information",
+      "Decide which settings fit you and turn off unnecessary collection options",
+      "Review the settings again after making changes"
+    ],
+    "source": "https://myaccount.google.com/intro/privacycheckup",
+    "checked": "2026-12-30"
+  },
+  {
+    "title": "Microsoft Learn Cybersecurity Concepts",
+    "publisher": "Microsoft",
+    "url": "https://learn.microsoft.com/training/paths/describe-basic-concepts-of-cybersecurity/",
+    "keywords": [
+      "cybersecurity",
+      "career",
+      "defensive",
+      "security",
+      "small",
+      "team",
+      "network",
+      "identity",
+      "security"
+    ],
+    "caveat": "Self-paced learning content freely available; progress optional via account; paid Azure resources/certification not required for basic reading.",
+    "steps": [
+      "Start the first module",
+      "Write down a threat and a mitigation from it",
+      "Take the knowledge check and revisit any incorrect answers"
+    ],
+    "source": "https://learn.microsoft.com/training/paths/describe-basic-concepts-of-cybersecurity/",
+    "checked": "2026-12-30"
+  }
+]

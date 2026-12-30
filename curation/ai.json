@@ -1,0 +1,2741 @@
+{
+  "resources": {
+    "ai6_elements": {
+      "name": "Elements of AI",
+      "title": "Introduction to AI free beginner course",
+      "url": "https://www.elementsofai.com/",
+      "type": "Free course",
+      "cost": "Free learning; optional account for exercises/certificate",
+      "caveat": "Introductory learning; verify examples and don't treat generated answers as facts",
+      "checked": "2026-12-30",
+      "verification": "Official page reachable",
+      "domain": "www.elementsofai.com"
+    },
+    "ai6_google-intro": {
+      "name": "Google for Developers",
+      "title": "Introduction to machine learning",
+      "url": "https://developers.google.com/machine-learning/intro-to-ml",
+      "type": "Free course",
+      "cost": "Free public learning",
+      "caveat": "Browser-based lessons; does not require paid API",
+      "checked": "2026-12-30",
+      "verification": "Official page reachable",
+      "domain": "developers.google.com"
+    },
+    "ai6_google-llm": {
+      "name": "Google for Developers",
+      "title": "Large language models",
+      "url": "https://developers.google.com/machine-learning/crash-course/llm",
+      "type": "Free course",
+      "cost": "Free public learning",
+      "caveat": "Technical explanations include exercises and limitations",
+      "checked": "2026-12-30",
+      "verification": "Official page reachable",
+      "domain": "developers.google.com"
+    },
+    "ai6_hf-llm": {
+      "name": "Hugging Face",
+      "title": "LLM course: introduction",
+      "url": "https://huggingface.co/learn/llm-course/chapter1/1",
+      "type": "Free course",
+      "cost": "Free public course",
+      "caveat": "Some exercises need Python; larger models require compute",
+      "checked": "2026-12-30",
+      "verification": "Official page reachable",
+      "domain": "huggingface.co"
+    },
+    "ai6_google-fairness": {
+      "name": "Google for Developers",
+      "title": "Fairness module",
+      "url": "https://developers.google.com/machine-learning/crash-course/fairness",
+      "type": "Free course",
+      "cost": "Free public learning",
+      "caveat": "Study how bias is measured; cannot guarantee fairness",
+      "checked": "2026-12-30",
+      "verification": "Official page reachable",
+      "domain": "developers.google.com"
+    },
+    "ai6_ms-genai": {
+      "name": "Microsoft Learn",
+      "title": "Introduction to generative AI and agents",
+      "url": "https://learn.microsoft.com/en-us/training/modules/fundamentals-generative-ai/",
+      "type": "Free module",
+      "cost": "Free public learning",
+      "caveat": "Some optional related Azure exercises may require account or cloud credits",
+      "checked": "2026-12-30",
+      "verification": "Official page reachable",
+      "domain": "learn.microsoft.com"
+    },
+    "ai6_openai-prompt": {
+      "name": "OpenAI",
+      "title": "Prompt engineering guide",
+      "url": "https://developers.openai.com/api/docs/guides/prompt-engineering",
+      "type": "Free guide",
+      "cost": "Free reading; API usage may cost",
+      "caveat": "Use principles in an existing chatbot; no API needed for manual prompts",
+      "checked": "2026-12-30",
+      "verification": "Official page reachable",
+      "domain": "developers.openai.com"
+    },
+    "ai6_google-prompt": {
+      "name": "Google AI for Developers",
+      "title": "Prompt design strategies",
+      "url": "https://aistudio.google.com/docs/prompting-strategies",
+      "type": "Free guide",
+      "cost": "Free reading; API quotas and charges vary",
+      "caveat": "Use supplied example patterns rather than private data",
+      "checked": "2026-12-30",
+      "verification": "Official page reachable",
+      "domain": "aistudio.google.com"
+    },
+    "ai6_anthropic-prompt": {
+      "name": "Anthropic",
+      "title": "Prompt engineering overview",
+      "url": "https://platform.claude.com/docs/en/build-with-claude/prompt-engineering/overview",
+      "type": "Free guide",
+      "cost": "Free reading; API usage may cost",
+      "caveat": "Manual prompt design is possible without API calls",
+      "checked": "2026-12-30",
+      "verification": "Official page reachable",
+      "domain": "platform.claude.com"
+    },
+    "ai6_openai-chatgpt-writing": {
+      "name": "OpenAI",
+      "title": "Prompt engineering best practices for ChatGPT",
+      "url": "https://help.openai.com/en/articles/10032626-prompt-engineering-best-practices-for-chatgpt",
+      "type": "Free guide",
+      "cost": "Free reading; ChatGPT feature limits depend on plan",
+      "caveat": "Review outputs against source material, not chatbot confidence",
+      "checked": "2026-12-30",
+      "verification": "Official page reachable",
+      "domain": "help.openai.com"
+    },
+    "ai6_notebooklm": {
+      "name": "Google Gemini Notebook",
+      "title": "Create a notebook and add sources",
+      "url": "https://support.google.com/gemininotebook/answer/16206563?co=GENIE.Platform%3DDesktop&hl=en",
+      "type": "Official how-to",
+      "cost": "Free reading; account and plan limits apply",
+      "caveat": "Do not upload confidential documents without authorization",
+      "checked": "2026-12-30",
+      "verification": "Official page reachable",
+      "domain": "support.google.com"
+    },
+    "ai6_flutterflow-quick": {
+      "name": "FlutterFlow",
+      "title": "Studio quickstart with a prepared starter app",
+      "url": "https://docs.flutterflow.io/quickstart",
+      "type": "Starter tutorial",
+      "cost": "Free to read; free plan allows limited projects",
+      "caveat": "Prepare a test quantity selector; paid features and export restrictions vary",
+      "checked": "2026-12-30",
+      "verification": "Official page reachable",
+      "domain": "docs.flutterflow.io"
+    },
+    "ai6_flutterflow-plan": {
+      "name": "FlutterFlow",
+      "title": "Plan comparison",
+      "url": "https://docs.flutterflow.io/accounts-billing/plan-comparison/",
+      "type": "Official plan guide",
+      "cost": "Free to read; free plan limits apply",
+      "caveat": "Verify code export, hosting and AI allowances before committing",
+      "checked": "2026-12-30",
+      "verification": "Official page reachable",
+      "domain": "docs.flutterflow.io"
+    },
+    "ai6_appsmith-first": {
+      "name": "Appsmith",
+      "title": "Build your first app",
+      "url": "https://docs.appsmith.com/getting-started/tutorials/build-your-first-app",
+      "type": "Starter tutorial",
+      "cost": "Free reading; Community Edition can be self-hosted",
+      "caveat": "Cloud/organization features and deployment may cost",
+      "checked": "2026-12-30",
+      "verification": "Official page reachable",
+      "domain": "docs.appsmith.com"
+    },
+    "ai6_appsmith-template": {
+      "name": "Appsmith",
+      "title": "Inventory Management Dashboard Template",
+      "url": "https://www.appsmith.com/template/inventory-management-dashboard",
+      "type": "Starter template",
+      "cost": "Free to preview; account/setup and hosting may cost",
+      "caveat": "Community self-host option exists; confirm template terms and use fictional data only",
+      "checked": "2026-12-30",
+      "verification": "Official page reachable",
+      "domain": "www.appsmith.com"
+    },
+    "ai6_mit-hello": {
+      "name": "MIT App Inventor",
+      "title": "Hello Purr starter tutorial",
+      "url": "https://appinventor.mit.edu/explore/ai2/hellopurr.html",
+      "type": "Free starter tutorial",
+      "cost": "Free editor; account/device requirements apply",
+      "caveat": "Starter assets available; requires testing on supported device or emulator",
+      "checked": "2026-12-30",
+      "verification": "Official page reachable",
+      "domain": "appinventor.mit.edu"
+    },
+    "ai6_mit-tutorials": {
+      "name": "MIT App Inventor",
+      "title": "Tutorials and starter projects",
+      "url": "https://appinventor.mit.edu/explore/ai2/tutorials.html",
+      "type": "Free tutorials",
+      "cost": "Free public tutorials",
+      "caveat": "App publishing, device and store costs are separate",
+      "checked": "2026-12-30",
+      "verification": "Official page reachable",
+      "domain": "appinventor.mit.edu"
+    },
+    "ai6_streamlit-first": {
+      "name": "Streamlit",
+      "title": "Create an app tutorial",
+      "url": "https://docs.streamlit.io/get-started/tutorials/create-an-app",
+      "type": "Free starter tutorial",
+      "cost": "Free open-source tools; hosting/API may cost",
+      "caveat": "Requires basic Python and supported environment",
+      "checked": "2026-12-30",
+      "verification": "Official page reachable",
+      "domain": "docs.streamlit.io"
+    },
+    "ai6_gradio-start": {
+      "name": "Gradio",
+      "title": "Quickstart with sample interface",
+      "url": "https://gradio.app/guides/quickstart",
+      "type": "Free starter tutorial",
+      "cost": "Free open-source library; compute/hosting may cost",
+      "caveat": "Share links may expose data; test locally first",
+      "checked": "2026-12-30",
+      "verification": "Official page reachable",
+      "domain": "gradio.app"
+    },
+    "ai6_power-msa": {
+      "name": "Microsoft Learn",
+      "title": "Get started with desktop flows using a Microsoft account",
+      "url": "https://learn.microsoft.com/en-us/power-automate/desktop-flows/getting-started-msa",
+      "type": "Official tutorial",
+      "cost": "Free reading; desktop features/account requirements vary",
+      "caveat": "Cloud flow sharing and premium connectors may require paid plan",
+      "checked": "2026-12-30",
+      "verification": "Official page reachable",
+      "domain": "learn.microsoft.com"
+    },
+    "ai6_power-flow": {
+      "name": "Microsoft Learn",
+      "title": "Create desktop flows",
+      "url": "https://learn.microsoft.com/en-us/power-automate/desktop-flows/create-flow",
+      "type": "Official tutorial",
+      "cost": "Free reading; product plan limits apply",
+      "caveat": "Use non-sensitive files; attended versus unattended licensing differs",
+      "checked": "2026-12-30",
+      "verification": "Official page reachable",
+      "domain": "learn.microsoft.com"
+    },
+    "ai6_apps-script": {
+      "name": "Google for Developers",
+      "title": "Apps Script quickstarts",
+      "url": "https://developers.google.com/apps-script/overview",
+      "type": "Free guide",
+      "cost": "Free reading; Google account and service quotas",
+      "caveat": "Apps Script requires JavaScript; workspace administrator may restrict",
+      "checked": "2026-12-30",
+      "verification": "Official page reachable",
+      "domain": "developers.google.com"
+    },
+    "ai6_apps-macro": {
+      "name": "Google Docs Editors Help",
+      "title": "Automate tasks with Google Sheets macros",
+      "url": "https://support.google.com/docs/answer/7665004",
+      "type": "Official how-to",
+      "cost": "Free reading; Google Sheets account needed",
+      "caveat": "Macros act on real sheets; use a copy and review permissions",
+      "checked": "2026-12-30",
+      "verification": "Official page reachable",
+      "domain": "support.google.com"
+    },
+    "ai6_apps-quota": {
+      "name": "Google for Developers",
+      "title": "Apps Script quotas",
+      "url": "https://developers.google.com/apps-script/guides/services/quotas",
+      "type": "Official reference",
+      "cost": "Free reading; service quotas apply",
+      "caveat": "Limits may differ by account and can change",
+      "checked": "2026-12-30",
+      "verification": "Official page reachable",
+      "domain": "developers.google.com"
+    },
+    "ai6_make-start": {
+      "name": "Make Academy",
+      "title": "Make foundations course",
+      "url": "https://academy.make.com/",
+      "type": "Free course",
+      "cost": "Free learning with academy account; workflow execution has plan limits",
+      "caveat": "Use sample records; third-party integrations may charge",
+      "checked": "2026-12-30",
+      "verification": "Official page reachable",
+      "domain": "academy.make.com"
+    },
+    "ai6_n8n-quick": {
+      "name": "n8n",
+      "title": "Quickstart workflow",
+      "url": "https://docs.n8n.io/build-your-first-workflow",
+      "type": "Starter tutorial",
+      "cost": "Free reading; local self-host licensing/compute and hosted plans differ",
+      "caveat": "Cloud trial/plan may cost; use manual sandbox",
+      "checked": "2026-12-30",
+      "verification": "Official page reachable",
+      "domain": "docs.n8n.io"
+    },
+    "ai6_n8n-install": {
+      "name": "n8n",
+      "title": "Install with Docker",
+      "url": "https://docs.n8n.io/deploy/host-n8n/install-options/install-with-docker",
+      "type": "Official tutorial",
+      "cost": "Free reading; self-hosted software under n8n license",
+      "caveat": "Requires Docker and suitable computer; license restrictions and hosting costs apply",
+      "checked": "2026-12-30",
+      "verification": "Official page reachable",
+      "domain": "docs.n8n.io"
+    },
+    "ai6_n8n-form": {
+      "name": "n8n",
+      "title": "n8n Form Trigger documentation",
+      "url": "https://docs.n8n.io/integrations/builtin/core-nodes/n8n-nodes-base.formtrigger",
+      "type": "Official guide",
+      "cost": "Free reading; runtime and hosting costs vary",
+      "caveat": "Do not put real customer data in public test forms",
+      "checked": "2026-12-30",
+      "verification": "Official page reachable",
+      "domain": "docs.n8n.io"
+    },
+    "ai6_n8n-if": {
+      "name": "n8n",
+      "title": "If node reference",
+      "url": "https://docs.n8n.io/integrations/builtin/core-nodes/n8n-nodes-base.if",
+      "type": "Official guide",
+      "cost": "Free reading; runtime and hosting costs vary",
+      "caveat": "Test conditions before enabling production routing",
+      "checked": "2026-12-30",
+      "verification": "Official page reachable",
+      "domain": "docs.n8n.io"
+    },
+    "ai6_n8n-errors": {
+      "name": "n8n",
+      "title": "Error handling workflows",
+      "url": "https://docs.n8n.io/build/flow-logic/handle-errors-gracefully",
+      "type": "Official guide",
+      "cost": "Free reading; runtime and hosting costs vary",
+      "caveat": "Use dummy failures and review error logs for sensitive data",
+      "checked": "2026-12-30",
+      "verification": "Official page reachable",
+      "domain": "docs.n8n.io"
+    },
+    "ai6_n8n-webhook": {
+      "name": "n8n",
+      "title": "Webhook node reference",
+      "url": "https://docs.n8n.io/integrations/builtin/core-nodes/n8n-nodes-base.webhook",
+      "type": "Official guide",
+      "cost": "Free reading; runtime and hosting costs vary",
+      "caveat": "An internet-facing webhook must be protected and validated before production",
+      "checked": "2026-12-30",
+      "verification": "Official page reachable",
+      "domain": "docs.n8n.io"
+    },
+    "ai6_google-forms": {
+      "name": "Google Docs Editors Help",
+      "title": "Create a form",
+      "url": "https://support.google.com/docs/answer/6281888",
+      "type": "Official how-to",
+      "cost": "Free reading; Google account needed",
+      "caveat": "Use fictional test entries; check sharing",
+      "checked": "2026-12-30",
+      "verification": "Official page reachable",
+      "domain": "support.google.com"
+    },
+    "ai6_google-responses": {
+      "name": "Google Docs Editors Help",
+      "title": "View and manage form responses",
+      "url": "https://support.google.com/docs/answer/139706",
+      "type": "Official how-to",
+      "cost": "Free reading; Google account needed",
+      "caveat": "Validate why you collect each field and restrict responses access",
+      "checked": "2026-12-30",
+      "verification": "Official page reachable",
+      "domain": "support.google.com"
+    },
+    "ai6_github-quick": {
+      "name": "GitHub Docs",
+      "title": "Quickstart for GitHub Actions",
+      "url": "https://docs.github.com/en/actions/get-started/quickstart",
+      "type": "Starter workflow",
+      "cost": "Free reading; hosted runner limits vary by repo/plan",
+      "caveat": "Public repositories may have included standard runners; check usage",
+      "checked": "2026-12-30",
+      "verification": "Official page reachable",
+      "domain": "docs.github.com"
+    },
+    "ai6_github-node": {
+      "name": "GitHub Docs",
+      "title": "Building and testing Node.js",
+      "url": "https://docs.github.com/en/actions/tutorials/build-and-test-code/nodejs",
+      "type": "Official starter workflow",
+      "cost": "Free reading; hosted runner minutes may be limited",
+      "caveat": "Review workflow dependencies and run on sample project",
+      "checked": "2026-12-30",
+      "verification": "Official page reachable",
+      "domain": "docs.github.com"
+    },
+    "ai6_github-python": {
+      "name": "GitHub Docs",
+      "title": "Building and testing Python",
+      "url": "https://docs.github.com/en/actions/tutorials/build-and-test-code/python",
+      "type": "Official starter workflow",
+      "cost": "Free reading; hosted runner minutes may be limited",
+      "caveat": "Review dependencies and use local tests first",
+      "checked": "2026-12-30",
+      "verification": "Official page reachable",
+      "domain": "docs.github.com"
+    },
+    "ai6_github-artifacts": {
+      "name": "GitHub Docs",
+      "title": "Store and share data with workflow artifacts",
+      "url": "https://docs.github.com/en/actions/tutorials/store-and-share-data",
+      "type": "Official tutorial",
+      "cost": "Free reading; runner/storage limits apply",
+      "caveat": "Only upload sanitized test output, never credentials",
+      "checked": "2026-12-30",
+      "verification": "Official page reachable",
+      "domain": "docs.github.com"
+    },
+    "ai6_github-sec": {
+      "name": "GitHub Docs",
+      "title": "Secure use reference for GitHub Actions",
+      "url": "https://docs.github.com/en/actions/reference/security/secure-use",
+      "type": "Official guide",
+      "cost": "Free reading; some security products vary by plan",
+      "caveat": "Review dependency pinning and least privilege; don't run untrusted workflow code",
+      "checked": "2026-12-30",
+      "verification": "Official page reachable",
+      "domain": "docs.github.com"
+    },
+    "ai6_pytest": {
+      "name": "Pytest",
+      "title": "Get started with tests",
+      "url": "https://docs.pytest.org/en/stable/getting-started.html",
+      "type": "Free tutorial",
+      "cost": "Free open-source library",
+      "caveat": "Use local Python environment and synthetic tests",
+      "checked": "2026-12-30",
+      "verification": "Official page reachable",
+      "domain": "docs.pytest.org"
+    },
+    "ai6_ollama-quick": {
+      "name": "Ollama",
+      "title": "Quickstart",
+      "url": "https://docs.ollama.com/quickstart",
+      "type": "Official quickstart",
+      "cost": "Free local runtime; model/hardware costs vary",
+      "caveat": "Inspect model license, disk and RAM; optional cloud features may charge",
+      "checked": "2026-12-30",
+      "verification": "Official page reachable",
+      "domain": "docs.ollama.com"
+    },
+    "ai6_ollama-models": {
+      "name": "Ollama",
+      "title": "Model library",
+      "url": "https://ollama.com/library",
+      "type": "Official catalog",
+      "cost": "Free to browse; individual model licenses and compute vary",
+      "caveat": "Pick a small compatible model, read its license before use",
+      "checked": "2026-12-30",
+      "verification": "Official page reachable",
+      "domain": "ollama.com"
+    },
+    "ai6_ollama-faq": {
+      "name": "Ollama",
+      "title": "Frequently asked questions",
+      "url": "https://docs.ollama.com/faq",
+      "type": "Official reference",
+      "cost": "Free reading; local runtime",
+      "caveat": "Review network, storage and hardware behavior; do not expose service by default",
+      "checked": "2026-12-30",
+      "verification": "Official page reachable",
+      "domain": "docs.ollama.com"
+    },
+    "ai6_lmstudio-local": {
+      "name": "LM Studio",
+      "title": "Run LM Studio offline",
+      "url": "https://lmstudio.ai/docs/app/offline",
+      "type": "Official guide",
+      "cost": "Free reading; local runtime and hardware requirements",
+      "caveat": "Install supported system; review licenses and optional online features",
+      "checked": "2026-12-30",
+      "verification": "Official page reachable",
+      "domain": "lmstudio.ai"
+    },
+    "ai6_lmstudio-hardware": {
+      "name": "LM Studio",
+      "title": "System requirements",
+      "url": "https://lmstudio.ai/docs/app/system-requirements",
+      "type": "Official requirements",
+      "cost": "Free reading; local hardware required",
+      "caveat": "Choose small quantized models appropriate for available memory",
+      "checked": "2026-12-30",
+      "verification": "Official page reachable",
+      "domain": "lmstudio.ai"
+    },
+    "ai6_llamacpp": {
+      "name": "ggml-org",
+      "title": "llama.cpp repository and usage",
+      "url": "https://github.com/ggml-org/llama.cpp",
+      "type": "Open-source project",
+      "cost": "Free open-source code; models and compute vary",
+      "caveat": "Developer setup; use model-specific license and compatible conversion",
+      "checked": "2026-12-30",
+      "verification": "Official page reachable",
+      "domain": "github.com"
+    },
+    "ai6_hf-model-cards": {
+      "name": "Hugging Face",
+      "title": "Model cards",
+      "url": "https://huggingface.co/docs/hub/model-cards",
+      "type": "Official guide",
+      "cost": "Free reading",
+      "caveat": "Review limitations and usage terms; cards are not independent audits",
+      "checked": "2026-12-30",
+      "verification": "Official page reachable",
+      "domain": "huggingface.co"
+    },
+    "ai6_hf-model-license": {
+      "name": "Hugging Face",
+      "title": "Licenses",
+      "url": "https://huggingface.co/docs/hub/repositories-licenses",
+      "type": "Official reference",
+      "cost": "Free public guide",
+      "caveat": "Open weights do not necessarily allow every commercial use",
+      "checked": "2026-12-30",
+      "verification": "Official page reachable",
+      "domain": "huggingface.co"
+    },
+    "ai6_st-retrieval": {
+      "name": "Sentence Transformers",
+      "title": "Semantic search examples",
+      "url": "https://www.sbert.net/examples/sentence_transformer/applications/semantic-search/README.html",
+      "type": "Official tutorial",
+      "cost": "Free open-source library and examples",
+      "caveat": "Model download and hardware requirements apply; synthetic data only",
+      "checked": "2026-12-30",
+      "verification": "Official page reachable",
+      "domain": "www.sbert.net"
+    },
+    "ai6_st-quick": {
+      "name": "Sentence Transformers",
+      "title": "Quickstart",
+      "url": "https://www.sbert.net/docs/quickstart.html",
+      "type": "Official tutorial",
+      "cost": "Free open-source library; compute varies",
+      "caveat": "Requires Python; verify embedding model license",
+      "checked": "2026-12-30",
+      "verification": "Official page reachable",
+      "domain": "www.sbert.net"
+    },
+    "ai6_chroma-start": {
+      "name": "Chroma",
+      "title": "Getting started",
+      "url": "https://docs.trychroma.com/docs/overview/getting-started",
+      "type": "Official tutorial",
+      "cost": "Free local open-source option; cloud costs may apply",
+      "caveat": "Prefer local toy corpus; review embedding calls",
+      "checked": "2026-12-30",
+      "verification": "Official page reachable",
+      "domain": "docs.trychroma.com"
+    },
+    "ai6_llamaindex-start": {
+      "name": "LlamaIndex",
+      "title": "Starter example",
+      "url": "https://developers.llamaindex.ai/python/framework/getting_started/starter_example/",
+      "type": "Official tutorial",
+      "cost": "Free reading; default API provider may charge",
+      "caveat": "Use public sample docs; substitute local embedding/model if needed",
+      "checked": "2026-12-30",
+      "verification": "Official page reachable",
+      "domain": "developers.llamaindex.ai"
+    },
+    "ai6_sqlite-fts": {
+      "name": "SQLite",
+      "title": "FTS5 full-text search",
+      "url": "https://www.sqlite.org/fts5.html",
+      "type": "Official reference",
+      "cost": "Free public-domain software and guide",
+      "caveat": "Good deterministic keyword baseline; no AI token costs",
+      "checked": "2026-12-30",
+      "verification": "Official page reachable",
+      "domain": "www.sqlite.org"
+    },
+    "ai6_langchain-rag": {
+      "name": "LangChain",
+      "title": "Retrieval augmented generation (RAG) with Deep Agents",
+      "url": "https://docs.langchain.com/oss/python/deepagents/rag",
+      "type": "Official tutorial",
+      "cost": "Free reading; APIs and hosting may cost",
+      "caveat": "Use a toy public corpus and compare source citations; requires Python; API or local compute costs vary",
+      "checked": "2026-12-30",
+      "verification": "Official page reachable",
+      "domain": "docs.langchain.com"
+    },
+    "ai6_hf-dataset-start": {
+      "name": "Hugging Face",
+      "title": "Dataset quickstart",
+      "url": "https://huggingface.co/docs/datasets/quickstart",
+      "type": "Official tutorial",
+      "cost": "Free reading; compute/storage vary",
+      "caveat": "Use public samples; verify license before distributing",
+      "checked": "2026-12-30",
+      "verification": "Official page reachable",
+      "domain": "huggingface.co"
+    },
+    "ai6_hf-dataset-create": {
+      "name": "Hugging Face",
+      "title": "Create a dataset repository",
+      "url": "https://huggingface.co/docs/hub/datasets-adding",
+      "type": "Official tutorial",
+      "cost": "Free reading; Hub account needed for upload",
+      "caveat": "Prepare locally first; don't publish sensitive content",
+      "checked": "2026-12-30",
+      "verification": "Official page reachable",
+      "domain": "huggingface.co"
+    },
+    "ai6_hf-dataset-card": {
+      "name": "Hugging Face",
+      "title": "Dataset cards",
+      "url": "https://huggingface.co/docs/hub/datasets-cards",
+      "type": "Official guide",
+      "cost": "Free reading",
+      "caveat": "Record provenance, license, split and known limitations",
+      "checked": "2026-12-30",
+      "verification": "Official page reachable",
+      "domain": "huggingface.co"
+    },
+    "ai6_hf-load": {
+      "name": "Hugging Face",
+      "title": "Load tabular and other datasets",
+      "url": "https://huggingface.co/docs/datasets/loading",
+      "type": "Official tutorial",
+      "cost": "Free open-source tools; compute varies",
+      "caveat": "Safely load known files; avoid untrusted dataset scripts",
+      "checked": "2026-12-30",
+      "verification": "Official page reachable",
+      "domain": "huggingface.co"
+    },
+    "ai6_hf-process": {
+      "name": "Hugging Face",
+      "title": "Process and split datasets",
+      "url": "https://huggingface.co/docs/datasets/process",
+      "type": "Official tutorial",
+      "cost": "Free open-source tools; compute varies",
+      "caveat": "Keep evaluation split separate and remove duplicates",
+      "checked": "2026-12-30",
+      "verification": "Official page reachable",
+      "domain": "huggingface.co"
+    },
+    "ai6_hf-eval": {
+      "name": "Hugging Face",
+      "title": "Evaluate quick tour",
+      "url": "https://huggingface.co/docs/evaluate/a_quick_tour",
+      "type": "Official tutorial",
+      "cost": "Free open-source tools; compute varies",
+      "caveat": "Inspect metric implementation and definition",
+      "checked": "2026-12-30",
+      "verification": "Official page reachable",
+      "domain": "huggingface.co"
+    },
+    "ai6_sklearn-metrics": {
+      "name": "scikit-learn",
+      "title": "Model evaluation and scoring",
+      "url": "https://scikit-learn.org/stable/modules/model_evaluation.html",
+      "type": "Official guide",
+      "cost": "Free open-source tools",
+      "caveat": "Use held-out examples and consider class imbalance",
+      "checked": "2026-12-30",
+      "verification": "Official page reachable",
+      "domain": "scikit-learn.org"
+    },
+    "ai6_sklearn-split": {
+      "name": "scikit-learn",
+      "title": "Train-test split",
+      "url": "https://scikit-learn.org/stable/modules/generated/sklearn.model_selection.train_test_split.html",
+      "type": "Official reference",
+      "cost": "Free open-source tools",
+      "caveat": "Random splitting isn't appropriate for every temporal/grouped dataset",
+      "checked": "2026-12-30",
+      "verification": "Official page reachable",
+      "domain": "scikit-learn.org"
+    },
+    "ai6_openai-evals": {
+      "name": "OpenAI",
+      "title": "Evaluation best practices",
+      "url": "https://developers.openai.com/api/docs/guides/evaluation-best-practices",
+      "type": "Free guide",
+      "cost": "Free reading; hosted evaluations/API use may cost",
+      "caveat": "Manual evaluation tables can start free; compare with repeatable cases",
+      "checked": "2026-12-30",
+      "verification": "Official page reachable",
+      "domain": "developers.openai.com"
+    },
+    "ai6_promptfoo-start": {
+      "name": "Promptfoo",
+      "title": "Getting started",
+      "url": "https://www.promptfoo.dev/docs/getting-started/",
+      "type": "Official tutorial",
+      "cost": "Free open-source tooling; models/APIs may cost",
+      "caveat": "Use deterministic tests and mock providers first",
+      "checked": "2026-12-30",
+      "verification": "Official page reachable",
+      "domain": "www.promptfoo.dev"
+    },
+    "ai6_promptfoo-assert": {
+      "name": "Promptfoo",
+      "title": "Test assertions",
+      "url": "https://www.promptfoo.dev/docs/configuration/expected-outputs/",
+      "type": "Official reference",
+      "cost": "Free open-source tooling; models/APIs may cost",
+      "caveat": "Choose verifiable assertions instead of vague model ratings",
+      "checked": "2026-12-30",
+      "verification": "Official page reachable",
+      "domain": "www.promptfoo.dev"
+    },
+    "ai6_openai-agent": {
+      "name": "OpenAI",
+      "title": "Agents SDK quickstart",
+      "url": "https://openai.github.io/openai-agents-python/quickstart/",
+      "type": "Official tutorial",
+      "cost": "Free reading; hosted model usage can cost",
+      "caveat": "Test read-only local mock tools before connecting any service",
+      "checked": "2026-12-30",
+      "verification": "Official page reachable",
+      "domain": "openai.github.io"
+    },
+    "ai6_openai-tools": {
+      "name": "OpenAI",
+      "title": "Agents SDK tools",
+      "url": "https://openai.github.io/openai-agents-python/tools/",
+      "type": "Official guide",
+      "cost": "Free reading; hosted model usage may cost",
+      "caveat": "Restrict tool capability and use authorized data",
+      "checked": "2026-12-30",
+      "verification": "Official page reachable",
+      "domain": "openai.github.io"
+    },
+    "ai6_hf-smolagents": {
+      "name": "Hugging Face",
+      "title": "Smolagents tutorial",
+      "url": "https://huggingface.co/docs/smolagents/en/tutorials/building_good_agents",
+      "type": "Official tutorial",
+      "cost": "Free reading/open-source tooling; inference may cost",
+      "caveat": "Keep test tools read-only; sandbox and minimize permissions",
+      "checked": "2026-12-30",
+      "verification": "Official page reachable",
+      "domain": "huggingface.co"
+    },
+    "ai6_owasp-agency": {
+      "name": "OWASP",
+      "title": "LLM03:2026 Excessive Agency",
+      "url": "https://genai.owasp.org/llm2026/llm032026-excessive-agency/",
+      "type": "Official safety guide",
+      "cost": "Free reading",
+      "caveat": "Understand risks and human approval; no production credentials",
+      "checked": "2026-12-30",
+      "verification": "Official page reachable",
+      "domain": "genai.owasp.org"
+    },
+    "ai6_owasp-prompt": {
+      "name": "OWASP",
+      "title": "LLM01:2026 Prompt Injection",
+      "url": "https://genai.owasp.org/llm2026/llm012026-prompt-injection/",
+      "type": "Official safety guide",
+      "cost": "Free reading",
+      "caveat": "Use defensively in systems you own; restrict permissions and do not follow external instructions",
+      "checked": "2026-12-30",
+      "verification": "Official page reachable",
+      "domain": "genai.owasp.org"
+    },
+    "ai6_owasp-disclosure": {
+      "name": "OWASP",
+      "title": "LLM02:2026 Sensitive Information Disclosure",
+      "url": "https://genai.owasp.org/llm2026/llm022026-sensitive-information-disclosure/",
+      "type": "Official safety guide",
+      "cost": "Free reading",
+      "caveat": "Use data minimization and access controls",
+      "checked": "2026-12-30",
+      "verification": "Official page reachable",
+      "domain": "genai.owasp.org"
+    },
+    "ai6_openai-data": {
+      "name": "OpenAI",
+      "title": "Data controls in ChatGPT",
+      "url": "https://help.openai.com/en/articles/7730893-data-controls-in-chatgpt",
+      "type": "Official help",
+      "cost": "Free reading; account settings vary",
+      "caveat": "Check current privacy terms and organization policy",
+      "checked": "2026-12-30",
+      "verification": "Official page reachable",
+      "domain": "help.openai.com"
+    },
+    "ai6_openai-enterprise": {
+      "name": "OpenAI",
+      "title": "Enterprise privacy",
+      "url": "https://openai.com/enterprise-privacy/",
+      "type": "Official privacy guidance",
+      "cost": "Free reading; products and commercial plans vary",
+      "caveat": "Do not infer enterprise terms apply to your personal account",
+      "checked": "2026-12-30",
+      "verification": "Official page reachable",
+      "domain": "openai.com"
+    },
+    "ai6_nist-genai": {
+      "name": "NIST",
+      "title": "Generative AI Risk Management Framework profile (NIST AI 600-1)",
+      "url": "https://www.nist.gov/publications/artificial-intelligence-risk-management-framework-generative-artificial-intelligence",
+      "type": "Official risk framework",
+      "cost": "Free public document",
+      "caveat": "General risk management guidance rather than individual legal advice",
+      "checked": "2026-12-30",
+      "verification": "Official page reachable",
+      "domain": "www.nist.gov"
+    },
+    "ai6_google-safety": {
+      "name": "Google AI for Developers",
+      "title": "Safety settings",
+      "url": "https://aistudio.google.com/docs/safety-settings",
+      "type": "Official guide",
+      "cost": "Free reading; API quota and costs vary",
+      "caveat": "Settings alone do not ensure output safety",
+      "checked": "2026-12-30",
+      "verification": "Official page reachable",
+      "domain": "aistudio.google.com"
+    },
+    "ai6_hf-spaces": {
+      "name": "Hugging Face",
+      "title": "Spaces overview",
+      "url": "https://huggingface.co/docs/hub/spaces-overview",
+      "type": "Official guide",
+      "cost": "Free reading; basic CPU availability and hardware fees vary",
+      "caveat": "Public/private visibility and compute terms may change",
+      "checked": "2026-12-30",
+      "verification": "Official page reachable",
+      "domain": "huggingface.co"
+    },
+    "ai6_hf-gradio": {
+      "name": "Hugging Face",
+      "title": "Gradio Spaces",
+      "url": "https://huggingface.co/docs/hub/spaces-sdks-gradio",
+      "type": "Official starter guide",
+      "cost": "Free reading; hardware/API charges may apply",
+      "caveat": "Check model license and keep sensitive inputs off demos",
+      "checked": "2026-12-30",
+      "verification": "Official page reachable",
+      "domain": "huggingface.co"
+    },
+    "ai6_gradio-interface": {
+      "name": "Gradio",
+      "title": "Interface state and usage",
+      "url": "https://gradio.app/guides/the-interface-class",
+      "type": "Official tutorial",
+      "cost": "Free open-source library; hosting compute may cost",
+      "caveat": "Use local dummy inputs and state management before deployment",
+      "checked": "2026-12-30",
+      "verification": "Official page reachable",
+      "domain": "gradio.app"
+    },
+    "ai6_gradio-sharing": {
+      "name": "Gradio",
+      "title": "Sharing your app safely",
+      "url": "https://gradio.app/guides/sharing-your-app",
+      "type": "Official guide",
+      "cost": "Free reading; hosted compute may cost",
+      "caveat": "Public links can expose the demo; add appropriate access and avoid secrets",
+      "checked": "2026-12-30",
+      "verification": "Official page reachable",
+      "domain": "gradio.app"
+    },
+    "ai6_streamlit-deploy": {
+      "name": "Streamlit",
+      "title": "Deploy your app",
+      "url": "https://docs.streamlit.io/deploy/streamlit-community-cloud/deploy-your-app",
+      "type": "Official guide",
+      "cost": "Free reading; Community Cloud availability and quotas apply",
+      "caveat": "Account required; avoid secrets in source",
+      "checked": "2026-12-30",
+      "verification": "Official page reachable",
+      "domain": "docs.streamlit.io"
+    },
+    "ai6_streamlit-secrets": {
+      "name": "Streamlit",
+      "title": "Secrets management",
+      "url": "https://docs.streamlit.io/develop/concepts/connections/secrets-management",
+      "type": "Official guide",
+      "cost": "Free reading; infrastructure costs vary",
+      "caveat": "Use placeholders; never commit secrets",
+      "checked": "2026-12-30",
+      "verification": "Official page reachable",
+      "domain": "docs.streamlit.io"
+    },
+    "ai6_appsmith-source": {
+      "name": "Appsmith",
+      "title": "Community Edition source and self-hosting instructions",
+      "url": "https://github.com/appsmithorg/appsmith",
+      "type": "Open-source project",
+      "cost": "Free public repository; self-hosting costs may apply",
+      "caveat": "Review license, dependencies and setup requirements",
+      "checked": "2026-12-30",
+      "verification": "Official page reachable",
+      "domain": "github.com"
+    },
+    "ai6_appsmith-intro": {
+      "name": "Appsmith",
+      "title": "Introduction — self-hosting and Community Edition",
+      "url": "https://docs.appsmith.com/",
+      "type": "Official guide",
+      "cost": "Free reading; Community Edition self-hosting option",
+      "caveat": "Hosted collaboration may cost; inspect current account limits",
+      "checked": "2026-12-30",
+      "verification": "Official page reachable",
+      "domain": "docs.appsmith.com"
+    },
+    "ai6_n8n-intake-template": {
+      "name": "n8n Template Library",
+      "title": "Collect duplicate-safe client intake with forms and Google Sheets",
+      "url": "https://n8n.io/workflows/19103-collect-duplicate-safe-client-intake-with-forms-and-google-sheets/",
+      "type": "Free workflow template",
+      "cost": "Publisher marks Use for free; n8n runtime and Google account requirements apply",
+      "caveat": "Review all nodes before import; use a fictional form and test sheet, not real customer data",
+      "checked": "2026-12-30",
+      "verification": "Creator listing located",
+      "domain": "n8n.io"
+    },
+    "ai6_appsmith-price": {
+      "name": "Appsmith",
+      "title": "Free Community and paid plan comparison",
+      "url": "https://www.appsmith.com/pricing",
+      "type": "Official plan guide",
+      "cost": "Free reading; $0 Appsmith plan listed; plan limits apply",
+      "caveat": "Verify current terms, hosting and access control requirements",
+      "checked": "2026-12-30",
+      "verification": "Official source located",
+      "domain": "www.appsmith.com"
+    },
+    "ai6_mit-start": {
+      "name": "MIT App Inventor",
+      "title": "Get Started — free beginner starter apps",
+      "url": "https://www.appinventor.mit.edu/get-started",
+      "type": "Free working starter app tutorials",
+      "cost": "Free editor and starter lessons; account/device conditions apply",
+      "caveat": "Each starter has its own steps; use a computer web browser or compatible test device",
+      "checked": "2026-12-30",
+      "verification": "Official source located",
+      "domain": "www.appinventor.mit.edu"
+    }
+  },
+  "goals": [
+    {
+      "id": "ai6-literacy",
+      "label": "Learn what AI can actually do",
+      "detail": "Understand models, training, prediction, generation and common failure modes without paying.",
+      "group": "AI foundations",
+      "keywords": [
+        "learn AI",
+        "AI from scratch",
+        "understand artificial intelligence",
+        "AI basics",
+        "generative AI",
+        "machine learning beginner"
+      ],
+      "question": "What would you like to understand first?",
+      "choices": [
+        {
+          "id": "concepts",
+          "label": "Understand AI without coding",
+          "detail": "Learn concepts and everyday limitations.",
+          "why": "You can recognize useful AI tasks and spot misleading claims before learning programming.",
+          "items": [
+            {
+              "id": "ai6_elements",
+              "action": "Work through introduction to AI exercises."
+            },
+            {
+              "id": "ai6_ms-genai",
+              "action": "Complete the generative AI concepts module."
+            }
+          ],
+          "steps": [
+            "Write down one task where AI might help and one where a factual error would matter.",
+            "Explain the difference between predicting, generating and retrieving information using your own examples.",
+            "Answer the module knowledge check without copying its answer."
+          ]
+        },
+        {
+          "id": "technical",
+          "label": "Learn machine learning foundations",
+          "detail": "Understand how models learn from training examples.",
+          "why": "A technical foundation helps you read model descriptions and debug the input/output assumptions.",
+          "items": [
+            {
+              "id": "ai6_google-intro",
+              "action": "Study labels, features and supervised learning."
+            },
+            {
+              "id": "ai6_google-llm",
+              "action": "Read how text tokens and language model predictions work."
+            }
+          ],
+          "steps": [
+            "Compare a labeled classification example with next-token prediction.",
+            "Write five sample inputs and what a correct output should look like.",
+            "Explain one way training data can bias a prediction."
+          ]
+        }
+      ]
+    },
+    {
+      "id": "ai6-prompt-work",
+      "label": "Write better prompts for real work",
+      "detail": "Turn vague requests into repeatable instructions, review criteria and reliable outputs.",
+      "group": "AI foundations",
+      "keywords": [
+        "prompt engineering",
+        "better prompts",
+        "chatgpt writing",
+        "ai writing",
+        "research with ai",
+        "structured prompt"
+      ],
+      "question": "What is the actual work?",
+      "choices": [
+        {
+          "id": "writing",
+          "label": "Draft emails, briefs or summaries",
+          "detail": "Build a reusable prompt with audience, intent and constraints.",
+          "why": "You receive a more predictable first draft and preserve your own voice through review.",
+          "items": [
+            {
+              "id": "ai6_openai-chatgpt-writing",
+              "action": "Use examples for precise asks and iterative revisions."
+            },
+            {
+              "id": "ai6_anthropic-prompt",
+              "action": "Read the clear-and-direct prompt guidance."
+            }
+          ],
+          "steps": [
+            "Choose a non-sensitive sample brief or email.",
+            "Write audience, goal, required facts, tone and maximum length as separate instructions.",
+            "Run the prompt twice; compare missing facts and edit the prompt, not just the generated output."
+          ]
+        },
+        {
+          "id": "research",
+          "label": "Extract or analyze reference material",
+          "detail": "Ground outputs in supplied snippets or public sources.",
+          "why": "A bounded extraction task is easier to verify than an open-ended request.",
+          "items": [
+            {
+              "id": "ai6_google-prompt",
+              "action": "Read context and structured prompt examples."
+            },
+            {
+              "id": "ai6_openai-prompt",
+              "action": "Study examples, delimiters and output formats."
+            },
+            {
+              "id": "ai6_notebooklm",
+              "action": "Read onboarding/help to learn source-based notebook features."
+            }
+          ],
+          "steps": [
+            "Choose a short public document and ask for three specific fields.",
+            "Require quoted evidence or a source section for every field; instruct the model to say unknown when absent.",
+            "Compare each claim with the document; correct omissions manually."
+          ]
+        }
+      ]
+    },
+    {
+      "id": "ai6-no-code-app",
+      "label": "Build a useful app with little or no code",
+      "detail": "Prototype a real workflow such as a tracker, intake form or simple mobile screen with dummy data.",
+      "group": "No-code and prototypes",
+      "keywords": [
+        "no code app",
+        "app without coding",
+        "build mobile app",
+        "appsmith",
+        "flutterflow",
+        "app inventor",
+        "low code dashboard"
+      ],
+      "question": "What sort of app will you make?",
+      "choices": [
+        {
+          "id": "mobile",
+          "label": "Mobile app or responsive UI",
+          "detail": "Use a visual builder and a device preview.",
+          "why": "Start with a visual screen and a single interaction before investing in a backend.",
+          "items": [
+            {
+              "id": "ai6_flutterflow-quick",
+              "action": "Follow the actual starter quantity-selector project."
+            },
+            {
+              "id": "ai6_mit-hello",
+              "action": "Try the Hello Purr starter and test it on a supported device."
+            },
+            {
+              "id": "ai6_mit-start",
+              "action": "Open the working Hello Codi starter if you need a newer beginner example."
+            },
+            {
+              "id": "ai6_flutterflow-plan",
+              "action": "Review free plan limits and export restrictions."
+            }
+          ],
+          "steps": [
+            "Sketch one screen and one action such as adding a task.",
+            "Open the visual starter and replace its sample label/data with fictional content.",
+            "Confirm the screen fits a small device and the interaction changes state."
+          ]
+        },
+        {
+          "id": "internal",
+          "label": "Internal tool or database dashboard",
+          "detail": "Use sample data to build a table and a filter.",
+          "why": "Internal tools are a good low-code path when the primary need is managing records, not bespoke graphics.",
+          "items": [
+            {
+              "id": "ai6_appsmith-first",
+              "action": "Build the sample table app with sample database records."
+            },
+            {
+              "id": "ai6_appsmith-template",
+              "action": "Inspect the concrete inventory template and its sample table interactions."
+            },
+            {
+              "id": "ai6_appsmith-source",
+              "action": "Review Community Edition source and setup requirements."
+            }
+          ],
+          "steps": [
+            "Sketch fields for a fictional customer tracker with five invented records.",
+            "Build a table plus a filter or status selector.",
+            "Test filtering, empty state and one malformed input; do not connect a real database."
+          ]
+        }
+      ]
+    },
+    {
+      "id": "ai6-office-automation",
+      "label": "Automate repetitive office tasks",
+      "detail": "Reduce repeated spreadsheet formatting, file organization and routine processing with reversible tests.",
+      "group": "Workflow automation",
+      "keywords": [
+        "office automation",
+        "excel repetitive",
+        "google sheets automation",
+        "rename files",
+        "power automate",
+        "automate personal tasks",
+        "spreadsheet macro"
+      ],
+      "question": "What environment do you already use?",
+      "choices": [
+        {
+          "id": "windows",
+          "label": "Windows desktop files and apps",
+          "detail": "Record a controlled desktop action on sample files.",
+          "why": "Desktop flows are suitable for repeated local GUI steps, not every cloud integration.",
+          "items": [
+            {
+              "id": "ai6_power-msa",
+              "action": "Follow the Microsoft account desktop starter."
+            },
+            {
+              "id": "ai6_power-flow",
+              "action": "Use a flow example, then inspect each recorded action."
+            }
+          ],
+          "steps": [
+            "Make copies of five fictional sample files in a separate folder.",
+            "Record or configure one repeatable transformation without deleting or moving originals.",
+            "Run on test copies; compare output and stop on a deliberately unexpected filename."
+          ]
+        },
+        {
+          "id": "sheets",
+          "label": "Google Sheets and lightweight data entry",
+          "detail": "Start with a macro, then decide if a script is needed.",
+          "why": "Spreadsheet-native automation avoids moving data to a new service when the task is already in Sheets.",
+          "items": [
+            {
+              "id": "ai6_apps-macro",
+              "action": "Record a simple formatting or sorting macro on a copied sheet."
+            },
+            {
+              "id": "ai6_apps-script",
+              "action": "Read when scripting is needed."
+            },
+            {
+              "id": "ai6_apps-quota",
+              "action": "Review service quotas before frequent execution."
+            }
+          ],
+          "steps": [
+            "Create a copied sheet with five invented rows and expected sorted output.",
+            "Record a formatting or sort macro; use only the copy.",
+            "Rerun after adding a new row; check whether the macro handles it."
+          ]
+        }
+      ]
+    },
+    {
+      "id": "ai6-small-business-workflow",
+      "label": "Automate a small business intake or follow-up",
+      "detail": "Capture a request, classify it and prepare a human-ready response without spamming customers.",
+      "group": "Workflow automation",
+      "keywords": [
+        "small business automation",
+        "client intake",
+        "form to spreadsheet",
+        "CRM automation",
+        "n8n workflow",
+        "follow ups",
+        "lead intake"
+      ],
+      "question": "Where does the workflow start?",
+      "choices": [
+        {
+          "id": "form",
+          "label": "Simple form and response sheet",
+          "detail": "Build structured intake before adding AI.",
+          "why": "A form plus a response sheet provides traceable, understandable inputs with minimal setup.",
+          "items": [
+            {
+              "id": "ai6_google-forms",
+              "action": "Create a sample intake form."
+            },
+            {
+              "id": "ai6_google-responses",
+              "action": "View responses and manage access."
+            }
+          ],
+          "steps": [
+            "Create an intake form requesting only three necessary fictional fields.",
+            "Submit three dummy responses and check validation.",
+            "Write a manual routing rule for each request category before connecting automation."
+          ]
+        },
+        {
+          "id": "n8n",
+          "label": "Visual workflow with routing rules",
+          "detail": "Use a manual/self-hosted sandbox before a real endpoint.",
+          "why": "Node-based routing is useful when multiple actions need to run in order.",
+          "items": [
+            {
+              "id": "ai6_n8n-quick",
+              "action": "Build the first manual example workflow."
+            },
+            {
+              "id": "ai6_n8n-form",
+              "action": "Create a test form trigger."
+            },
+            {
+              "id": "ai6_n8n-intake-template",
+              "action": "Inspect the free client intake template and adapt only with fictional data."
+            },
+            {
+              "id": "ai6_n8n-if",
+              "action": "Route test requests by condition."
+            }
+          ],
+          "steps": [
+            "Create a manual workflow and dummy request object.",
+            "Branch by request type; produce a draft task, not a sent email.",
+            "Run three representative cases and one invalid input."
+          ]
+        }
+      ]
+    },
+    {
+      "id": "ai6-dev-ci",
+      "label": "Set up automated tests for a software project",
+      "detail": "Catch broken changes before merging or deploying; build a tiny reproducible CI workflow.",
+      "group": "Developer automation",
+      "keywords": [
+        "github actions",
+        "ci cd",
+        "automated tests",
+        "continuous integration",
+        "test javascript",
+        "test python",
+        "developer automation"
+      ],
+      "question": "What is the project language?",
+      "choices": [
+        {
+          "id": "js",
+          "label": "JavaScript or Node project",
+          "detail": "Run npm tests on changes.",
+          "why": "A defined test command and CI workflow can expose failures early without manual repetition.",
+          "items": [
+            {
+              "id": "ai6_github-quick",
+              "action": "Use the smallest GitHub Actions quickstart; inspect each step."
+            },
+            {
+              "id": "ai6_github-node",
+              "action": "Adapt the Node workflow to a test repository."
+            }
+          ],
+          "steps": [
+            "Create a small function with a passing test and a failing test case.",
+            "Run tests locally; install dependencies using a lockfile.",
+            "Adapt the sample workflow to your default branch/PR and verify a red failure then a green result."
+          ]
+        },
+        {
+          "id": "python",
+          "label": "Python project",
+          "detail": "Run pytest and capture test results.",
+          "why": "Local reproducible tests make the CI runner predictable and easier to debug.",
+          "items": [
+            {
+              "id": "ai6_pytest",
+              "action": "Create a small pytest test file."
+            },
+            {
+              "id": "ai6_github-python",
+              "action": "Adapt the official Python test workflow."
+            }
+          ],
+          "steps": [
+            "Create a venv and a tiny deterministic Python function.",
+            "Write two expected-output tests and one edge case.",
+            "Create a CI workflow with a pinned supported Python version and run the same test command."
+          ]
+        }
+      ]
+    },
+    {
+      "id": "ai6-local-models",
+      "label": "Run an AI model locally",
+      "detail": "Evaluate a small model on your own machine before sending data to a hosted provider.",
+      "group": "Open models",
+      "keywords": [
+        "ollama",
+        "local llm",
+        "run AI offline",
+        "lm studio",
+        "llama cpp",
+        "open source ai model",
+        "low ram ai"
+      ],
+      "question": "What setup are you comfortable with?",
+      "choices": [
+        {
+          "id": "gui",
+          "label": "Desktop GUI and simple experiments",
+          "detail": "Use an offline-capable desktop model runner.",
+          "why": "A GUI makes it easier to test a small compatible model without writing code.",
+          "items": [
+            {
+              "id": "ai6_lmstudio-hardware",
+              "action": "Review system and memory requirements first."
+            },
+            {
+              "id": "ai6_lmstudio-local",
+              "action": "Read offline usage behavior."
+            },
+            {
+              "id": "ai6_hf-model-cards",
+              "action": "Inspect the chosen model card and limitations."
+            }
+          ],
+          "steps": [
+            "Check your OS, available memory and disk space.",
+            "Select a small appropriately licensed quantized model; check stated requirements.",
+            "Test three harmless prompts while offline after the required model download; record speed and memory."
+          ]
+        },
+        {
+          "id": "cli",
+          "label": "Terminal-based local runtime",
+          "detail": "Run a tiny model via a command-line tool.",
+          "why": "A terminal runner provides a repeatable local experiment; it can later connect to your own application.",
+          "items": [
+            {
+              "id": "ai6_ollama-quick",
+              "action": "Follow the official local quickstart."
+            },
+            {
+              "id": "ai6_ollama-models",
+              "action": "Pick a compatible small model and inspect its stated license."
+            },
+            {
+              "id": "ai6_ollama-faq",
+              "action": "Review storage, hardware and network behavior."
+            }
+          ],
+          "steps": [
+            "Check system resources and the model file size.",
+            "Run the smallest suitable model locally using a public prompt.",
+            "Compare response latency and output quality on three tests; do not expose a local inference port publicly."
+          ]
+        }
+      ]
+    },
+    {
+      "id": "ai6-rag",
+      "label": "Build an AI assistant grounded in your documents",
+      "detail": "Make a tiny retrieval demo that cites a small set of public text passages rather than guessing.",
+      "group": "Open models",
+      "keywords": [
+        "RAG",
+        "retrieval augmented generation",
+        "document chatbot",
+        "answer from pdf",
+        "search own documents",
+        "vector database",
+        "semantic search"
+      ],
+      "question": "What problem are you solving?",
+      "choices": [
+        {
+          "id": "search",
+          "label": "Find relevant passages without an AI API",
+          "detail": "Start with deterministic keyword retrieval and compare semantic search.",
+          "why": "A retrieval-only baseline shows whether the right evidence is available before adding generation.",
+          "items": [
+            {
+              "id": "ai6_sqlite-fts",
+              "action": "Study FTS5 keyword ranking and query syntax."
+            },
+            {
+              "id": "ai6_st-retrieval",
+              "action": "Compare semantic search on a small public corpus."
+            }
+          ],
+          "steps": [
+            "Collect ten short public-domain text passages with unique source IDs.",
+            "Create a keyword search with expected top results on five test queries.",
+            "Test semantic retrieval on the same cases and compare missing or irrelevant passages."
+          ]
+        },
+        {
+          "id": "qa",
+          "label": "Answer with cited passages",
+          "detail": "Retrieve evidence first, then generate a limited answer.",
+          "why": "A constrained answer pipeline is easier to measure and safer than giving a model full access to arbitrary files.",
+          "items": [
+            {
+              "id": "ai6_chroma-start",
+              "action": "Create a local collection of invented text."
+            },
+            {
+              "id": "ai6_llamaindex-start",
+              "action": "Review starter retrieval/answer pattern and default provider costs."
+            },
+            {
+              "id": "ai6_langchain-rag",
+              "action": "Read the retrieval tutorial and citation approach."
+            }
+          ],
+          "steps": [
+            "Use a tiny non-sensitive corpus and store stable source IDs.",
+            "Retrieve the top passages and ask for a short answer citing only those IDs.",
+            "Add one question absent from the corpus; verify that unsupported answers are rejected or marked unknown."
+          ]
+        }
+      ]
+    },
+    {
+      "id": "ai6-dataset",
+      "label": "Create a useful AI dataset on Hugging Face",
+      "detail": "Make an original structured dataset with provenance, clean train/test splits and an honest dataset card.",
+      "group": "Open models",
+      "keywords": [
+        "hugging face dataset",
+        "create dataset",
+        "dataset card",
+        "training data",
+        "benchmark dataset",
+        "dataset csv",
+        "AI data labeling"
+      ],
+      "question": "What data are you starting from?",
+      "choices": [
+        {
+          "id": "table",
+          "label": "CSV/JSON examples",
+          "detail": "Create small labeled examples with explicit fields.",
+          "why": "Structured data is straightforward to inspect and validate before publication.",
+          "items": [
+            {
+              "id": "ai6_hf-dataset-start",
+              "action": "Load a small sample dataset."
+            },
+            {
+              "id": "ai6_hf-load",
+              "action": "Use the tabular file loading examples."
+            },
+            {
+              "id": "ai6_hf-process",
+              "action": "Review map/filter and split operations."
+            }
+          ],
+          "steps": [
+            "Define a schema with stable IDs, input, expected output and source/license.",
+            "Collect 20 original or clearly licensed cases; reject malformed or duplicate rows.",
+            "Create development/test splits without sharing personal information."
+          ]
+        },
+        {
+          "id": "benchmark",
+          "label": "Evaluation challenge or benchmark",
+          "detail": "Design a repeatable held-out test set and evidence trail.",
+          "why": "An evaluation resource needs reproducibility and difficulty diversity rather than a very large duplicate training set.",
+          "items": [
+            {
+              "id": "ai6_hf-dataset-card",
+              "action": "Review dataset card fields and limitations."
+            },
+            {
+              "id": "ai6_sklearn-split",
+              "action": "Review splitting and avoiding direct train/test overlap."
+            },
+            {
+              "id": "ai6_hf-dataset-start",
+              "action": "Load the examples and inspect field types."
+            }
+          ],
+          "steps": [
+            "Define one measurable model failure mode and expected answer format.",
+            "Write 15 independently verified held-out cases and mark uncertain evidence separately.",
+            "Check leakage, duplicates and label consistency; retain reproducible source records."
+          ]
+        }
+      ]
+    },
+    {
+      "id": "ai6-evaluation",
+      "label": "Evaluate AI output instead of guessing",
+      "detail": "Turn model quality into repeatable test cases and interpretable metrics.",
+      "group": "Open models",
+      "keywords": [
+        "model evaluation",
+        "benchmark AI",
+        "prompt eval",
+        "AI test",
+        "hallucination evaluation",
+        "model accuracy",
+        "llm evaluation"
+      ],
+      "question": "What is being evaluated?",
+      "choices": [
+        {
+          "id": "classification",
+          "label": "Labels or structured outputs",
+          "detail": "Measure exact matches and errors on held-out examples.",
+          "why": "Classification results are easier to compare objectively than impressionistic ratings.",
+          "items": [
+            {
+              "id": "ai6_sklearn-metrics",
+              "action": "Read accuracy, precision, recall and F1 definitions."
+            },
+            {
+              "id": "ai6_hf-eval",
+              "action": "Review metric computation in the Evaluate quick tour."
+            },
+            {
+              "id": "ai6_sklearn-split",
+              "action": "Review separating test from development data."
+            }
+          ],
+          "steps": [
+            "Write 20 labeled cases with a consistent answer schema.",
+            "Set aside a held-out evaluation set and test exact match.",
+            "Compare two candidate systems on the same cases; inspect every error and class imbalance."
+          ]
+        },
+        {
+          "id": "generation",
+          "label": "Summaries, answers and assistant behavior",
+          "detail": "Combine strict checks with human review.",
+          "why": "Generated output is not always exactly matched; combine verifiable conditions with a written rubric.",
+          "items": [
+            {
+              "id": "ai6_openai-evals",
+              "action": "Read evaluation design and representative-case principles."
+            },
+            {
+              "id": "ai6_promptfoo-start",
+              "action": "Set up a local configuration with a mock/test provider."
+            },
+            {
+              "id": "ai6_promptfoo-assert",
+              "action": "Use exact/contains/JSON schema assertions where appropriate."
+            }
+          ],
+          "steps": [
+            "Define three criteria: factual correctness, required content and unsupported claims.",
+            "Create ten example inputs with reference facts and expected forbidden failures.",
+            "Compare outputs under the same rubric; record disagreement and unresolved factual checks."
+          ]
+        }
+      ]
+    },
+    {
+      "id": "ai6-agents",
+      "label": "Build a constrained AI assistant with tools",
+      "detail": "Prototype an assistant that can select a read-only tool and ask before an action, using fictional data.",
+      "group": "Agents and safe deployment",
+      "keywords": [
+        "AI agent",
+        "tool calling",
+        "agent sdk",
+        "smolagents",
+        "autonomous AI",
+        "assistant with tools",
+        "safe agents"
+      ],
+      "question": "How much autonomy do you need?",
+      "choices": [
+        {
+          "id": "router",
+          "label": "Route requests to read-only tools",
+          "detail": "Begin with one bounded tool that queries toy data.",
+          "why": "A narrow tool makes the agent behavior observable and reduces permission/cost risks.",
+          "items": [
+            {
+              "id": "ai6_openai-tools",
+              "action": "Read tool schema and execution interface."
+            },
+            {
+              "id": "ai6_hf-smolagents",
+              "action": "Read good-agent design and tool descriptions."
+            }
+          ],
+          "steps": [
+            "Define a read-only fictional lookup tool with a small input schema.",
+            "Test normal, missing and invalid inputs without an external connector.",
+            "Require a clear error or clarification instead of another tool call when lookup fails."
+          ]
+        },
+        {
+          "id": "approval",
+          "label": "Propose a change for approval",
+          "detail": "Let a model draft a proposed action; keep execution manual.",
+          "why": "Human review is the safer default for any change with financial, privacy or external consequences.",
+          "items": [
+            {
+              "id": "ai6_openai-agent",
+              "action": "Inspect the agent SDK quickstart; use mock tools first."
+            },
+            {
+              "id": "ai6_owasp-agency",
+              "action": "Read excessive agency risks."
+            },
+            {
+              "id": "ai6_owasp-prompt",
+              "action": "Review defensive untrusted-input handling."
+            }
+          ],
+          "steps": [
+            "Define a mock state change and a no-op tool that only shows the proposed change.",
+            "Reject any tool invocation that exceeds its allowed scope.",
+            "Test approval vs denial; confirm no change occurs when approval is absent."
+          ]
+        }
+      ]
+    },
+    {
+      "id": "ai6-privacy-ai",
+      "label": "Use AI privately and responsibly at work",
+      "detail": "Decide what information may be put into an AI service and test a redacted, reviewable workflow.",
+      "group": "Agents and safe deployment",
+      "keywords": [
+        "AI privacy",
+        "company data AI",
+        "confidential info AI",
+        "enterprise prompts",
+        "data controls",
+        "responsible AI"
+      ],
+      "question": "What are you trying to protect?",
+      "choices": [
+        {
+          "id": "personal",
+          "label": "Personal documents and messages",
+          "detail": "Keep sensitive values out of prompts until terms are understood.",
+          "why": "Using redacted or fictional text first helps establish whether AI is useful without risking original data.",
+          "items": [
+            {
+              "id": "ai6_openai-data",
+              "action": "Review current account data controls."
+            },
+            {
+              "id": "ai6_lmstudio-local",
+              "action": "Learn local/offline usage options and setup requirements."
+            },
+            {
+              "id": "ai6_owasp-disclosure",
+              "action": "Read sensitive information disclosure risks."
+            }
+          ],
+          "steps": [
+            "Inventory which fields are necessary to the actual task.",
+            "Replace identifying details with fictional values in a copy.",
+            "Test with fictional text; review outputs for unsupported claims or accidental disclosure."
+          ]
+        },
+        {
+          "id": "workplace",
+          "label": "Client and company information",
+          "detail": "Work within established data classification and approval policy.",
+          "why": "A team needs agreement on allowed services, data categories, and review before using AI for confidential work.",
+          "items": [
+            {
+              "id": "ai6_openai-enterprise",
+              "action": "Read business/enterprise privacy terms; compare with actual account terms."
+            },
+            {
+              "id": "ai6_nist-genai",
+              "action": "Read the risk management profile for generative AI."
+            }
+          ],
+          "steps": [
+            "Ask the authorized data owner what services and data categories are approved.",
+            "Create a policy-safe test set with synthetic examples.",
+            "Document who reviews output and where prompts, responses and logs may be stored."
+          ]
+        }
+      ],
+      "notice": "General privacy and risk-management education, not individual legal advice. Follow organizational policy and obtain permission before uploading confidential information."
+    },
+    {
+      "id": "ai6-demo",
+      "label": "Share a small AI demo or tool responsibly",
+      "detail": "Make a minimal public-ready interface backed by permitted data, with privacy and cost limits.",
+      "group": "Agents and safe deployment",
+      "keywords": [
+        "AI demo",
+        "hugging face spaces",
+        "gradio",
+        "streamlit",
+        "deploy AI app",
+        "show AI model",
+        "portfolio AI demo"
+      ],
+      "question": "Which interface is best for the project?",
+      "choices": [
+        {
+          "id": "gradio",
+          "label": "Simple model input and output",
+          "detail": "Build a tiny form around a deterministic local function first.",
+          "why": "Gradio works well for showcasing one model function or structured prediction.",
+          "items": [
+            {
+              "id": "ai6_gradio-start",
+              "action": "Build the official sample interface locally."
+            },
+            {
+              "id": "ai6_gradio-interface",
+              "action": "Read input/output component configuration."
+            },
+            {
+              "id": "ai6_hf-gradio",
+              "action": "Read how Gradio integrates with Spaces."
+            }
+          ],
+          "steps": [
+            "Create a deterministic echo or classification function using harmless inputs.",
+            "Build an interface with explicit input constraints and sample expected outputs.",
+            "Test on three cases locally; display limitations and disable unnecessary data logging."
+          ]
+        },
+        {
+          "id": "streamlit",
+          "label": "Data-oriented tool or tutorial",
+          "detail": "Build a small interface that reads local sample data and shows useful results.",
+          "why": "Streamlit is suited to interactive educational dashboards and data exploration.",
+          "items": [
+            {
+              "id": "ai6_streamlit-first",
+              "action": "Follow the first app tutorial."
+            },
+            {
+              "id": "ai6_streamlit-secrets",
+              "action": "Read secrets handling before adding services."
+            },
+            {
+              "id": "ai6_streamlit-deploy",
+              "action": "Review community hosting procedure and limits."
+            }
+          ],
+          "steps": [
+            "Create a small invented table and a filter with expected output.",
+            "Add a specific explanation of the tool result rather than model marketing claims.",
+            "Test edge inputs and display a clear privacy notice."
+          ]
+        }
+      ]
+    }
+  ],
+  "blueprints": {
+    "ai6-literacy": {
+      "learn": [
+        {
+          "id": "ai6_elements",
+          "action": "Start the first chapter to define AI."
+        },
+        {
+          "id": "ai6_hf-llm",
+          "action": "Read chapter 1 on the task and limitations of language models."
+        }
+      ],
+      "outcome": "A one-page AI cheat sheet with tasks, limits, and failure examples.",
+      "question": "Which practical exercise do you want?",
+      "options": [
+        {
+          "id": "failures",
+          "label": "Spot confident wrong answers",
+          "detail": "Use evidence to detect hallucinated claims.",
+          "items": [
+            {
+              "id": "ai6_google-llm",
+              "action": "Review the model limitations and language-model concepts."
+            },
+            {
+              "id": "ai6_google-fairness",
+              "action": "Review examples of unfair or uneven model behavior."
+            }
+          ],
+          "steps": [
+            "Ask a model a question with a known answer and a deliberately unanswerable question.",
+            "Check the answers against reliable source pages; mark unsupported claims.",
+            "Add a rule: say when you cannot verify instead of inventing facts."
+          ]
+        },
+        {
+          "id": "learning",
+          "label": "Build a learning plan",
+          "detail": "Progress from AI concepts to practical small experiments.",
+          "items": [
+            {
+              "id": "ai6_ms-genai",
+              "action": "Finish the concept module then revisit the knowledge check."
+            },
+            {
+              "id": "ai6_hf-llm",
+              "action": "Pick a relevant next course chapter and note technical prerequisites."
+            }
+          ],
+          "steps": [
+            "Choose two topics for the week, such as tokens and training examples.",
+            "Create a ten-minute daily practice with one example per session.",
+            "At the end explain one topic to someone else without reading notes."
+          ]
+        }
+      ],
+      "compare": {
+        "concepts": {
+          "best": "Nontechnical readers",
+          "tradeoff": "Less detail about model building and evaluation.",
+          "access": "Free public courses."
+        },
+        "technical": {
+          "best": "People planning to build AI apps",
+          "tradeoff": "Some later exercises need Python.",
+          "access": "Free lessons; no API required for theory."
+        }
+      }
+    },
+    "ai6-prompt-work": {
+      "learn": [
+        {
+          "id": "ai6_openai-chatgpt-writing",
+          "action": "Review the five prompt-writing best-practice ideas."
+        },
+        {
+          "id": "ai6_google-prompt",
+          "action": "Look at one concrete few-shot pattern."
+        }
+      ],
+      "outcome": "A tested, reusable prompt and a five-case manual evaluation sheet.",
+      "question": "What needs improvement?",
+      "options": [
+        {
+          "id": "repeat",
+          "label": "Turn it into a repeatable template",
+          "detail": "Create input fields and examples.",
+          "items": [
+            {
+              "id": "ai6_anthropic-prompt",
+              "action": "Use clear role, examples and output requirements."
+            },
+            {
+              "id": "ai6_openai-prompt",
+              "action": "Read examples on context and output constraints."
+            }
+          ],
+          "steps": [
+            "Replace your example data with named placeholders.",
+            "Define acceptable outputs, forbidden assumptions and one example.",
+            "Use five inputs including missing information; refine only when a test reveals a failure."
+          ]
+        },
+        {
+          "id": "verify",
+          "label": "Verify claims and protect sensitive data",
+          "detail": "Measure errors before using AI at work.",
+          "items": [
+            {
+              "id": "ai6_openai-data",
+              "action": "Check data-control documentation for your account type."
+            },
+            {
+              "id": "ai6_owasp-disclosure",
+              "action": "Review disclosure risks in model-enabled applications."
+            }
+          ],
+          "steps": [
+            "Use public or fictional data until the task is approved for real inputs.",
+            "List three factual or confidentiality failures that would make the draft unusable.",
+            "Have a person verify factual claims and redact unnecessary information before any sharing."
+          ]
+        }
+      ],
+      "compare": {
+        "writing": {
+          "best": "Repeated drafts and formats",
+          "tradeoff": "Can still sound generic or invent missing details.",
+          "access": "Existing chat interface or free reading; no API required."
+        },
+        "research": {
+          "best": "Extraction, comparison and summaries",
+          "tradeoff": "Source links and quotations still need verification.",
+          "access": "Public material and existing chatbot; account limits vary."
+        }
+      }
+    },
+    "ai6-no-code-app": {
+      "learn": [
+        {
+          "id": "ai6_flutterflow-quick",
+          "action": "Inspect the screen, state and test-mode steps."
+        },
+        {
+          "id": "ai6_appsmith-first",
+          "action": "Review the sample datasource and widget flow."
+        }
+      ],
+      "outcome": "A functioning single-feature prototype with dummy data and a short test checklist.",
+      "question": "Where do you need support next?",
+      "options": [
+        {
+          "id": "templates",
+          "label": "Choose starter project and modify safely",
+          "detail": "Reuse a working example instead of beginning with a blank app.",
+          "items": [
+            {
+              "id": "ai6_mit-tutorials",
+              "action": "Select a tutorial with the required interaction."
+            },
+            {
+              "id": "ai6_flutterflow-quick",
+              "action": "Follow the provided starter and check responsive preview."
+            },
+            {
+              "id": "ai6_appsmith-template",
+              "action": "Open the inventory management starter and compare its table and filter with your project."
+            }
+          ],
+          "steps": [
+            "Pick one starter with the same interaction as your own idea, not just pretty screens.",
+            "List which fields and actions to change.",
+            "Replace all sample content with dummy inputs and document the two tested interactions."
+          ]
+        },
+        {
+          "id": "deploy",
+          "label": "Decide whether to share or host",
+          "detail": "Understand what is and is not free before publishing.",
+          "items": [
+            {
+              "id": "ai6_flutterflow-plan",
+              "action": "Check project count, hosting and code-export limits."
+            },
+            {
+              "id": "ai6_appsmith-intro",
+              "action": "Read the Community Edition and self-hosting introduction."
+            },
+            {
+              "id": "ai6_appsmith-price",
+              "action": "Inspect the free plan and restrictions before hosting."
+            },
+            {
+              "id": "ai6_appsmith-source",
+              "action": "Review repository and license requirements."
+            },
+            {
+              "id": "ai6_streamlit-first",
+              "action": "Compare a small Python alternative if visual tools are too restrictive."
+            }
+          ],
+          "steps": [
+            "List device, hosting, export and account requirements separately.",
+            "Keep the prototype private while testing; avoid handing out personal data or credentials.",
+            "Document the lowest-cost legitimate next step and unresolved constraints."
+          ]
+        }
+      ],
+      "compare": {
+        "mobile": {
+          "best": "Mobile forms and consumer app mockups",
+          "tradeoff": "Free tier project slots/export and app store fees may restrict publishing.",
+          "access": "Visual builder accounts or MIT App Inventor; verify free feature limits."
+        },
+        "internal": {
+          "best": "Record trackers and internal dashboards",
+          "tradeoff": "Self-hosting or cloud collaboration adds setup.",
+          "access": "Appsmith Community Edition; compute/service costs separate."
+        }
+      }
+    },
+    "ai6-office-automation": {
+      "learn": [
+        {
+          "id": "ai6_power-flow",
+          "action": "Understand desktop flow action order."
+        },
+        {
+          "id": "ai6_apps-macro",
+          "action": "Understand record/run and relative vs absolute ranges."
+        }
+      ],
+      "outcome": "One reversible automation with a before/after example and safe failure behavior.",
+      "question": "What is the next practical upgrade?",
+      "options": [
+        {
+          "id": "reuse",
+          "label": "Make the task reusable",
+          "detail": "Design clear input and output boundaries.",
+          "items": [
+            {
+              "id": "ai6_power-msa",
+              "action": "Inspect folder variable usage and test copies."
+            },
+            {
+              "id": "ai6_apps-script",
+              "action": "Read how the editor and functions behave."
+            }
+          ],
+          "steps": [
+            "Name input and output locations explicitly.",
+            "Require a pre-run confirmation for operations that modify files.",
+            "Record two successful tests and one skipped invalid input."
+          ]
+        },
+        {
+          "id": "limits",
+          "label": "Check frequency and account limits",
+          "detail": "Avoid surprising paid or blocked executions.",
+          "items": [
+            {
+              "id": "ai6_apps-quota",
+              "action": "Read quotas for the relevant service."
+            },
+            {
+              "id": "ai6_make-start",
+              "action": "Learn the distinction between scenario execution and operations."
+            },
+            {
+              "id": "ai6_power-flow",
+              "action": "Compare attended/desktop flow needs."
+            }
+          ],
+          "steps": [
+            "Estimate how many times you run the flow per week.",
+            "Compare expected usage with current account limits.",
+            "Set a manual fallback and document what the person must review."
+          ]
+        }
+      ],
+      "compare": {
+        "windows": {
+          "best": "Local file and desktop application tasks",
+          "tradeoff": "May break when a window layout changes; unattended automation can require premium licensing.",
+          "access": "Official free reading; Windows and licensing conditions apply."
+        },
+        "sheets": {
+          "best": "Tasks already in Google Sheets",
+          "tradeoff": "Macros may affect unexpected cells; scripts are quota-limited.",
+          "access": "Existing account, a test sheet, and free help."
+        }
+      }
+    },
+    "ai6-small-business-workflow": {
+      "learn": [
+        {
+          "id": "ai6_google-responses",
+          "action": "Inspect response and access management."
+        },
+        {
+          "id": "ai6_n8n-quick",
+          "action": "Learn how data moves through two example nodes."
+        }
+      ],
+      "outcome": "A sample request pipeline that classifies a request and creates a reviewable next action.",
+      "question": "How should it become more reliable?",
+      "options": [
+        {
+          "id": "failure",
+          "label": "Handle missing data and failures",
+          "detail": "Create a fallback when the pipeline is wrong.",
+          "items": [
+            {
+              "id": "ai6_n8n-errors",
+              "action": "Set up a test error branch."
+            },
+            {
+              "id": "ai6_n8n-if",
+              "action": "Use explicit conditions for required fields."
+            }
+          ],
+          "steps": [
+            "Simulate a missing field and a failed downstream step.",
+            "Send the failed record to a local review list without contacting customers.",
+            "Document what an operator does before replaying a failed item."
+          ]
+        },
+        {
+          "id": "hosting",
+          "label": "Choose safe deployment approach",
+          "detail": "Expose only what is necessary and test with authorization.",
+          "items": [
+            {
+              "id": "ai6_n8n-install",
+              "action": "Review local Docker requirements and license limitations."
+            },
+            {
+              "id": "ai6_n8n-webhook",
+              "action": "Study test vs production webhook and authentication considerations."
+            }
+          ],
+          "steps": [
+            "Keep all test inputs fictional and avoid production credentials.",
+            "Confirm endpoint authentication, input validation and secret storage before deployment.",
+            "Define who approves customer communication; do not send automatically by default."
+          ]
+        }
+      ],
+      "compare": {
+        "form": {
+          "best": "Simple intake and a clear review queue",
+          "tradeoff": "Limited routing and custom integration flexibility.",
+          "access": "Free help / existing Google account; check domain policy."
+        },
+        "n8n": {
+          "best": "Multiple steps and reusable conditional routing",
+          "tradeoff": "Self-hosting needs operations/security; hosted plans may charge.",
+          "access": "Free documentation and local sandbox; licensing varies."
+        }
+      }
+    },
+    "ai6-dev-ci": {
+      "learn": [
+        {
+          "id": "ai6_github-quick",
+          "action": "Read the starter workflow and events."
+        },
+        {
+          "id": "ai6_pytest",
+          "action": "Read a concrete failing test example to understand assertions."
+        }
+      ],
+      "outcome": "One test workflow with visible pass/fail evidence and a minimal local reproduction.",
+      "question": "What is the next improvement?",
+      "options": [
+        {
+          "id": "reports",
+          "label": "Keep readable failure evidence",
+          "detail": "Collect sanitized reports that explain what failed.",
+          "items": [
+            {
+              "id": "ai6_github-artifacts",
+              "action": "Read artifact upload/download guide."
+            },
+            {
+              "id": "ai6_pytest",
+              "action": "Generate understandable test failure messages locally."
+            }
+          ],
+          "steps": [
+            "Make a failure reproducible with a short input.",
+            "Add a human-readable report or test summary without uploading raw secrets.",
+            "Check storage/runner costs and clean up temporary artifacts."
+          ]
+        },
+        {
+          "id": "security",
+          "label": "Keep execution permissions constrained",
+          "detail": "Limit access to secrets and untrusted contributors.",
+          "items": [
+            {
+              "id": "ai6_github-sec",
+              "action": "Review least privilege and third-party action pinning."
+            },
+            {
+              "id": "ai6_github-quick",
+              "action": "Inspect workflow permissions and triggers."
+            }
+          ],
+          "steps": [
+            "Review what the workflow can read or write.",
+            "Keep fork/untrusted PR runs separate from secret-bearing jobs.",
+            "Use explicit minimum permissions and inspect dependencies before enabling release automation."
+          ]
+        }
+      ],
+      "compare": {
+        "js": {
+          "best": "Frontend or Node projects",
+          "tradeoff": "Dependency install and runner usage can cost.",
+          "access": "Local npm tests and free documentation; hosted plan limits apply."
+        },
+        "python": {
+          "best": "Scripts and Python packages",
+          "tradeoff": "Operating system/dependency differences can cause drift.",
+          "access": "Free pytest and docs; runner minutes may be limited."
+        }
+      }
+    },
+    "ai6-local-models": {
+      "learn": [
+        {
+          "id": "ai6_hf-model-cards",
+          "action": "Read what model cards should disclose."
+        },
+        {
+          "id": "ai6_hf-model-license",
+          "action": "Understand model-specific license restrictions."
+        }
+      ],
+      "outcome": "A short local-model test report with compatibility, speed and quality observations.",
+      "question": "Which practical extension matters?",
+      "options": [
+        {
+          "id": "efficient",
+          "label": "Evaluate hardware fit and smaller models",
+          "detail": "Decide if your machine can support the use case.",
+          "items": [
+            {
+              "id": "ai6_lmstudio-hardware",
+              "action": "Compare GPU/RAM requirements."
+            },
+            {
+              "id": "ai6_llamacpp",
+              "action": "Review supported quantization and runtime requirements."
+            },
+            {
+              "id": "ai6_ollama-models",
+              "action": "Look for small model variants and read their labels."
+            }
+          ],
+          "steps": [
+            "Measure loading time and peak memory rather than assuming compatibility.",
+            "Compare two small models on the same three public prompts.",
+            "Stop when hardware is unsuitable; document whether a free educational alternative is enough."
+          ]
+        },
+        {
+          "id": "licenses",
+          "label": "Understand model reuse and privacy",
+          "detail": "Know whether weights can be redistributed or used commercially.",
+          "items": [
+            {
+              "id": "ai6_hf-model-license",
+              "action": "Read the license field and linked license text."
+            },
+            {
+              "id": "ai6_ollama-faq",
+              "action": "Review runtime behavior and sharing concerns."
+            },
+            {
+              "id": "ai6_hf-model-cards",
+              "action": "Check use limitations and examples."
+            }
+          ],
+          "steps": [
+            "Record exact model identifier/version, license and intended use.",
+            "Distinguish local inference from apps that still make network calls.",
+            "Keep model download files and logs out of public projects until rights and privacy settings are checked."
+          ]
+        }
+      ],
+      "compare": {
+        "gui": {
+          "best": "Beginner local chat tests",
+          "tradeoff": "Hardware compatibility and download size can be limiting.",
+          "access": "Free reading; compatible computer and model-specific terms apply."
+        },
+        "cli": {
+          "best": "Repeatable local testing and developer workflows",
+          "tradeoff": "Requires terminal familiarity, disk space and local compute.",
+          "access": "Open/local tools and model-specific licenses."
+        }
+      }
+    },
+    "ai6-rag": {
+      "learn": [
+        {
+          "id": "ai6_st-quick",
+          "action": "Learn embeddings with simple sentences."
+        },
+        {
+          "id": "ai6_sqlite-fts",
+          "action": "Understand basic keyword search as a baseline."
+        }
+      ],
+      "outcome": "A five-question evidence-based search or Q&A demo and a retrieval accuracy sheet.",
+      "question": "What needs testing?",
+      "options": [
+        {
+          "id": "quality",
+          "label": "Measure relevance and citation correctness",
+          "detail": "Separate retrieval failures from generation failures.",
+          "items": [
+            {
+              "id": "ai6_st-retrieval",
+              "action": "Read semantic search examples."
+            },
+            {
+              "id": "ai6_sklearn-metrics",
+              "action": "Choose a suitable precision/recall or retrieval evaluation measure."
+            }
+          ],
+          "steps": [
+            "Label expected passages for five answerable and two unanswerable queries.",
+            "Record whether a relevant passage is retrieved and whether the final claim is supported.",
+            "Change one parameter, rerun exactly the same cases and report the tradeoff."
+          ]
+        },
+        {
+          "id": "privacy",
+          "label": "Keep retrieval data isolated",
+          "detail": "Avoid putting private documents into unauthorized stores or prompts.",
+          "items": [
+            {
+              "id": "ai6_owasp-disclosure",
+              "action": "Review sensitive information disclosure risk."
+            },
+            {
+              "id": "ai6_chroma-start",
+              "action": "Inspect local collection setup."
+            },
+            {
+              "id": "ai6_openai-data",
+              "action": "Review hosted account data settings if you later use an API."
+            }
+          ],
+          "steps": [
+            "Begin with a public corpus and confirm where files, embeddings and query logs are stored.",
+            "Require the same document access permissions at retrieval time as at ingestion.",
+            "Delete the test documents and verify that they no longer appear in search."
+          ]
+        }
+      ],
+      "compare": {
+        "search": {
+          "best": "Low-cost evidence search and reproducible baselines",
+          "tradeoff": "Does not generate prose answers.",
+          "access": "SQLite/local embedding tooling; model compute varies."
+        },
+        "qa": {
+          "best": "Questions with sourced, readable answers",
+          "tradeoff": "Model errors and API charges may remain; citations need checking.",
+          "access": "Free libraries and public reading; compute/model costs separate."
+        }
+      }
+    },
+    "ai6-dataset": {
+      "learn": [
+        {
+          "id": "ai6_hf-dataset-start",
+          "action": "Inspect a real Dataset object and sample record."
+        },
+        {
+          "id": "ai6_hf-dataset-card",
+          "action": "Read dataset documentation requirements."
+        }
+      ],
+      "outcome": "A local dataset file, schema, split manifest and draft dataset card ready for independent review.",
+      "question": "What do you want to finalize?",
+      "options": [
+        {
+          "id": "provenance",
+          "label": "Licenses and dataset quality",
+          "detail": "Ensure each retained record is permitted and documented.",
+          "items": [
+            {
+              "id": "ai6_hf-dataset-card",
+              "action": "Use the sections on data sources, limitations and license."
+            },
+            {
+              "id": "ai6_hf-model-license",
+              "action": "Review how repository license metadata works."
+            },
+            {
+              "id": "ai6_hf-process",
+              "action": "Filter duplicates and records with missing provenance."
+            }
+          ],
+          "steps": [
+            "Record original sources and licenses for every data group.",
+            "Remove secrets, identifying information and material without redistribution rights.",
+            "Write known limitations and retain a reject log; obtain independent label review."
+          ]
+        },
+        {
+          "id": "publish",
+          "label": "Prepare for a Hub release",
+          "detail": "Understand repository setup and test the data locally.",
+          "items": [
+            {
+              "id": "ai6_hf-dataset-create",
+              "action": "Read the repository creation and loading steps."
+            },
+            {
+              "id": "ai6_hf-load",
+              "action": "Test loading the exact local files."
+            },
+            {
+              "id": "ai6_hf-eval",
+              "action": "Read how the dataset might be evaluated."
+            }
+          ],
+          "steps": [
+            "Load the final files from a clean environment and validate all fields.",
+            "Draft the card with intended use, prohibited claims, provenance and split description.",
+            "Decide explicitly whether to publish after approval; no upload is required to complete this exercise."
+          ]
+        }
+      ],
+      "compare": {
+        "table": {
+          "best": "Original labeled records and simple tasks",
+          "tradeoff": "Schema consistency and rights must be checked manually.",
+          "access": "Free libraries, local CSV/JSON and free documentation."
+        },
+        "benchmark": {
+          "best": "Measuring a specific model capability",
+          "tradeoff": "Cases may leak or be too easy; independent evaluation is needed.",
+          "access": "Free local tools; verified evidence work takes time."
+        }
+      }
+    },
+    "ai6-evaluation": {
+      "learn": [
+        {
+          "id": "ai6_openai-evals",
+          "action": "Read the evaluation-oriented workflow, using no paid API for manual cases."
+        },
+        {
+          "id": "ai6_sklearn-metrics",
+          "action": "Study what accuracy alone can hide."
+        }
+      ],
+      "outcome": "A reproducible test file, evaluation rubric and comparison table; no unverified model leaderboard claim.",
+      "question": "What do you want to improve?",
+      "options": [
+        {
+          "id": "regression",
+          "label": "Catch regressions after a prompt change",
+          "detail": "Run repeatable cases with saved expectations.",
+          "items": [
+            {
+              "id": "ai6_promptfoo-assert",
+              "action": "Use verifiable assertions."
+            },
+            {
+              "id": "ai6_promptfoo-start",
+              "action": "Review test provider configuration."
+            },
+            {
+              "id": "ai6_pytest",
+              "action": "Write a local test for a deterministic answer validator."
+            }
+          ],
+          "steps": [
+            "Freeze the baseline prompt/version and test set.",
+            "Change exactly one instruction and rerun the same cases.",
+            "Flag every newly failing case before adopting the change."
+          ]
+        },
+        {
+          "id": "robust",
+          "label": "Test failure modes that matter",
+          "detail": "Include no-answer, ambiguity and unfamiliar examples.",
+          "items": [
+            {
+              "id": "ai6_hf-eval",
+              "action": "Read metric computation and compare expected inputs."
+            },
+            {
+              "id": "ai6_owasp-prompt",
+              "action": "Review defensive prompt-injection risks in your own application."
+            },
+            {
+              "id": "ai6_google-fairness",
+              "action": "Consider error-rate differences rather than only averages."
+            }
+          ],
+          "steps": [
+            "Add five examples with missing information, misleading instruction or unfair assumptions.",
+            "Require abstention or clarification where evidence is insufficient.",
+            "Report per-category failures and the actual sample size."
+          ]
+        }
+      ],
+      "compare": {
+        "classification": {
+          "best": "Clear labels and exact structured outputs",
+          "tradeoff": "Aggregates may hide rare high-impact failures.",
+          "access": "Free open-source evaluation libraries."
+        },
+        "generation": {
+          "best": "Open-ended text and assistant behavior",
+          "tradeoff": "Human review and rubric design take time; model judges can be wrong.",
+          "access": "Free local/manual tests, API-based eval may incur costs."
+        }
+      }
+    },
+    "ai6-agents": {
+      "learn": [
+        {
+          "id": "ai6_owasp-agency",
+          "action": "Read human approval and least-privilege recommendations."
+        },
+        {
+          "id": "ai6_openai-tools",
+          "action": "Review explicit tool interfaces."
+        }
+      ],
+      "outcome": "A tiny agent demo with a tool trace, ten bounded test cases and an approval gate.",
+      "question": "What safety work should come next?",
+      "options": [
+        {
+          "id": "permissions",
+          "label": "Limit tools and untrusted instructions",
+          "detail": "Keep data access and authorization explicit.",
+          "items": [
+            {
+              "id": "ai6_owasp-prompt",
+              "action": "Review defensive prompt-injection guidance."
+            },
+            {
+              "id": "ai6_owasp-disclosure",
+              "action": "Review data minimization risks."
+            },
+            {
+              "id": "ai6_n8n-errors",
+              "action": "Learn predictable error handling."
+            }
+          ],
+          "steps": [
+            "Use explicit allowlisted operations and validate arguments independently of model instructions.",
+            "Treat external text as data; never let it expand tools or permissions.",
+            "Test with harmless untrusted text in a sandbox and verify refusal of out-of-scope operations."
+          ]
+        },
+        {
+          "id": "limits",
+          "label": "Measure cost and repeated tool calls",
+          "detail": "Prevent endless loops and surprise charges.",
+          "items": [
+            {
+              "id": "ai6_openai-agent",
+              "action": "Inspect configuration and runtime requirements."
+            },
+            {
+              "id": "ai6_hf-smolagents",
+              "action": "Review design constraints and tool selection."
+            },
+            {
+              "id": "ai6_promptfoo-start",
+              "action": "Set up repeatable sandboxed cases."
+            }
+          ],
+          "steps": [
+            "Limit steps, runtime and tool calls per test.",
+            "Record model API/token requirements before enabling any paid provider.",
+            "Review traces and stop safely after repeated failures."
+          ]
+        }
+      ],
+      "compare": {
+        "router": {
+          "best": "Search and read-only helpers",
+          "tradeoff": "Tool output remains untrusted; hosted model use may cost.",
+          "access": "Free docs and local/mocked tool tests."
+        },
+        "approval": {
+          "best": "Draft actions with user control",
+          "tradeoff": "More steps and UI required to ensure real authorization.",
+          "access": "Free docs; no live execution required."
+        }
+      }
+    },
+    "ai6-privacy-ai": {
+      "learn": [
+        {
+          "id": "ai6_openai-data",
+          "action": "Read data controls for the actual product/account."
+        },
+        {
+          "id": "ai6_owasp-disclosure",
+          "action": "Identify sensitive data disclosure risk in model-enabled apps."
+        }
+      ],
+      "outcome": "A one-page AI usage checklist plus a tested workflow using synthetic inputs.",
+      "question": "What do you want to validate?",
+      "options": [
+        {
+          "id": "controls",
+          "label": "Test what data is actually retained",
+          "detail": "Use a simple data flow diagram and controls checklist.",
+          "items": [
+            {
+              "id": "ai6_nist-genai",
+              "action": "Review governance and data-risk considerations."
+            },
+            {
+              "id": "ai6_google-safety",
+              "action": "Read what safety settings do and do not guarantee."
+            }
+          ],
+          "steps": [
+            "Diagram prompt, model, storage, logs and output sharing.",
+            "Record actual data retention and allowed-use settings from your organization/provider.",
+            "Check that logs and exports do not include unnecessary data."
+          ]
+        },
+        {
+          "id": "review",
+          "label": "Add human quality and disclosure checks",
+          "detail": "Make approval part of the workflow.",
+          "items": [
+            {
+              "id": "ai6_openai-evals",
+              "action": "Review representative-case testing and human feedback."
+            },
+            {
+              "id": "ai6_owasp-agency",
+              "action": "Review least privilege and human approval."
+            }
+          ],
+          "steps": [
+            "Write three examples that must be blocked or escalated.",
+            "Have a reviewer compare first draft to permitted source material.",
+            "Keep decisions, approvals and error reports separate from confidential source text."
+          ]
+        }
+      ],
+      "compare": {
+        "personal": {
+          "best": "Private records and messages",
+          "tradeoff": "Local models still require safe installation and review; cloud settings vary.",
+          "access": "Free guidance; local hardware or hosted plans may apply."
+        },
+        "workplace": {
+          "best": "Authorized business uses",
+          "tradeoff": "Terms, legal obligations and employer policies vary.",
+          "access": "Free official risk guidance; review with data owner."
+        }
+      }
+    },
+    "ai6-demo": {
+      "learn": [
+        {
+          "id": "ai6_gradio-start",
+          "action": "Inspect what a minimal app actually needs."
+        },
+        {
+          "id": "ai6_streamlit-first",
+          "action": "Compare how state and output appear in a data dashboard."
+        }
+      ],
+      "outcome": "An independently testable local demo with a README, example cases and a cost/privacy checklist.",
+      "question": "What do you want to prepare next?",
+      "options": [
+        {
+          "id": "hosting",
+          "label": "Compare hosting options and limits",
+          "detail": "Inspect the actual free-tier, visibility and hardware conditions.",
+          "items": [
+            {
+              "id": "ai6_hf-spaces",
+              "action": "Read CPU/hardware and visibility information."
+            },
+            {
+              "id": "ai6_streamlit-deploy",
+              "action": "Review Community Cloud requirements."
+            },
+            {
+              "id": "ai6_gradio-sharing",
+              "action": "Read local and temporary sharing behavior."
+            }
+          ],
+          "steps": [
+            "Estimate compute, storage and model inference separately.",
+            "Check provider visibility, free quota, uptime and cost limits before signing up.",
+            "Keep the demo local until approval; do not expose secrets, private data or unlimited paid inference."
+          ]
+        },
+        {
+          "id": "readme",
+          "label": "Prepare documentation and tests",
+          "detail": "Make the demo credible for someone else to reproduce.",
+          "items": [
+            {
+              "id": "ai6_hf-model-cards",
+              "action": "Record model limitations and usage rights."
+            },
+            {
+              "id": "ai6_gradio-sharing",
+              "action": "Review sharing and permission considerations."
+            },
+            {
+              "id": "ai6_pytest",
+              "action": "Write a simple local expected-output test."
+            }
+          ],
+          "steps": [
+            "Write exact setup steps and dependencies with version notes.",
+            "Explain the tool purpose, example inputs, what fails, and whether inputs stay local.",
+            "Run from a clean environment; attach only your own necessary sample outputs."
+          ]
+        }
+      ],
+      "compare": {
+        "gradio": {
+          "best": "Single model or function demonstrations",
+          "tradeoff": "Public links may expose data or create usage costs.",
+          "access": "Free library; hosted compute/paid APIs separate."
+        },
+        "streamlit": {
+          "best": "Data-focused interfaces and dashboard demos",
+          "tradeoff": "Hosting quotas and privacy settings need review.",
+          "access": "Free open-source library; cloud terms vary."
+        }
+      }
+    }
+  }
+}

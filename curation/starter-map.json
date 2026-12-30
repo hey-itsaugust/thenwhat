@@ -1,0 +1,279 @@
+{
+  "automate": [
+    13,
+    14
+  ],
+  "learn-ai": [
+    16,
+    36
+  ],
+  "ai6-literacy": [
+    16,
+    37
+  ],
+  "ai6-prompt-work": [
+    37
+  ],
+  "ai6-no-code-app": [
+    15,
+    37
+  ],
+  "ai6-office-automation": [
+    13,
+    14,
+    10
+  ],
+  "ai6-small-business-workflow": [
+    13,
+    14,
+    10
+  ],
+  "ai6-dev-ci": [],
+  "ai6-local-models": [],
+  "ai6-rag": [
+    36
+  ],
+  "ai6-dataset": [
+    10,
+    36
+  ],
+  "ai6-evaluation": [
+    10,
+    16,
+    36
+  ],
+  "ai6-agents": [
+    36
+  ],
+  "ai6-privacy-ai": [],
+  "ai6-demo": [
+    37,
+    15
+  ],
+  "shorts": [
+    2,
+    3,
+    12,
+    29,
+    35
+  ],
+  "design": [
+    1,
+    4,
+    5
+  ],
+  "fashion-creator": [
+    1,
+    2,
+    12
+  ],
+  "cr-strategy": [
+    12,
+    6,
+    8
+  ],
+  "cr-youtube-long": [
+    3,
+    2,
+    29,
+    35
+  ],
+  "cr-instagram": [
+    1,
+    2,
+    7
+  ],
+  "cr-pinterest-x": [
+    1,
+    7,
+    12
+  ],
+  "cr-ugc": [
+    2,
+    3,
+    0
+  ],
+  "cr-newsletter": [
+    31,
+    11
+  ],
+  "cr-podcast": [
+    30,
+    11
+  ],
+  "cr-creator-money": [
+    10,
+    8
+  ],
+  "cr-creator-measure": [
+    10,
+    12,
+    33
+  ],
+  "cr-creator-workflow": [
+    8,
+    7,
+    6
+  ],
+  "cr-live-creator": [],
+  "fr-graphic-designer": [
+    1,
+    4,
+    0,
+    9,
+    5
+  ],
+  "fr-ux-designer": [
+    5,
+    6,
+    0
+  ],
+  "fr-copywriter": [
+    11,
+    0
+  ],
+  "fr-video-editor": [
+    3,
+    2,
+    0
+  ],
+  "fr-web-developer": [
+    32,
+    34,
+    19
+  ],
+  "fr-marketer": [
+    12,
+    1,
+    7,
+    10,
+    0
+  ],
+  "fr-virtual-assistant": [
+    8,
+    10,
+    11
+  ],
+  "fr-photographer-illustrator": [
+    4,
+    0,
+    9
+  ],
+  "fr-find-clients": [
+    0,
+    8,
+    11
+  ],
+  "fr-pricing-scope": [
+    10,
+    11
+  ],
+  "fr-delivery": [
+    8,
+    25
+  ],
+  "fr-portfolio": [
+    0,
+    9
+  ],
+  "code": [
+    19,
+    17,
+    32
+  ],
+  "math": [
+    39
+  ],
+  "ed6-study-plan": [
+    8,
+    10
+  ],
+  "ed6-english": [
+    40
+  ],
+  "ed6-website": [
+    32,
+    19,
+    34
+  ],
+  "ed6-python": [
+    18,
+    17,
+    36
+  ],
+  "ed6-git": [],
+  "ed6-spreadsheets": [
+    10
+  ],
+  "ed6-sql": [
+    20
+  ],
+  "ed6-data-analysis": [
+    10,
+    33,
+    36,
+    20
+  ],
+  "ed6-career-direction": [
+    41
+  ],
+  "ed6-resume": [
+    38,
+    11,
+    21
+  ],
+  "ed6-interview": [
+    41,
+    11
+  ],
+  "ed6-internship": [
+    41
+  ],
+  "ed6-certification": [
+    28
+  ],
+  "accounts": [
+    22,
+    24,
+    23
+  ],
+  "privacy-basics": [
+    27,
+    26
+  ],
+  "sec6-account-recovery": [
+    22,
+    23
+  ],
+  "sec6-passwords-passkeys": [
+    24,
+    22
+  ],
+  "sec6-scam-safety": [],
+  "sec6-mobile-security": [
+    22
+  ],
+  "sec6-computer-hardening": [],
+  "sec6-safe-sharing": [
+    25,
+    11
+  ],
+  "sec6-personal-footprint": [
+    27,
+    23,
+    26
+  ],
+  "sec6-networks": [],
+  "sec6-backup-recovery": [
+    25
+  ],
+  "sec6-small-team": [
+    22,
+    24,
+    25
+  ],
+  "sec6-secure-projects": [],
+  "sec6-career-foundations": [
+    28
+  ]
+}

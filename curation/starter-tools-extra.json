@@ -1,0 +1,160 @@
+[
+  {
+    "title": "Adobe Express YouTube Thumbnail Maker",
+    "publisher": "Adobe",
+    "url": "https://www.adobe.com/express/create/thumbnail/youtube",
+    "keywords": [
+      "youtube",
+      "long",
+      "form",
+      "thumbnail",
+      "graphic",
+      "designer",
+      "podcast",
+      "creator",
+      "marketing"
+    ],
+    "caveat": "Free basic editor login; premium assets or some AI features can cost extra.",
+    "steps": [
+      "Pick a template labeled free",
+      "Replace text and image with the actual video's subject",
+      "Download PNG; view at small size to test readability"
+    ],
+    "source": "https://www.adobe.com/express/create/thumbnail/youtube?authuser=0",
+    "checked": "2026-12-30"
+  },
+  {
+    "title": "Spotify for Creators podcast hosting",
+    "publisher": "Spotify",
+    "url": "https://creators.spotify.com/audio",
+    "keywords": [
+      "podcast",
+      "podcasting",
+      "audio",
+      "creator",
+      "publishing"
+    ],
+    "caveat": "Free hosting with account; monetization eligibility and distribution may vary by country; other apps may require submissions.",
+    "steps": [
+      "Create a show and fill in title, description and artwork",
+      "Select New episode and upload an original audio file",
+      "Preview the details before publishing and review distribution separately"
+    ],
+    "source": "https://support.spotify.com/us/creators/article/publishing-audio-episodes/",
+    "checked": "2026-12-30"
+  },
+  {
+    "title": "Substack free newsletter",
+    "publisher": "Substack",
+    "url": "https://substack.com/resources/newsletters",
+    "keywords": [
+      "newsletter",
+      "copywriter",
+      "writing",
+      "creator",
+      "business",
+      "audience"
+    ],
+    "caveat": "Free publishing and email sends; paid subscriptions incur platform and payment fees; account required.",
+    "steps": [
+      "Create a publication with a clear audience and promise",
+      "Draft a useful first issue with one subject line",
+      "Send a test if available, then publish to readers only when satisfied"
+    ],
+    "source": "https://substack.com/pricing",
+    "checked": "2026-12-30"
+  },
+  {
+    "title": "CodePen browser coding editor",
+    "publisher": "CodePen",
+    "url": "https://codepen.io/pen",
+    "keywords": [
+      "website",
+      "frontend",
+      "freelance",
+      "developer",
+      "programming",
+      "web",
+      "development"
+    ],
+    "caveat": "Free public Pens and 3 files per Pen; sign in for saving; never put credentials/private client code in a public Pen.",
+    "steps": [
+      "Open a new Pen",
+      "Enter a simple heading in HTML and two styles in CSS",
+      "Observe preview, change one style and save only if safe to make public"
+    ],
+    "source": "https://codepen.io/pricing",
+    "checked": "2026-12-30"
+  },
+  {
+    "title": "Datawrapper Create a Chart",
+    "publisher": "Datawrapper",
+    "url": "https://www.datawrapper.de/",
+    "keywords": [
+      "data",
+      "visualization",
+      "data",
+      "project",
+      "spreadsheet",
+      "analytics",
+      "marketing",
+      "data",
+      "storytelling"
+    ],
+    "caveat": "Free editor, PNG exports; registration for publishing; do not upload confidential data; paid plans needed for SVG/PDF exports.",
+    "steps": [
+      "Choose Start creating, then paste a small synthetic table with labels and numbers.",
+      "Choose a bar chart and add title, units and data source",
+      "Preview on mobile and export as PNG"
+    ],
+    "source": "https://www.datawrapper.de/docs/how-to-create-your-first-datawrapper-chart",
+    "checked": "2026-12-30",
+    "verification": "Official homepage and first-chart guide checked; direct create path returned an access error."
+  },
+  {
+    "title": "PageSpeed Insights",
+    "publisher": "Google",
+    "url": "https://pagespeed.web.dev/",
+    "keywords": [
+      "web",
+      "developer",
+      "marketing",
+      "website",
+      "performance",
+      "portfolio",
+      "web",
+      "project"
+    ],
+    "caveat": "Free public page tester; submit only a public site you own or are authorized to test; results can vary by run.",
+    "steps": [
+      "Enter your public page URL and select Analyze",
+      "Read mobile and desktop sections",
+      "Fix the first actionable issue and retest; compare several runs"
+    ],
+    "source": "https://pagespeed.web.dev/",
+    "checked": "2026-12-30"
+  },
+  {
+    "title": "YouTube Studio upload workflow",
+    "publisher": "YouTube",
+    "url": "https://studio.youtube.com/",
+    "keywords": [
+      "youtube",
+      "shorts",
+      "long",
+      "form",
+      "upload",
+      "creator",
+      "analytics",
+      "monetization"
+    ],
+    "caveat": "Free account with channel required; monetization separate eligibility; publishing is public only if selected.",
+    "steps": [
+      "Sign in to your own channel and choose Create > Upload videos",
+      "Add an accurate title, description and captions",
+      "Set private or unlisted for review before any public release"
+    ],
+    "source": "https://www.youtube.com/watch?v=y9Dk6wMc8UM",
+    "checked": "2026-12-30"
+  }
+]
